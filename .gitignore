@@ -1,0 +1,7 @@
+.DS_Store
+.env
+*.env
+__pycache__/
+.ipynb_checkpoints/
+_其他作業/
+sources/papers/

@@ -1,0 +1,3337 @@
+[
+  {
+    "id": "hadean",
+    "type": "eon",
+    "name_zh": "冥古宙",
+    "name_en": "Hadean",
+    "parent": null,
+    "time_range": {
+      "start_mya": 4567,
+      "end_mya": 4031,
+      "end_uncertainty": 3,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": {
+      "climate": {
+        "text": "早期的大氣可能主要是正在逃逸的氫和氦",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "冥古宙的岩石非常稀少，留下來的主要是鋯石顆粒；澳洲傑克山最古老的鋯石約 44.04 億年前，顯示 44 億到 40 億年前地球上可能已經有液態水",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": null,
+      "plants": null
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [
+      {
+        "name": "月球形成",
+        "text": "主流理論認為，一個火星大小的天體撞上地球，拋出的物質聚集成月球",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "name": "生命起源",
+        "text": "2024 年的研究推論，所有現存生物的最後共同祖先在冥古宙出現",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「冥古宙」的名稱來自希臘神話的冥界 Hades",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Encyclopaedia Britannica: Hadean Eon",
+        "url": "https://www.britannica.com/science/Hadean-Eon",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Hadean（引用 Korenaga, J. (2021). Life；Wilde, S. A., et al. (2001). Nature）",
+        "url": "https://en.wikipedia.org/wiki/Hadean",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Hadean（引用 Moody, E. R. R., et al. (2024). Nature Ecology & Evolution）",
+        "url": "https://en.wikipedia.org/wiki/Hadean",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "environment.sea_level": "查無可靠描述",
+      "environment.plants": "查無可靠描述",
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "archean",
+    "type": "eon",
+    "name_zh": "太古宙",
+    "name_en": "Archean",
+    "parent": null,
+    "time_range": {
+      "start_mya": 4031,
+      "start_uncertainty": 3,
+      "end_mya": 2500,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": {
+      "climate": {
+        "text": "當時太陽的亮度只有現在的 75–80%；大氣幾乎沒有游離氧，氧氣濃度不到現在的 0.001%",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "太古宙的深海可能完全覆蓋大陸，直到太古宙末大陸才露出海面",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": null,
+      "plants": null
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [
+      {
+        "name": "最早的疊層石",
+        "text": "最早的疊層石出現在西澳約 34.8 億年前的砂岩中",
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "name": "陸地上的生命",
+        "text": "約 32.2 億年前的陸地微生物墊化石顯示，生命當時已在陸地上出現",
+        "src": [
+          "s5"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「太古宙」的英文名稱來自希臘文 arkhē，意思是「開始、起源」",
+        "src": [
+          "s6"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Archean（引用 Dauphas, N. & Kasting, J. F. (2011). Nature；Pavlov & Kasting；Zhang et al. (2016). PNAS）",
+        "url": "https://en.wikipedia.org/wiki/Archean",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Archean（引用 Bada & Korenaga (2018). Life；Bindeman, I. N., et al. (2018). Nature）",
+        "url": "https://en.wikipedia.org/wiki/Archean",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Archean（引用 Noffke, N., et al. (2013). Astrobiology）",
+        "url": "https://en.wikipedia.org/wiki/Archean",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Archean（引用 Homann, M., et al. (2018). Nature Geoscience）",
+        "url": "https://en.wikipedia.org/wiki/Archean",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Wikipedia: Archean（引用 Online Etymology Dictionary）",
+        "url": "https://en.wikipedia.org/wiki/Archean",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "environment.sea_level": "查無可靠描述",
+      "environment.plants": "查無可靠描述",
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "proterozoic",
+    "type": "eon",
+    "name_zh": "元古宙",
+    "name_en": "Proterozoic",
+    "parent": null,
+    "time_range": {
+      "start_mya": 2500,
+      "end_mya": 538.8,
+      "end_uncertainty": 0.6,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": {
+      "climate": {
+        "text": "發生了斯圖特冰期和馬里諾冰期，也就是「雪球地球」",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "早中期以超大陸「哥倫比亞」為主，之後哥倫比亞分裂，形成超大陸「羅迪尼亞」",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": null,
+      "plants": null
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [
+      {
+        "name": "大氧化事件",
+        "text": "約 23 億年前以前，大氣中的氧氣大概只有現在的 1–2%",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "name": "真核生物出現",
+        "text": "較進步的單細胞真核生物在大氧化事件之後出現",
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "name": "多細胞生物普及",
+        "text": "埃迪卡拉紀的化石證明，多細胞生物當時已經很普遍",
+        "src": [
+          "s5"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Proterozoic（引用 Stanley, S. M. (1999). Earth System History）",
+        "url": "https://en.wikipedia.org/wiki/Proterozoic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Proterozoic（引用 Kearey, P., et al. (2008)；Condie, K. C. & O'Neill, C. (2011). American Journal of Science）",
+        "url": "https://en.wikipedia.org/wiki/Proterozoic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Proterozoic（引用 Fakhraee, M., et al. (2023). Earth-Science Reviews）",
+        "url": "https://en.wikipedia.org/wiki/Proterozoic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Proterozoic（引用 Xiao, S. & Laflamme, M. (2009). Trends in Ecology & Evolution）",
+        "url": "https://en.wikipedia.org/wiki/Proterozoic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "environment.sea_level": "查無可靠描述",
+      "environment.plants": "查無可靠描述",
+      "myths.signature": "查無合適的迷思題材",
+      "fun_facts": "查無合適的冷知識題材"
+    }
+  },
+  {
+    "id": "phanerozoic",
+    "type": "eon",
+    "name_zh": "顯生宙",
+    "name_en": "Phanerozoic",
+    "parent": null,
+    "time_range": {
+      "start_mya": 538.8,
+      "start_uncertainty": 0.6,
+      "end_mya": 0,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": {
+      "climate": null,
+      "geography": null,
+      "sea_level": null,
+      "plants": null
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [
+      {
+        "name": "動植物繁盛",
+        "text": "顯生宙是動植物大量繁盛的時期，分為古生代、中生代、新生代三個代",
+        "src": [
+          "s2",
+          "s1"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「顯生宙」的英文名稱來自希臘文的「可見的」，由美國地質學家 George Halcott Chadwick 在 1930 年提出",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Phanerozoic（引用 International Commission on Stratigraphy, International Chronostratigraphic Chart）",
+        "url": "https://en.wikipedia.org/wiki/Phanerozoic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Phanerozoic（引用 Chadwick, G. H. (1930). Bulletin of the Geological Society of America）",
+        "url": "https://en.wikipedia.org/wiki/Phanerozoic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "environment.climate": "由各紀描述",
+      "environment.geography": "由各紀描述",
+      "environment.sea_level": "由各紀描述",
+      "environment.plants": "由各紀描述",
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "paleozoic",
+    "type": "era",
+    "name_zh": "古生代",
+    "name_en": "Paleozoic",
+    "parent": "phanerozoic",
+    "time_range": {
+      "start_mya": 538.8,
+      "start_uncertainty": 0.6,
+      "end_mya": 251.902,
+      "end_uncertainty": 0.024,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": {
+      "climate": null,
+      "geography": {
+        "text": "寒武紀的陸塊大多聚合成岡瓦納大陸（今天的非洲、南美、澳洲、南極洲），後來板塊運動把各陸塊擠在一起，形成超大陸盤古大陸",
+        "src": [
+          "s2"
+        ]
+      },
+      "sea_level": null,
+      "plants": null
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [
+      {
+        "name": "生物登陸",
+        "text": "許多不同的生物在古生代中期各自獨立適應陸地生活；脊椎動物登陸則從泥盆紀的兩棲類開始",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「古生代」的名稱來自希臘文的「古老的生命」，Adam Sedgwick 在 1838 年最早使用",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Encyclopaedia Britannica: Paleozoic Era",
+        "url": "https://www.britannica.com/science/Paleozoic-Era",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Paleozoic（引用 Sedgwick, A. (1838). Proceedings of the Geological Society of London）",
+        "url": "https://en.wikipedia.org/wiki/Paleozoic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "environment.climate": "由各紀描述",
+      "environment.sea_level": "由各紀描述",
+      "environment.plants": "由各紀描述",
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "mesozoic",
+    "type": "era",
+    "name_zh": "中生代",
+    "name_en": "Mesozoic",
+    "parent": "phanerozoic",
+    "time_range": {
+      "start_mya": 251.902,
+      "start_uncertainty": 0.024,
+      "end_mya": 66.0,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": {
+      "climate": {
+        "text": "大致溫暖，赤道和極區的溫差比現在小",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "超大陸盤古大陸劇烈分裂",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": null,
+      "plants": null
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「中生代」的名稱來自希臘文的「中間的生命」，由英國地質學家 John Phillips 在 1840 年提出",
+        "src": [
+          "s2",
+          "s4"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Encyclopaedia Britannica: Mesozoic Era",
+        "url": "https://www.britannica.com/science/Mesozoic-Era",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Mesozoic（引用 Stanley, S. M. (1999). Earth System History）",
+        "url": "https://en.wikipedia.org/wiki/Mesozoic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Mesozoic（引用 Phillips, J. (1840). Penny Cyclopaedia）",
+        "url": "https://en.wikipedia.org/wiki/Mesozoic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "environment.sea_level": "由各紀描述",
+      "environment.plants": "由各紀描述",
+      "key_events": "由各紀描述",
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "cenozoic",
+    "type": "era",
+    "name_zh": "新生代",
+    "name_en": "Cenozoic",
+    "parent": "phanerozoic",
+    "time_range": {
+      "start_mya": 66.0,
+      "end_mya": 0,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": {
+      "climate": {
+        "text": "約 5000 萬年前開始降溫，伴隨起伏一直持續到現在",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "各大陸移動到現在的位置",
+        "src": [
+          "s2"
+        ]
+      },
+      "sea_level": null,
+      "plants": null
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「新生代」的名稱來自希臘文的「新近的生命」，同樣由 John Phillips 在 1840 年提出",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Encyclopaedia Britannica: Cenozoic Era",
+        "url": "https://www.britannica.com/science/Cenozoic-Era",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Cenozoic（引用 Phillips, J. (1840). Penny Cyclopaedia）",
+        "url": "https://en.wikipedia.org/wiki/Cenozoic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "environment.sea_level": "由各紀描述",
+      "environment.plants": "由各紀描述",
+      "key_events": "由各紀描述",
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "cambrian",
+    "type": "period",
+    "name_zh": "寒武紀",
+    "name_en": "Cambrian",
+    "parent": "paleozoic",
+    "time_range": {
+      "start_mya": 538.8,
+      "start_uncertainty": 0.6,
+      "end_mya": 486.85,
+      "end_uncertainty": 1.5,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "紐芬蘭世",
+        "start_mya": 538.8,
+        "start_uncertainty": 0.6,
+        "end_mya": 521.0,
+        "end_approx": true
+      },
+      {
+        "name": "第二世",
+        "start_mya": 521.0,
+        "start_approx": true,
+        "end_mya": 506.5,
+        "end_approx": true
+      },
+      {
+        "name": "苗嶺世",
+        "start_mya": 506.5,
+        "start_approx": true,
+        "end_mya": 497.0,
+        "end_approx": true
+      },
+      {
+        "name": "芙蓉世",
+        "start_mya": 497.0,
+        "start_approx": true,
+        "end_mya": 486.85,
+        "end_uncertainty": 1.5
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "溫室氣候，和大氣中二氧化碳濃度偏高有關",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "岡瓦納大陸非常巨大，面積是其他寒武紀大陸的三倍；勞倫大陸橫跨赤道，和岡瓦納之間隔著正在擴張的巨神海",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": {
+        "text": "氣溫上升讓全球海平面上升，淹沒了大陸棚",
+        "src": [
+          "s4"
+        ]
+      },
+      "plants": {
+        "text": "陸生植物可能在寒武紀出現，但證據零碎而且有爭議；當時潮間帶和海灘上已有發達的微生物墊",
+        "src": [
+          "s5"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "trilobite"
+    ],
+    "key_events": [
+      {
+        "name": "寒武紀大爆發",
+        "text": "寒武紀早期演化快速，稱為寒武紀大爆發，現代大多數動物門的最早代表在這時出現",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "name": "伯吉斯頁岩",
+        "text": "加拿大的伯吉斯頁岩保存了寒武紀的動物化石",
+        "src": [
+          "s7"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": {
+        "myth": "三葉蟲和恐龍生活在同一個時代",
+        "fact": "三葉蟲約在 2.52 億年前就從化石紀錄中消失，恐龍要到約 2.33 億年前才出現",
+        "src": [
+          "s8",
+          "s9"
+        ]
+      },
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「寒武紀」的名稱來自威爾斯的威爾斯語名稱 Cymru 的拉丁形式",
+        "src": [
+          "s10"
+        ]
+      },
+      {
+        "text": "寒武紀最早的紐芬蘭世，是寒武紀唯一沒有三葉蟲化石的時期",
+        "src": [
+          "s10"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Cambrian（引用 Torsvik & Cocks (2017)；Scotese et al. (2021)；Pruss et al. (2024)）",
+        "url": "https://en.wikipedia.org/wiki/Cambrian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Cambrian（引用 Torsvik, T. H. & Cocks, L. R. M. (2017). Earth History and Palaeogeography）",
+        "url": "https://en.wikipedia.org/wiki/Cambrian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Cambrian（引用 Myrow et al. (2024). Science Advances）",
+        "url": "https://en.wikipedia.org/wiki/Cambrian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Cambrian（引用 Schieber et al. (2007)）",
+        "url": "https://en.wikipedia.org/wiki/Cambrian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Wikipedia: Cambrian（引用 Zhuravlev (2018)；Butterfield, N. J. (2007). Palaeontology）",
+        "url": "https://en.wikipedia.org/wiki/Cambrian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Cambrian（引用 Butterfield (1990) 等）",
+        "url": "https://en.wikipedia.org/wiki/Cambrian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Live Science: Why did trilobites go extinct?",
+        "url": "https://www.livescience.com/why-trilobites-went-extinct.html",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s9",
+        "title": "Desojo, J. B., et al. (2020). The Late Triassic Ischigualasto Formation at Cerro Las Lajas (La Rioja, Argentina): fossil tetrapods, high-resolution chronostratigraphy, and faunal correlations. Scientific Reports, 10",
+        "url": "https://doi.org/10.1038/s41598-020-67854-1",
+        "license": "CC BY 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s10",
+        "title": "Wikipedia: Cambrian（引用 Peng, S. C., et al. (2020). Geologic Time Scale 2020）",
+        "url": "https://en.wikipedia.org/wiki/Cambrian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "ordovician",
+    "type": "period",
+    "name_zh": "奧陶紀",
+    "name_en": "Ordovician",
+    "parent": "paleozoic",
+    "time_range": {
+      "start_mya": 486.85,
+      "start_uncertainty": 1.5,
+      "end_mya": 443.1,
+      "end_uncertainty": 0.9,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "早期",
+        "start_mya": 486.85,
+        "start_uncertainty": 1.5,
+        "end_mya": 471.3,
+        "end_uncertainty": 1.4
+      },
+      {
+        "name": "中期",
+        "start_mya": 471.3,
+        "start_uncertainty": 1.4,
+        "end_mya": 458.2,
+        "end_uncertainty": 0.7
+      },
+      {
+        "name": "晚期",
+        "start_mya": 458.2,
+        "start_uncertainty": 0.7,
+        "end_mya": 443.1,
+        "end_uncertainty": 0.9
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "早期非常炎熱；末期赫南特期持續降溫，形成晚奧陶世冰河期；冰河期之前大氣二氧化碳大幅下降",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "南方的大陸聚合成岡瓦納大陸；泛大洋位於北半球，覆蓋了超過半個地球",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": {
+        "text": "海平面是古生代最高的時期",
+        "src": [
+          "s4"
+        ]
+      },
+      "plants": {
+        "text": "最早的陸生植物出現，是類似地錢的微小非維管束植物；奧陶紀岩層中的孢子化石屬於早期苔蘚植物的典型形態",
+        "src": [
+          "s5"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "trilobite",
+      "horseshoe_crab"
+    ],
+    "key_events": [
+      {
+        "name": "奧陶紀生物大輻射",
+        "text": "海洋動物的屬增加為四倍，約占顯生宙已知海洋動物的 12%",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "name": "晚奧陶世大滅絕",
+        "text": "五次大滅絕中的第一次，以屬的滅絕比例計算是第二大，僅次於二疊紀末大滅絕；消失了 49–60% 的海洋屬、近 85% 的海洋物種",
+        "src": [
+          "s7"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「奧陶紀」的名稱來自威爾斯的部落「奧陶維斯人」",
+        "src": [
+          "s8"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Ordovician（引用 Marcilly et al. (2022)；Trotter et al. (2008). Science；Young et al. (2010)）",
+        "url": "https://en.wikipedia.org/wiki/Ordovician",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Ordovician（引用 Torsvik, T. H. & Cocks, L. R. M. (2016). Earth History and Palaeogeography）",
+        "url": "https://en.wikipedia.org/wiki/Ordovician",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Ordovician（引用 Munnecke et al. (2010). Palaeogeography, Palaeoclimatology, Palaeoecology）",
+        "url": "https://en.wikipedia.org/wiki/Ordovician",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Ordovician（引用 Porada et al. (2016). Nature Communications；Steemans et al. (2009). Science）",
+        "url": "https://en.wikipedia.org/wiki/Ordovician",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Wikipedia: Ordovician（引用 Dixon et al. (2001). Atlas of Life on Earth）",
+        "url": "https://en.wikipedia.org/wiki/Ordovician",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Late Ordovician mass extinction（引用 Isozaki & Servais (2017). Lethaia；Christie, Holland & Bush (2013). Paleobiology）",
+        "url": "https://en.wikipedia.org/wiki/Late_Ordovician_mass_extinction",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Wikipedia: Ordovician（引用 Lapworth, C. (1879). Geological Magazine）",
+        "url": "https://en.wikipedia.org/wiki/Ordovician",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "silurian",
+    "type": "period",
+    "name_zh": "志留紀",
+    "name_en": "Silurian",
+    "parent": "paleozoic",
+    "time_range": {
+      "start_mya": 443.1,
+      "start_uncertainty": 0.9,
+      "end_mya": 419.62,
+      "end_uncertainty": 1.36,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "蘭多維列世",
+        "start_mya": 443.1,
+        "start_uncertainty": 0.9,
+        "end_mya": 432.9,
+        "end_uncertainty": 1.2
+      },
+      {
+        "name": "文洛克世",
+        "start_mya": 432.9,
+        "start_uncertainty": 1.2,
+        "end_mya": 426.7,
+        "end_uncertainty": 1.5
+      },
+      {
+        "name": "羅德洛世",
+        "start_mya": 426.7,
+        "start_uncertainty": 1.5,
+        "end_mya": 422.7,
+        "end_uncertainty": 1.6
+      },
+      {
+        "name": "普里道利世",
+        "start_mya": 422.7,
+        "start_uncertainty": 1.6,
+        "end_mya": 419.62,
+        "end_uncertainty": 1.36
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "全球氣候經歷多次劇烈波動；後來進入溫暖的溫室期，二氧化碳濃度高達約 4500 ppm",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "一片大洋占據了地球北半部的大部分",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": {
+        "text": "前半段海平面從奧陶紀末的低點持續上升；最高時可能比最低時高約 140 公尺",
+        "src": [
+          "s3"
+        ]
+      },
+      "plants": {
+        "text": "維管束植物在志留紀後半出現，由更原始的陸生植物演化而來",
+        "src": [
+          "s4"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "shark",
+      "trilobite"
+    ],
+    "key_events": [
+      {
+        "name": "有頜魚類多樣化",
+        "text": "有頜魚類開始多樣化",
+        "src": [
+          "s5"
+        ]
+      },
+      {
+        "name": "節肢動物登陸",
+        "text": "節肢動物完全適應陸地生活",
+        "src": [
+          "s6"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「志留紀」的名稱來自威爾斯的凱爾特部落「志留里斯人」",
+        "src": [
+          "s7"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Silurian（引用 Yan et al. (2022)；Chaloner (2003)）",
+        "url": "https://en.wikipedia.org/wiki/Silurian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Silurian（引用 Munnecke et al. (2010). Palaeogeography, Palaeoclimatology, Palaeoecology）",
+        "url": "https://en.wikipedia.org/wiki/Silurian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Silurian（引用 Rittner (2009)；Capel et al. (2022). Earth-Science Reviews）",
+        "url": "https://en.wikipedia.org/wiki/Silurian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Silurian（引用 Brazeau, M. D. & Friedman, M. (2015). Nature）",
+        "url": "https://en.wikipedia.org/wiki/Silurian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Wikipedia: Silurian（引用 Garwood, R. J. & Edgecombe, G. D. (2011). Evolution: Education and Outreach）",
+        "url": "https://en.wikipedia.org/wiki/Silurian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Silurian（引用 Murchison, R. I. (1835). Philosophical Magazine）",
+        "url": "https://en.wikipedia.org/wiki/Silurian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "devonian",
+    "type": "period",
+    "name_zh": "泥盆紀",
+    "name_en": "Devonian",
+    "parent": "paleozoic",
+    "time_range": {
+      "start_mya": 419.62,
+      "start_uncertainty": 1.36,
+      "end_mya": 358.86,
+      "end_uncertainty": 0.19,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "早期",
+        "start_mya": 419.62,
+        "start_uncertainty": 1.36,
+        "end_mya": 393.47,
+        "end_uncertainty": 0.99
+      },
+      {
+        "name": "中期",
+        "start_mya": 393.47,
+        "start_uncertainty": 0.99,
+        "end_mya": 382.31,
+        "end_uncertainty": 1.36
+      },
+      {
+        "name": "晚期",
+        "start_mya": 382.31,
+        "start_uncertainty": 1.36,
+        "end_mya": 358.86,
+        "end_uncertainty": 0.19
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "相對溫暖的時期",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "勞俄大陸和岡瓦納大陸逐漸靠近；西伯利亞位於赤道北邊，是北半球最大的陸塊",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": null,
+      "plants": {
+        "text": "枝蕨類樹木形成了地球史上最早的森林；最早的種子植物出現。古羊齒是有真正木材的大型樹木，平均高約 10 公尺、分布全球，被稱為已知最早的「現代樹木」",
+        "src": [
+          "s4",
+          "s5",
+          "s6"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "ammonite",
+      "coelacanth",
+      "fern",
+      "shark"
+    ],
+    "key_events": [
+      {
+        "name": "四足動物出現",
+        "text": "最早的四足動物出現在化石紀錄中",
+        "src": [
+          "s7"
+        ]
+      },
+      {
+        "name": "晚泥盆世大滅絕",
+        "text": "晚泥盆世大滅絕不是單一事件，被列為五次大滅絕之一，原因至今仍不清楚",
+        "src": [
+          "s8"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "泥盆紀有時被稱為「魚類時代」",
+        "src": [
+          "s9"
+        ]
+      },
+      {
+        "text": "「泥盆紀」的名稱來自英格蘭的德文郡，由地質學家 Adam Sedgwick 和 Roderick Murchison 在 1839 年提出",
+        "src": [
+          "s9"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Devonian（引用 Elrick et al. (2009)）",
+        "url": "https://en.wikipedia.org/wiki/Devonian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Devonian（引用 Cocks (2016)；Golonka (2020). Global and Planetary Change）",
+        "url": "https://en.wikipedia.org/wiki/Devonian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Devonian（引用 Davies, McMahon & Berry (2024). Journal of the Geological Society；Capel et al. (2022). Earth-Science Reviews）",
+        "url": "https://en.wikipedia.org/wiki/Devonian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "ScienceDaily (1999). Archaeopteris is the earliest known modern tree（報導 Meyer-Berthaud, B., Scheckler, S. E., & Wendt, J. (1999). Nature）",
+        "url": "https://www.sciencedaily.com/releases/1999/04/990422060147.htm",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "UCMP Berkeley: The Devonian",
+        "url": "https://ucmp.berkeley.edu/devonian/devonian.php",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Devonian（引用 Cohen et al. (2013). Episodes）",
+        "url": "https://en.wikipedia.org/wiki/Devonian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Wikipedia: Devonian（引用 Becker et al. (2020)；Raup, D. M. & Sepkoski, J. J. (1982). Science；Carmichael et al. (2019) 等）",
+        "url": "https://en.wikipedia.org/wiki/Devonian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s9",
+        "title": "Encyclopaedia Britannica: Devonian Period",
+        "url": "https://www.britannica.com/science/Devonian-Period",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "environment.sea_level": "查無可靠來源",
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "carboniferous",
+    "type": "period",
+    "name_zh": "石炭紀",
+    "name_en": "Carboniferous",
+    "parent": "paleozoic",
+    "time_range": {
+      "start_mya": 358.86,
+      "start_uncertainty": 0.19,
+      "end_mya": 298.9,
+      "end_uncertainty": 0.15,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "密西西比亞紀",
+        "start_mya": 358.86,
+        "start_uncertainty": 0.19,
+        "end_mya": 323.4,
+        "end_uncertainty": 0.4
+      },
+      {
+        "name": "賓夕法尼亞亞紀",
+        "start_mya": 323.4,
+        "start_uncertainty": 0.4,
+        "end_mya": 298.9,
+        "end_uncertainty": 0.15
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "晚古生代冰河期，是顯生宙範圍最廣、時間最長的冰室期",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "超大陸盤古大陸開始聚合",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": {
+        "text": "海平面下降，大片大陸棚露出水面",
+        "src": [
+          "s4"
+        ]
+      },
+      "plants": {
+        "text": "鱗木高可達 40 公尺、直徑 2 公尺，生活在早、中賓夕法尼亞亞紀的大片泥炭沼澤中，沼澤消失後滅絕",
+        "src": [
+          "s5"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "fern",
+      "ammonite",
+      "trilobite"
+    ],
+    "key_events": [
+      {
+        "name": "最早的羊膜動物",
+        "text": "研究認為，最早的羊膜動物證據是澳洲約 3.55 億年前的帶爪足跡化石，可能由原始爬行動物留下，讓爬行動物的起源比之前已知的約 3.2 億年前提早約 3500 萬年",
+        "src": [
+          "s9"
+        ]
+      },
+      {
+        "name": "含氧量升高",
+        "text": "大氣含氧量從紀初的低點上升到 25–30%",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "name": "巨脈蜻蜓",
+        "text": "巨脈蜻蜓是地球史上最大的飛行昆蟲",
+        "src": [
+          "s7"
+        ]
+      },
+      {
+        "name": "石炭紀雨林崩潰",
+        "text": "約 3 億年前氣候變得更熱、更乾，熱帶雨林崩潰，促成了爬行動物的演化",
+        "src": [
+          "s8"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「石炭紀」的英文名稱意思是「含煤的」",
+        "src": [
+          "s10"
+        ]
+      },
+      {
+        "text": "節胸蜈蚣長約 2.7 公尺、重約 50 公斤，被認為是已知最大的節肢動物",
+        "src": [
+          "s11"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Carboniferous（引用 Scotese (2021)；Montañez (2022)）",
+        "url": "https://en.wikipedia.org/wiki/Carboniferous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Carboniferous（引用 Torsvik & Cocks (2017)）",
+        "url": "https://en.wikipedia.org/wiki/Carboniferous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Carboniferous（引用 Fielding (2021)）",
+        "url": "https://en.wikipedia.org/wiki/Carboniferous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Encyclopaedia Britannica: Lepidodendron",
+        "url": "https://www.britannica.com/plant/Lepidodendron",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Wikipedia: Carboniferous（引用 Cannell (2022)）",
+        "url": "https://en.wikipedia.org/wiki/Carboniferous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Carboniferous（引用 Garwood & Sutton (2010)）",
+        "url": "https://en.wikipedia.org/wiki/Carboniferous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Bristol University News (2010). Rainforest collapse drove reptile evolution（報導 Sahney, S., Benton, M. J., & Falcon-Lang, H. J. (2010). Geology）",
+        "url": "https://www.bristol.ac.uk/news/2010/7343.html",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s9",
+        "title": "Uppsala University (2025). 355 million-year-old footprints rewrite the history of backboned land animals（報導 Long, J. A., et al. (2025). Earliest amniote tracks recalibrate the timeline of tetrapod evolution. Nature）",
+        "url": "https://www.uu.se/en/press/press-releases/2025/2025-05-14-355-million-year-old-footprints-rewrite-the-history-of-backboned-land-animals",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s10",
+        "title": "Wikipedia: Carboniferous（引用 Cossey, P. J., et al. (2004)）",
+        "url": "https://en.wikipedia.org/wiki/Carboniferous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s11",
+        "title": "Texas Public Radio / NPR (2021). An extinct millipede the length of a car once roamed northern England（報導 Journal of the Geological Society 的研究）",
+        "url": "https://www.tpr.org/2021-12-20/an-extinct-millipede-the-length-of-a-car-once-roamed-northern-england",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "permian",
+    "type": "period",
+    "name_zh": "二疊紀",
+    "name_en": "Permian",
+    "parent": "paleozoic",
+    "time_range": {
+      "start_mya": 298.9,
+      "start_uncertainty": 0.15,
+      "end_mya": 251.902,
+      "end_uncertainty": 0.024,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "烏拉爾世",
+        "start_mya": 298.9,
+        "start_uncertainty": 0.15,
+        "end_mya": 274.4,
+        "end_uncertainty": 0.4
+      },
+      {
+        "name": "瓜達魯普世",
+        "start_mya": 274.4,
+        "start_uncertainty": 0.4,
+        "end_mya": 259.857,
+        "end_uncertainty": 0.084
+      },
+      {
+        "name": "樂平世",
+        "start_mya": 259.857,
+        "start_uncertainty": 0.084,
+        "end_mya": 251.902,
+        "end_uncertainty": 0.024
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "盤古大陸上沙漠廣布，內陸可能很乾燥、季節變化大；早期晚古生代冰河期達到高峰",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "geography": {
+        "text": "各大陸合併成超大陸盤古大陸",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": {
+        "text": "從羅德期開始急遽下降，達到整個古生代的最低點",
+        "src": [
+          "s4"
+        ]
+      },
+      "plants": {
+        "text": "現代針葉樹最早出現在二疊紀的化石紀錄中；蕨類森林逐漸被裸子植物取代",
+        "src": [
+          "s3"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "dimetrodon",
+      "trilobite"
+    ],
+    "key_events": [
+      {
+        "name": "大型合弓類",
+        "text": "合弓類中出現大型成員，例如異齒龍",
+        "src": [
+          "s5"
+        ]
+      },
+      {
+        "name": "獸孔類興起",
+        "text": "較進步的獸孔類取代了盤龍類",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "name": "卡匹敦期大滅絕",
+        "text": "中二疊世末發生卡匹敦期大滅絕",
+        "src": [
+          "s7"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": {
+        "myth": "背上有帆的異齒龍是恐龍",
+        "fact": "異齒龍不是恐龍，甚至不是爬行動物，而是合弓類，是人類的遠親；牠在第一批恐龍出現之前很久就已經演化出來",
+        "src": [
+          "s8"
+        ]
+      },
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「二疊紀」的名稱來自俄羅斯的彼爾姆地區，由 Murchison 在 1841 年提出",
+        "src": [
+          "s9"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Permian（引用 Parrish (1995)；Scotese et al. (2021). Earth-Science Reviews）",
+        "url": "https://en.wikipedia.org/wiki/Permian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "UCMP Berkeley: The Permian",
+        "url": "https://ucmp.berkeley.edu/permian/permian.html",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Permian（引用 Haq, B. U. & Schutter, S. R. (2008). Science）",
+        "url": "https://en.wikipedia.org/wiki/Permian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Permian（引用 Huttenlocker (2012)）",
+        "url": "https://en.wikipedia.org/wiki/Permian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Wikipedia: Permian（引用 Didier, G. & Laurin, M. (2021). PeerJ）",
+        "url": "https://en.wikipedia.org/wiki/Permian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Permian（引用 Day et al. (2015). Proceedings of the Royal Society B）",
+        "url": "https://en.wikipedia.org/wiki/Permian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Smithsonian Magazine: The Dimetrodon in Your Family Tree",
+        "url": "https://www.smithsonianmag.com/science-nature/the-dimetrodon-in-your-family-tree-54302176/",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s9",
+        "title": "Wikipedia: Permian（引用 Murchison, R. I. (1841). Philosophical Magazine and Journal of Science）",
+        "url": "https://en.wikipedia.org/wiki/Permian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "triassic",
+    "type": "period",
+    "name_zh": "三疊紀",
+    "name_en": "Triassic",
+    "parent": "mesozoic",
+    "time_range": {
+      "start_mya": 251.902,
+      "start_uncertainty": 0.024,
+      "end_mya": 201.4,
+      "end_uncertainty": 0.2,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "早期",
+        "start_mya": 251.902,
+        "start_uncertainty": 0.024,
+        "end_mya": 247.0
+      },
+      {
+        "name": "中期",
+        "start_mya": 247.0,
+        "end_mya": 237,
+        "end_approx": true
+      },
+      {
+        "name": "晚期",
+        "start_mya": 237,
+        "start_approx": true,
+        "end_mya": 201.4,
+        "end_uncertainty": 0.2
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "氣候大致炎熱乾燥，盤古大陸內陸有大片沙漠，兩極沒有冰",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "geography": {
+        "text": "三疊紀開始時，所有主要大陸聚合成超大陸「盤古大陸」",
+        "src": [
+          "s4"
+        ]
+      },
+      "sea_level": {
+        "text": "和其他地質時期相比，海平面一直偏低",
+        "src": [
+          "s5"
+        ]
+      },
+      "plants": {
+        "text": "針葉樹數量多，銀杏類大幅多樣化；種子蕨「二叉羊齒」是南方森林的主要成員；本內蘇鐵類在晚三疊世開始普遍",
+        "src": [
+          "s6"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "eoraptor",
+      "plateosaurus",
+      "dragonfly"
+    ],
+    "key_events": [
+      {
+        "name": "恐龍出現",
+        "text": "恐龍在晚三疊世出現",
+        "src": [
+          "s7"
+        ]
+      },
+      {
+        "name": "卡尼期洪積事件",
+        "text": "卡尼期洪積事件之後，地球進入卡尼期中期溫暖期，約從 2.34 億年前持續到 2.27 億年前",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "name": "翼龍出現",
+        "text": "最早的翼龍在諾利期出現，並迅速擴散到全世界",
+        "src": [
+          "s9"
+        ]
+      },
+      {
+        "name": "最早的哺乳類",
+        "text": "有研究認為，最早的哺乳類是約 2.25 億年前生活在巴西的巴西齒獸",
+        "src": [
+          "s10"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": {
+        "myth": "恐龍一出現就稱霸地球",
+        "fact": "三疊紀時，鱷類的親戚（鑲嵌踝類）在許多生態系中比恐龍數量更多，有時種類也更多；恐龍熬過三疊紀末大滅絕，到早侏羅世才迅速成為全世界陸地上的主要脊椎動物",
+        "src": [
+          "s11"
+        ]
+      },
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「三疊紀」的名稱來自德國南部的三層岩層：下層的彩色砂岩、中層含貝殼的石灰岩、上層的彩色黏土，由 Friedrich Alberti 在 1834 年命名",
+        "src": [
+          "s12"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Triassic（引用 Dell'Amore, C. (2012). National Geographic）",
+        "url": "https://en.wikipedia.org/wiki/Triassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Encyclopaedia Britannica: Triassic Period – Paleoclimate",
+        "url": "https://www.britannica.com/science/Triassic-Period/Paleoclimate",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Triassic（引用 Torsvik, T. H. & Cocks, L. R. M. (2017). Earth History and Palaeogeography. Cambridge University Press）",
+        "url": "https://en.wikipedia.org/wiki/Triassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Triassic（引用 Haq, B. U. (2018). Triassic eustatic variations reexamined. GSA Today, 28(12)）",
+        "url": "https://en.wikipedia.org/wiki/Triassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Wikipedia: Triassic（引用 Forte et al. (2021)；Zhou (2009), Palaeoworld；Mays & McLoughlin (2020)；Blomenkemper et al. (2021), Frontiers in Earth Science）",
+        "url": "https://en.wikipedia.org/wiki/Triassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Triassic（引用 Brusatte, S. L., et al. (2008). Science, 321(5895), 1485–1488）",
+        "url": "https://en.wikipedia.org/wiki/Triassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Wikipedia: Triassic（引用 Scotese, C. R., et al. (2021). Earth-Science Reviews, 215, 103503）",
+        "url": "https://en.wikipedia.org/wiki/Triassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s9",
+        "title": "Wikipedia: Triassic",
+        "url": "https://en.wikipedia.org/wiki/Triassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s10",
+        "title": "Natural History Museum (2022). Earliest known mammal is identified using fossil tooth records（報導 Cabreira, S. F., et al. (2022). Journal of Anatomy）",
+        "url": "https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s11",
+        "title": "Bristol University News (2008). Dinosaurs were lucky（報導 Brusatte, S. L., Benton, M. J., Ruta, M., & Lloyd, G. T. (2008). Superiority, competition, and opportunism in the evolutionary radiation of dinosaurs. Science）",
+        "url": "https://www.bristol.ac.uk/news/2008/5884.html",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s12",
+        "title": "Wikipedia: Triassic（引用 Alberti, F. von (1834). Beitrag zu einer Monographie des bunten Sandsteins, Muschelkalks und Keupers）",
+        "url": "https://en.wikipedia.org/wiki/Triassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "jurassic",
+    "type": "period",
+    "name_zh": "侏羅紀",
+    "name_en": "Jurassic",
+    "parent": "mesozoic",
+    "time_range": {
+      "start_mya": 201.4,
+      "start_uncertainty": 0.2,
+      "end_mya": 143.1,
+      "end_uncertainty": 0.6,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "早期",
+        "start_mya": 201.4,
+        "start_uncertainty": 0.2,
+        "end_mya": 174.7,
+        "end_uncertainty": 0.8
+      },
+      {
+        "name": "中期",
+        "start_mya": 174.7,
+        "start_uncertainty": 0.8,
+        "end_mya": 161.5,
+        "end_uncertainty": 1.0
+      },
+      {
+        "name": "晚期",
+        "start_mya": 161.5,
+        "start_uncertainty": 1.0,
+        "end_mya": 143.1,
+        "end_uncertainty": 0.6
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "比現在溫暖約 5–10°C；極區可能有森林，夏季溫暖，冬季寒冷、有時下雪",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "盤古大陸開始裂成兩塊陸地，最早裂開的是北美洲和非洲之間；北大西洋仍很狹窄，南大西洋要到白堊紀才打開",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": {
+        "text": "早期接近或低於現在的海平面；晚期在啟莫里奇期與提通期交界附近，可能比現在高出約 140 公尺。這些幅度是根據現有資料的估計",
+        "src": [
+          "s4"
+        ]
+      },
+      "plants": {
+        "text": "針葉樹是主要成員；銀杏類比現在多樣；蘇鐵在侏羅紀和白堊紀最多樣；目前沒有被廣泛接受的侏羅紀開花植物化石",
+        "src": [
+          "s5"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "stegosaurus",
+      "brachiosaurus",
+      "allosaurus",
+      "archaeopteryx"
+    ],
+    "key_events": [
+      {
+        "name": "蜥腳類稱霸",
+        "text": "蜥腳類成為陸地上主要的大型植食動物",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "name": "恐龍成為陸地主角",
+        "text": "恐龍成為陸地生態系中主要的脊椎動物",
+        "src": [
+          "s7"
+        ]
+      },
+      {
+        "name": "始祖鳥",
+        "text": "始祖鳥生活在約 1.5 億年前的晚侏羅世，化石全部出自德國巴伐利亞的索倫霍芬石灰岩。牠和獸腳類恐龍中的虛骨龍類有許多共同特徵，曾被認為是最古老的鳥類，但也有研究者認為牠應該歸為恐龍",
+        "src": [
+          "s8"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": {
+        "myth": "電影《侏羅紀公園》裡的恐龍都生活在侏羅紀",
+        "fact": "片中許多爬行動物並不是生活在侏羅紀，雙脊龍是少數真正生活在侏羅紀的",
+        "src": [
+          "s9"
+        ]
+      },
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「侏羅紀」的名稱來自法國與瑞士邊界的侏羅山，由法國科學家 Alexandre Brongniart 在 1829 年提出",
+        "src": [
+          "s10"
+        ]
+      },
+      {
+        "text": "劍龍和暴龍相隔的時間，比暴龍和人類相隔的時間還久",
+        "src": [
+          "s11"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Jurassic（引用 Sellwood, B. W. & Valdes, P. J. (2008)）",
+        "url": "https://en.wikipedia.org/wiki/Jurassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Jurassic（引用 Frizon de Lamotte, D., et al. (2015)）",
+        "url": "https://en.wikipedia.org/wiki/Jurassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Haq, B. U. (2018). Jurassic sea-level variations: A reappraisal. GSA Today, 28(1)",
+        "url": "https://www.geosociety.org/gsatoday/science/G359A/article.htm",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Jurassic（引用 Zhou (2009), Palaeoworld；Cai et al. (2018)）",
+        "url": "https://en.wikipedia.org/wiki/Jurassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Wikipedia: Jurassic（引用 Pol, D., et al. (2020)）",
+        "url": "https://en.wikipedia.org/wiki/Jurassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Jurassic",
+        "url": "https://en.wikipedia.org/wiki/Jurassic",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Encyclopaedia Britannica: Archaeopteryx",
+        "url": "https://britannica.com/EBchecked/topic/32599/Archaeopteryx",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s9",
+        "title": "Natural History Museum: Debunking dinosaur myths and movie misconceptions",
+        "url": "https://nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s10",
+        "title": "Carnegie Museum of Natural History: Folded Forest – Defining the Jurassic Period",
+        "url": "https://carnegiemnh.org/folded-forest-defining-the-jurassic-period",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s11",
+        "title": "U.S. Geological Survey: Did all the dinosaurs live together?",
+        "url": "https://pubs.usgs.gov/gip/dinosaurs/together.html",
+        "license": "公有領域",
+        "accessed": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "cretaceous",
+    "type": "period",
+    "name_zh": "白堊紀",
+    "name_en": "Cretaceous",
+    "parent": "mesozoic",
+    "time_range": {
+      "start_mya": 143.1,
+      "start_uncertainty": 0.6,
+      "end_mya": 66.0,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "早期",
+        "start_mya": 143.1,
+        "start_uncertainty": 0.6,
+        "end_mya": 100.5,
+        "end_uncertainty": 0.1
+      },
+      {
+        "name": "晚期",
+        "start_mya": 100.5,
+        "start_uncertainty": 0.1,
+        "end_mya": 66.0
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "氣候相對溫暖，地球大致沒有冰",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "北美洲和其他大陸分開；內陸海道把北美洲分成西邊的拉臘米迪亞和東邊的阿帕拉契亞",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": {
+        "text": "海平面很高；海侵最高峰時，現今陸地有三分之一被海水淹沒",
+        "src": [
+          "s4"
+        ]
+      },
+      "plants": {
+        "text": "開花植物在白堊紀出現，到白堊紀末成為陸地植物的主要類群；開花植物的起源目前仍不確定",
+        "src": [
+          "s5"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "tyrannosaurus",
+      "triceratops",
+      "velociraptor",
+      "spinosaurus"
+    ],
+    "key_events": [
+      {
+        "name": "恐龍多樣性高峰",
+        "text": "化石紀錄顯示恐龍多樣性在晚白堊世坎帕期中晚段達到高峰。之後看起來的下降，研究認為主要是化石取樣不足造成，不代表恐龍在大滅絕前已經衰退",
+        "src": [
+          "s6"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "白堊是一種柔軟、白色、多孔的石灰岩，主要由有孔蟲、顆石藻這類海中浮游生物的微小方解石外殼碎片，堆積在海底形成",
+        "src": [
+          "s7"
+        ]
+      },
+      {
+        "text": "「白堊紀」的名稱來自拉丁文 creta，意思就是「白堊」",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "text": "白堊紀形成的白堊，比顯生宙其他任何時期都多",
+        "src": [
+          "s9"
+        ]
+      },
+      {
+        "text": "科學家在印度晚白堊世的恐龍糞便化石中找到了草的植物矽酸體，推測糞便來自泰坦巨龍類",
+        "src": [
+          "s10"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Cretaceous（引用 Rodríguez-López, J. P., et al. (2016)）",
+        "url": "https://en.wikipedia.org/wiki/Cretaceous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Cretaceous（引用 Brownstein, C. D. (2018)）",
+        "url": "https://en.wikipedia.org/wiki/Cretaceous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Cretaceous（引用 Dixon, D., et al. (2001)）",
+        "url": "https://en.wikipedia.org/wiki/Cretaceous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Cretaceous（引用 Coiro, M., et al. (2019)）",
+        "url": "https://en.wikipedia.org/wiki/Cretaceous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Chiarenza, A. A., et al. (2019). Ecological niche modelling does not support climatically-driven dinosaur diversity decline before the Cretaceous/Paleogene mass extinction. Nature Communications, 10, 1091",
+        "url": "https://www.nature.com/articles/s41467-019-08997-2",
+        "license": "CC BY 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Chalk（引用 Jackson, J. A. (Ed.) (1997). Glossary of Geology；Boggs, S. (2006). Principles of Sedimentology and Stratigraphy）",
+        "url": "https://en.wikipedia.org/wiki/Chalk",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Wikipedia: Cretaceous（引用 Glossary of Geology (1972)）",
+        "url": "https://en.wikipedia.org/wiki/Cretaceous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s9",
+        "title": "Wikipedia: Cretaceous（引用 Stanley, S. M. (1999)）",
+        "url": "https://en.wikipedia.org/wiki/Cretaceous",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s10",
+        "title": "Dinosaur coprolites and the early evolution of grasses and grazers (2005). Science, 310, 1177",
+        "url": "https://ui.adsabs.harvard.edu/abs/2005Sci...310.1177P/abstract",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "myths.signature": "查無合適的迷思題材"
+    }
+  },
+  {
+    "id": "paleogene",
+    "type": "period",
+    "name_zh": "古近紀",
+    "name_en": "Paleogene",
+    "parent": "cenozoic",
+    "time_range": {
+      "start_mya": 66.0,
+      "end_mya": 23.04,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "古新世",
+        "start_mya": 66.0,
+        "end_mya": 56.0
+      },
+      {
+        "name": "始新世",
+        "start_mya": 56.0,
+        "end_mya": 33.9
+      },
+      {
+        "name": "漸新世",
+        "start_mya": 33.9,
+        "end_mya": 23.04
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "古新世與始新世交界時，全球氣溫在「古新世–始新世極熱事件」中急遽上升；之後在中晚始新世緩慢降溫，約 3700 萬年前南極開始形成冰層；到始新世與漸新世交界，全球進入冰室狀態",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "印度和亞洲碰撞，約 4000 萬至 5000 萬年前喜馬拉雅山開始形成；南極洲孤立在南極地區，冰川開始覆蓋整個大陸",
+        "src": [
+          "s3",
+          "s4"
+        ]
+      },
+      "sea_level": {
+        "text": "漸新世中期全球海平面下降，顯示南極冰層大幅擴張；海平面低的時候，白令海峽形成陸橋",
+        "src": [
+          "s5"
+        ]
+      },
+      "plants": {
+        "text": "北美洲和歐亞大陸的熱帶、亞熱帶森林被乾燥林地取代；草本植物（例如艾屬）開始大量出現，取代熱帶植物",
+        "src": [
+          "s6"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "modern_bird",
+      "nautilus"
+    ],
+    "key_events": [
+      {
+        "name": "哺乳類多樣化",
+        "text": "哺乳類從小型、構造簡單的動物，多樣化成高度多樣的類群",
+        "src": [
+          "s7"
+        ]
+      },
+      {
+        "name": "鳥類多樣化",
+        "text": "鳥類從大滅絕後倖存的極少數類群迅速多樣化",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "name": "巴基鯨",
+        "text": "約 5000 萬年前的巴基鯨被稱為「第一隻鯨」，但牠是用四條腿走路的陸生哺乳類，化石發現於巴基斯坦",
+        "src": [
+          "s9"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": {
+        "myth": "哺乳類是在恐龍滅絕之後才出現的",
+        "fact": "有研究認為最早的哺乳類約 2.25 億年前就已出現，早在三疊紀；恐龍滅絕後，哺乳類才從小型、構造簡單的動物多樣化成高度多樣的類群",
+        "src": [
+          "s10",
+          "s7"
+        ]
+      },
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「古近紀」（Paleogene）的英文名稱來自希臘文，意思是「古老的出生」",
+        "src": [
+          "s11"
+        ]
+      },
+      {
+        "text": "鯨和河馬是彼此現存最近的親戚，DNA 分析支持這個關係，兩者的共同祖先生活在約 5500 萬年前",
+        "src": [
+          "s12",
+          "s13"
+        ]
+      },
+      {
+        "text": "鯨和河馬都有光滑、幾乎無毛的皮膚，但研究發現這是兩者各自獨立演化出來的，不是從共同祖先遺傳來的",
+        "src": [
+          "s12"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Paleogene（引用 Torsvik & Cocks (2017)；Scotese et al. (2021)；Stanley & Luczaj (2015)）",
+        "url": "https://en.wikipedia.org/wiki/Paleogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "U.S. Geological Survey: The Himalayas: Two continents collide",
+        "url": "https://pubs.usgs.gov/gip/dynamic/himalaya.html",
+        "license": "公有領域",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Paleogene（引用 Stanley, S. M. & Luczaj, J. A. (2015). Earth System Science）",
+        "url": "https://en.wikipedia.org/wiki/Paleogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Paleogene（引用 Stanley & Luczaj (2015)；Torsvik & Cocks (2017)）",
+        "url": "https://en.wikipedia.org/wiki/Paleogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Wikipedia: Paleogene（引用 Stanley & Luczaj (2015)；Traverse, A. (1988). Paleopalynology）",
+        "url": "https://en.wikipedia.org/wiki/Paleogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Paleogene（引用 Meredith, R. W., et al. (2011). Science）",
+        "url": "https://en.wikipedia.org/wiki/Paleogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Wikipedia: Paleogene（引用 Stiller, J., et al. (2024). Nature）",
+        "url": "https://en.wikipedia.org/wiki/Paleogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s9",
+        "title": "American Museum of Natural History: Pakicetus: The First Whale",
+        "url": "https://www.amnh.org/explore/news-blogs/first-whale-pakicetus",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s10",
+        "title": "Natural History Museum (2022). Earliest known mammal is identified using fossil tooth records（報導 Cabreira, S. F., et al. (2022). Journal of Anatomy）",
+        "url": "https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s11",
+        "title": "Encyclopaedia Britannica: Paleogene Period",
+        "url": "https://www.britannica.com/science/Paleogene-Period",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s12",
+        "title": "American Museum of Natural History (2021). Skin Deep: New Study Suggests Aquatic Skin Adaptations of Whales and Hippos Evolved Independently（報導 Current Biology 的研究）",
+        "url": "https://www.amnh.org/about/press-center/skin-adaptations-whales-hippos",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s13",
+        "title": "UC Berkeley News (2005). Scientists find missing link between whale and its closest relative, the hippo（報導 Boisserie, J.-R., et al. (2005). PNAS, 102, 1537）",
+        "url": "https://newsarchive.berkeley.edu/news/media/releases/2005/01/24_hippos.shtml",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "neogene",
+    "type": "period",
+    "name_zh": "新近紀",
+    "name_en": "Neogene",
+    "parent": "cenozoic",
+    "time_range": {
+      "start_mya": 23.04,
+      "end_mya": 2.58,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "中新世",
+        "start_mya": 23.04,
+        "end_mya": 5.333
+      },
+      {
+        "name": "上新世",
+        "start_mya": 5.333,
+        "end_mya": 2.58
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "早中新世相對涼爽；中中新世出現氣候最適期，和哥倫比亞河玄武岩大量噴發有關；之後晚中新世因二氧化碳濃度下降而降溫",
+        "src": [
+          "s2"
+        ]
+      },
+      "geography": {
+        "text": "巴拿馬地峽在約 280 萬年前形成，連接北美洲和南美洲，大規模的陸地動物遷徙在約 270 萬年前之前就已開始；喜馬拉雅山至今每年仍上升超過 1 公分",
+        "src": [
+          "s3",
+          "s4"
+        ]
+      },
+      "sea_level": {
+        "text": "晚上新世降溫時，海平面下降，又進一步加劇降溫，形成正回饋",
+        "src": [
+          "s5"
+        ]
+      },
+      "plants": {
+        "text": "中新世森林縮小、草原擴張；過去 1000 萬年間，C4 植物在草原上擴張並占主導地位",
+        "src": [
+          "s6",
+          "s7"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "modern_bird"
+    ],
+    "key_events": [
+      {
+        "name": "人族出現",
+        "text": "最早的人族（人類的祖先）在新近紀末期出現於非洲",
+        "src": [
+          "s8"
+        ]
+      },
+      {
+        "name": "巨齒鯊",
+        "text": "巨齒鯊生活在約 2300 萬至 360 萬年前，幾乎遍布所有海洋，最大的個體約 18 公尺長",
+        "src": [
+          "s9"
+        ]
+      },
+      {
+        "name": "適應草原的動物",
+        "text": "為了適應草原，有些馬演化出高齒冠的牙齒，用來吃磨損牙齒的草；許多植食動物的腿變得更長、跑得更快",
+        "src": [
+          "s6"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「新近紀」（Neogene）的名稱由奧地利古生物學家 Moritz Hörnes 在 1853 年提出，來自希臘文的「新」和「出生」",
+        "src": [
+          "s10"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Neogene（引用 Scotese et al. (2021)；Kasbohm, J. & Schoene, B. (2018). Science Advances；Tanner et al. (2020)）",
+        "url": "https://en.wikipedia.org/wiki/Neogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "ScienceDaily (2016). Recent connection between North and South America reaffirmed（報導 Formation of the Isthmus of Panama (2016). Science Advances）",
+        "url": "https://www.sciencedaily.com/releases/2016/08/160817142751.htm",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "U.S. Geological Survey: The Himalayas: Two continents collide",
+        "url": "https://pubs.usgs.gov/gip/dynamic/himalaya.html",
+        "license": "公有領域",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Neogene（引用 De Vleeschouwer, D., et al. (2018). Earth and Planetary Science Letters）",
+        "url": "https://en.wikipedia.org/wiki/Neogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Florida Museum of Natural History: Fossil Horses – Miocene",
+        "url": "https://www.floridamuseum.ufl.edu/fossil-horses/time-scales/miocene",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Wikipedia: Neogene（引用 Palazzesi, L., et al. (2022). Nature Communications）",
+        "url": "https://en.wikipedia.org/wiki/Neogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Wikipedia: Neogene（引用 Spoor, F., et al. (2015). Nature）",
+        "url": "https://en.wikipedia.org/wiki/Neogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s9",
+        "title": "Smithsonian Ocean Portal: Megalodon",
+        "url": "https://ocean.si.edu/node/110313",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s10",
+        "title": "Wikipedia: Neogene（引用 Hörnes, M. (1853). Neues Jahrbuch für Mineralogie, Geognosie, Geologie und Petrefaktenkunde）",
+        "url": "https://en.wikipedia.org/wiki/Neogene",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "myths.signature": "巨齒鯊迷思經討論刪除，查無其他合適題材"
+    }
+  },
+  {
+    "id": "quaternary",
+    "type": "period",
+    "name_zh": "第四紀",
+    "name_en": "Quaternary",
+    "parent": "cenozoic",
+    "time_range": {
+      "start_mya": 2.58,
+      "end_mya": 0,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [
+      {
+        "name": "更新世",
+        "start_mya": 2.58,
+        "end_mya": 0.0117
+      },
+      {
+        "name": "全新世",
+        "start_mya": 0.0117,
+        "end_mya": 0
+      }
+    ],
+    "environment": {
+      "climate": {
+        "text": "大陸冰層隨米蘭科維奇循環反覆增長和消退，發生了數十次主要的冰期與間冰期",
+        "src": [
+          "s2",
+          "s3"
+        ]
+      },
+      "geography": {
+        "text": "冰期時，北半球大片地區被數公里厚的冰覆蓋",
+        "src": [
+          "s3"
+        ]
+      },
+      "sea_level": {
+        "text": "末次冰盛期時，海平面比現在低約 120 公尺；最重要的陸橋連接了亞洲和北美洲，也就是現在的白令海峽",
+        "src": [
+          "s3"
+        ]
+      },
+      "plants": {
+        "text": "冰河附近是凍原和永凍土，更遠處形成廣大、乾冷的草原",
+        "src": [
+          "s3"
+        ]
+      }
+    },
+    "event_kind": null,
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [
+      "platypus",
+      "modern_bird"
+    ],
+    "key_events": [
+      {
+        "name": "大型哺乳類滅絕",
+        "text": "晚更新世全球發生大型哺乳類大滅絕",
+        "src": [
+          "s4"
+        ]
+      },
+      {
+        "name": "更新世與全新世",
+        "text": "第四紀除了最近 11,700 年的全新世，其餘都屬於更新世",
+        "src": [
+          "s3",
+          "s1"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": {
+        "myth": "地球只經歷過一次冰河時期",
+        "fact": "光是第四紀就發生了數十次主要的冰期與間冰期",
+        "src": [
+          "s3"
+        ]
+      },
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "「第四紀」的名稱由 Jules Desnoyers 在 1829 年提出",
+        "src": [
+          "s5"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Quaternary（引用 Denton, G. H., et al. (2010). Science）",
+        "url": "https://en.wikipedia.org/wiki/Quaternary",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Encyclopaedia Britannica: Quaternary",
+        "url": "https://www.britannica.com/science/Quaternary",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Quaternary（引用 Barnosky, A. D., et al. (2004). Science）",
+        "url": "https://en.wikipedia.org/wiki/Quaternary",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Quaternary（引用 Desnoyers, J. (1829). Annales des Sciences Naturelles）",
+        "url": "https://en.wikipedia.org/wiki/Quaternary",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "earth_formation",
+    "type": "event",
+    "name_zh": "地球形成",
+    "name_en": "Formation of the Earth",
+    "parent": null,
+    "time_range": {
+      "start_mya": 4540,
+      "end_mya": 4540,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": null,
+    "event_kind": "里程碑",
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [
+      {
+        "name": "地球的年齡",
+        "text": "地球的年齡約 45.4 億年，誤差小於 1%，由隕石與地球最古老鉛礦的鉛同位素比例推算",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "U.S. Geological Survey, Age of the Earth",
+        "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+        "license": "公有領域",
+        "accessed": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": "cambrian_explosion",
+    "type": "event",
+    "name_zh": "寒武紀大爆發",
+    "name_en": "Cambrian explosion",
+    "parent": null,
+    "time_range": {
+      "start_mya": 538.8,
+      "start_uncertainty": 0.6,
+      "start_approx": true,
+      "end_mya": 538.8,
+      "end_uncertainty": 0.6,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": null,
+    "event_kind": "里程碑",
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [
+      {
+        "name": "寒武紀大爆發",
+        "text": "寒武紀早期演化快速，現代大多數動物門的最早代表在這時出現",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-10"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Cambrian（引用 Zhuravlev (2018)；Butterfield, N. J. (2007). Palaeontology）",
+        "url": "https://en.wikipedia.org/wiki/Cambrian",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ]
+  },
+  {
+    "id": "end_permian_extinction",
+    "type": "event",
+    "name_zh": "二疊紀末大滅絕",
+    "name_en": "End-Permian mass extinction",
+    "parent": null,
+    "time_range": {
+      "start_mya": 251.941,
+      "start_uncertainty": 0.037,
+      "end_mya": 251.88,
+      "end_uncertainty": 0.031,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": null,
+    "event_kind": "大滅絕",
+    "causes": [
+      {
+        "name": "西伯利亞暗色岩噴發",
+        "text": "西伯利亞暗色岩的洪流玄武岩大規模噴發",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "name": "全球暖化",
+        "text": "大氣二氧化碳濃度從約 400 ppm 升到約 2500 ppm，全球升溫",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "海洋酸化與缺氧",
+        "text": "海洋酸化，海水缺氧並含有硫化物",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "name": "火山灰定年",
+        "text": "中國浙江煤山剖面火山灰層的鋯石鈾鉛定年，確定滅絕發生在 2.51941 億至 2.51880 億年前之間",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "碳同位素",
+        "text": "全球的碳同位素比例急遽下降，和滅絕同時發生",
+        "src": [
+          "s4"
+        ]
+      }
+    ],
+    "effects": [
+      {
+        "name": "物種大量消失",
+        "text": "81% 的海洋物種、70% 的陸生脊椎動物物種消失",
+        "src": [
+          "s5"
+        ]
+      },
+      {
+        "name": "昆蟲滅絕",
+        "text": "這是已知規模最大的昆蟲滅絕",
+        "src": [
+          "s6"
+        ]
+      },
+      {
+        "name": "三葉蟲消失",
+        "text": "三葉蟲約在 2.52 億年前從化石紀錄中消失，時間和這次大滅絕吻合；滅絕發生時三葉蟲的數量已經很少",
+        "src": [
+          "s7"
+        ]
+      }
+    ],
+    "representative_species": [],
+    "key_events": [],
+    "myths": {
+      "signature": {
+        "myth": "讓恐龍滅絕的那次大滅絕，是地球史上最嚴重的",
+        "fact": "二疊紀末大滅絕才是已知最嚴重的大滅絕：約 81% 的海洋物種和 70% 的陸生脊椎動物物種消失，也是已知規模最大的昆蟲滅絕",
+        "src": [
+          "s8",
+          "s5",
+          "s6"
+        ]
+      },
+      "others": []
+    },
+    "fun_facts": [],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Burgess, S. D., Bowring, S., & Shen, S. (2014). High-precision timeline for Earth's most severe extinction. PNAS, 111(9), 3316–3321",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948271",
+        "license": "版權所有",
+        "accessed": "2026-11-12"
+      },
+      {
+        "id": "s2",
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Burgess et al. (2014) 等）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Wu, Y., et al. (2021). Nature Communications）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s4",
+        "title": "Wikipedia: Permian–Triassic extinction event",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s5",
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Stanley (2016)；Sahney & Benton (2008)）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s6",
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Labandeira, C. C.）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s7",
+        "title": "Live Science: Why did trilobites go extinct?",
+        "url": "https://www.livescience.com/why-trilobites-went-extinct.html",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s8",
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Erwin, D. H. (1990)；Chen, Z.-Q. & Richoz, S. (2019)）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-11-13"
+      }
+    ],
+    "checked_empty": {
+      "fun_facts": "「大死亡」別名查無來源，查無其他合適題材"
+    }
+  },
+  {
+    "id": "dinosaurs_appear",
+    "type": "event",
+    "name_zh": "恐龍出現",
+    "name_en": "Origin of dinosaurs",
+    "parent": null,
+    "time_range": {
+      "start_mya": 233,
+      "start_approx": true,
+      "end_mya": 233,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": null,
+    "event_kind": "里程碑",
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [
+      {
+        "name": "恐龍出現",
+        "text": "已知最古老的蜥臀類恐龍約 2.33 億年前出現；巴西南部和阿根廷的三疊紀恐龍化石屬於全世界最古老的一批",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Desojo, J. B., et al. (2020). The Late Triassic Ischigualasto Formation at Cerro Las Lajas (La Rioja, Argentina): fossil tetrapods, high-resolution chronostratigraphy, and faunal correlations. Scientific Reports, 10",
+        "url": "https://doi.org/10.1038/s41598-020-67854-1",
+        "license": "CC BY 4.0",
+        "accessed": "2026-11-12"
+      },
+      {
+        "id": "s2",
+        "title": "Langer, M. C., Ramezani, J., & Da Rosa, Á. A. S. (2018). U-Pb age constraints on dinosaur rise from south Brazil. Gondwana Research, 57, 133–140",
+        "url": "https://doi.org/10.1016/j.gr.2018.01.005",
+        "license": "版權所有",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "end_cretaceous_extinction",
+    "type": "event",
+    "name_zh": "白堊紀末大滅絕",
+    "name_en": "Cretaceous–Paleogene extinction event",
+    "parent": null,
+    "time_range": {
+      "start_mya": 66.052,
+      "start_uncertainty": 0.043,
+      "end_mya": 66.052,
+      "end_uncertainty": 0.043,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": null,
+    "event_kind": "大滅絕",
+    "causes": [
+      {
+        "name": "小行星撞擊",
+        "text": "一顆寬約 10 到 15 公里的小行星撞擊地球，被認為是這次大滅絕的主因",
+        "src": [
+          "s3",
+          "s4"
+        ]
+      },
+      {
+        "name": "德干暗色岩",
+        "text": "同一時期，印度德干暗色岩有長達兩百萬年的大量火山活動；2020 年結合氣候與棲地模型的研究認為主因仍是小行星撞擊，火山造成的暖化反而可能減輕了撞擊的衝擊",
+        "src": [
+          "s3",
+          "s4"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "name": "地層裡的銥",
+        "text": "交界黏土層的銥含量異常高，Alvarez 團隊在世界各地的交界地層都找到這個現象",
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "name": "希克蘇魯伯隕石坑",
+        "text": "小行星撞在今天墨西哥外海，留下希克蘇魯伯隕石坑",
+        "src": [
+          "s3",
+          "s4",
+          "s5"
+        ]
+      }
+    ],
+    "effects": [
+      {
+        "name": "大量動物消失",
+        "text": "地球上約 75% 的動物，包括恐龍，在同一時間突然消失",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "非鳥類恐龍滅絕",
+        "text": "所有非鳥類恐龍都滅絕了，但恐龍以鳥類的形式活了下來",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "name": "撞擊冬天",
+        "text": "撞擊揚起的煤灰傳遍全球，照到地面的陽光減少，植物生長受到影響；氣候模擬顯示撞擊造成長時間的寒冷冬天，全球大部分地區不再適合恐龍生存",
+        "src": [
+          "s3",
+          "s4"
+        ]
+      }
+    ],
+    "representative_species": [],
+    "key_events": [],
+    "myths": {
+      "signature": {
+        "myth": "恐龍已經全部滅絕了",
+        "fact": "滅絕的是非鳥類恐龍，恐龍以鳥類的形式活了下來",
+        "src": [
+          "s3"
+        ]
+      },
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "撞擊地球的小行星，寬度估計有 10 到 15 公里",
+        "src": [
+          "s3"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Sprain, C. J., et al. (2019). The eruptive tempo of Deccan volcanism in relation to the Cretaceous-Paleogene boundary. Science, 363, 866–870",
+        "url": "https://par.nsf.gov/servlets/purl/10111636",
+        "license": "版權所有",
+        "accessed": "2026-11-12"
+      },
+      {
+        "id": "s2",
+        "title": "Alvarez, L. W., Alvarez, W., Asaro, F., & Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous-Tertiary extinction. Science, 208, 1095–1108",
+        "url": "https://mantleplumes.awh.durham.ac.uk/WebDocuments/Alvarez1980.pdf",
+        "license": "版權所有",
+        "accessed": "2026-11-13"
+      },
+      {
+        "id": "s3",
+        "title": "Osterloff, E. Natural History Museum: How an asteroid ended the age of the dinosaurs",
+        "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+        "license": "版權所有",
+        "accessed": "2026-12-10"
+      },
+      {
+        "id": "s4",
+        "title": "Chiarenza, A. A., Farnsworth, A., Mannion, P. D., Lunt, D. J., Valdes, P. J., Morgan, J. V., & Allison, P. A. (2020). Asteroid impact, not volcanism, caused the end-Cretaceous dinosaur extinction. PNAS, 117(29), 17084–17093",
+        "url": "https://doi.org/10.1073/pnas.2006087117",
+        "license": "CC BY-NC-ND 4.0",
+        "accessed": "2026-12-10"
+      },
+      {
+        "id": "s5",
+        "title": "University College London (2020). Asteroid impact, not volcanoes, made the Earth uninhabitable for dinosaurs（報導 Chiarenza 等人 (2020)）",
+        "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/news/2020/jun/asteroid-impact-not-volcanoes-made-earth-uninhabitable-dinosaurs",
+        "license": "版權所有",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "humans_appear",
+    "type": "event",
+    "name_zh": "人類出現",
+    "name_en": "Appearance of Homo sapiens",
+    "parent": null,
+    "time_range": {
+      "start_mya": 0.315,
+      "start_uncertainty": 0.034,
+      "start_approx": true,
+      "end_mya": 0.315,
+      "end_uncertainty": 0.034,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ]
+    },
+    "stages": [],
+    "environment": null,
+    "event_kind": "里程碑",
+    "causes": [],
+    "evidence": [],
+    "effects": [],
+    "representative_species": [],
+    "key_events": [
+      {
+        "name": "人類出現",
+        "text": "摩洛哥伊羅島山出土的智人化石約 31.5 萬年前（誤差 ±3.4 萬年），是已知最古老的智人化石",
+        "src": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [],
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. Nature, 546, 293–296",
+        "url": "https://doi.org/10.1038/nature22335",
+        "license": "版權所有",
+        "accessed": "2026-12-07"
+      },
+      {
+        "id": "s2",
+        "title": "Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature, 546, 289–292",
+        "url": "https://doi.org/10.1038/nature22336",
+        "license": "版權所有",
+        "accessed": "2026-12-07"
+      },
+      {
+        "id": "s3",
+        "title": "Nature News (2017). Oldest Homo sapiens fossil claim rewrites our species' history",
+        "url": "https://www.nature.com/articles/nature.2017.22114",
+        "license": "版權所有",
+        "accessed": "2026-11-12"
+      }
+    ]
+  }
+]

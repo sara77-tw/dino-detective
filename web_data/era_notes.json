@@ -1,0 +1,408 @@
+{
+  "古生代": {
+    "title": "生命登上舞台",
+    "lead": "古生代從約 5.4 億年前開始，到約 2.52 億年前結束。這段時間裡，動物在海洋中大量出現，生物也一步步登上陸地。",
+    "points_title": "這段時間發生了什麼？",
+    "points": [
+      {
+        "name": "寒武紀大爆發",
+        "text": "寒武紀早期演化快速，現代大多數動物門的最早代表都在這時出現。"
+      },
+      {
+        "name": "生物登上陸地",
+        "text": "許多不同的生物在古生代中期各自適應了陸地生活；脊椎動物登陸則從泥盆紀的兩棲類開始。"
+      },
+      {
+        "name": "魚類時代",
+        "text": "泥盆紀有時被稱為「魚類時代」，最早的四足動物也在泥盆紀出現。"
+      },
+      {
+        "name": "最早的森林",
+        "text": "泥盆紀的枝蕨類樹木形成了地球史上最早的森林；到了石炭紀，鱗木可以長到 40 公尺高。"
+      },
+      {
+        "name": "盤古大陸",
+        "text": "板塊運動把各陸塊擠在一起，到二疊紀合併成超大陸盤古大陸。"
+      }
+    ],
+    "closing": "古生代在二疊紀末大滅絕中結束，那是已知最嚴重的一次大滅絕。",
+    "sources": [
+      {
+        "title": "International Commission on Stratigraphy, International Chronostratigraphic Chart v2026/06",
+        "url": "https://stratigraphy.org/ICSchart/ChronostratChart2026-06.pdf"
+      },
+      {
+        "title": "Wikipedia: Cambrian（引用 Zhuravlev (2018)；Butterfield, N. J. (2007). Palaeontology）",
+        "url": "https://en.wikipedia.org/wiki/Cambrian"
+      },
+      {
+        "title": "Encyclopaedia Britannica: Paleozoic Era",
+        "url": "https://www.britannica.com/science/Paleozoic-Era"
+      },
+      {
+        "title": "Encyclopaedia Britannica: Devonian Period",
+        "url": "https://www.britannica.com/science/Devonian-Period"
+      },
+      {
+        "title": "Wikipedia: Devonian（引用 Cohen et al. (2013). Episodes）",
+        "url": "https://en.wikipedia.org/wiki/Devonian"
+      },
+      {
+        "title": "Wikipedia: Devonian（引用 Davies, McMahon & Berry (2024). Journal of the Geological Society；Capel et al. (2022). Earth-Science Reviews）",
+        "url": "https://en.wikipedia.org/wiki/Devonian"
+      },
+      {
+        "title": "Encyclopaedia Britannica: Lepidodendron",
+        "url": "https://www.britannica.com/plant/Lepidodendron"
+      },
+      {
+        "title": "UCMP Berkeley: The Permian",
+        "url": "https://ucmp.berkeley.edu/permian/permian.html"
+      },
+      {
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Erwin, D. H. (1990)；Chen, Z.-Q. & Richoz, S. (2019)）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+      }
+    ]
+  },
+  "二疊紀末大滅絕": {
+    "title": "地球史上最嚴重的大滅絕",
+    "lead": "約 2.52 億年前，81% 的海洋物種和 70% 的陸生脊椎動物物種消失，這是已知最嚴重的大滅絕。",
+    "points_title": "發生了什麼？",
+    "points": [
+      {
+        "name": "西伯利亞火山噴發",
+        "text": "今天的西伯利亞一帶發生大規模的玄武岩噴發。"
+      },
+      {
+        "name": "全球暖化",
+        "text": "大氣中的二氧化碳從約 400 ppm 升到約 2500 ppm，全球升溫。"
+      },
+      {
+        "name": "海洋酸化與缺氧",
+        "text": "海水變酸，而且缺氧、含有硫化物。"
+      },
+      {
+        "name": "三葉蟲消失",
+        "text": "存在超過 2.5 億年的三葉蟲，在這時從化石紀錄中消失。"
+      }
+    ],
+    "closing": "這也是已知規模最大的一次昆蟲滅絕。",
+    "sources": [
+      {
+        "title": "Burgess, S. D., Bowring, S., & Shen, S. (2014). High-precision timeline for Earth's most severe extinction. PNAS, 111(9), 3316–3321",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3948271"
+      },
+      {
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Stanley (2016)；Sahney & Benton (2008)）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+      },
+      {
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Erwin, D. H. (1990)；Chen, Z.-Q. & Richoz, S. (2019)）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+      },
+      {
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Burgess et al. (2014) 等）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+      },
+      {
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Wu, Y., et al. (2021). Nature Communications）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+      },
+      {
+        "title": "Wikipedia: Permian–Triassic extinction event",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+      },
+      {
+        "title": "Live Science: Why did trilobites go extinct?",
+        "url": "https://www.livescience.com/why-trilobites-went-extinct.html"
+      },
+      {
+        "title": "Natural History Museum: How trilobites conquered prehistoric oceans",
+        "url": "https://www.nhm.ac.uk/discover/how-trilobites-conquered-prehistoric-oceans.html"
+      },
+      {
+        "title": "Wikipedia: Permian–Triassic extinction event（引用 Labandeira, C. C.）",
+        "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+      }
+    ]
+  },
+  "三疊紀": {
+    "title": "恐龍登場",
+    "lead": "大滅絕之後，地球進入三疊紀。已知最古老的恐龍約在 2.33 億年前出現，巴西南部和阿根廷的三疊紀恐龍化石屬於全世界最古老的一批。",
+    "points_title": "三疊紀的世界",
+    "points": [
+      {
+        "name": "炎熱的超級大陸",
+        "text": "各大陸聚合成盤古大陸，氣候大致炎熱乾燥，內陸有大片沙漠，兩極沒有冰。"
+      },
+      {
+        "name": "恐龍還不是主角",
+        "text": "當時鱷類的親戚在許多生態系中比恐龍數量更多，有時種類也更多。"
+      },
+      {
+        "name": "最早的哺乳類",
+        "text": "有研究認為，最早的哺乳類是約 2.25 億年前生活在巴西的巴西齒獸。"
+      }
+    ],
+    "closing": "恐龍熬過三疊紀末的大滅絕，到了早侏羅世，才成為全世界陸地上的主要脊椎動物。",
+    "sources": [
+      {
+        "title": "Desojo, J. B., et al. (2020). The Late Triassic Ischigualasto Formation at Cerro Las Lajas (La Rioja, Argentina): fossil tetrapods, high-resolution chronostratigraphy, and faunal correlations. Scientific Reports, 10",
+        "url": "https://doi.org/10.1038/s41598-020-67854-1"
+      },
+      {
+        "title": "Langer, M. C., Ramezani, J., & Da Rosa, Á. A. S. (2018). U-Pb age constraints on dinosaur rise from south Brazil. Gondwana Research, 57, 133–140",
+        "url": "https://doi.org/10.1016/j.gr.2018.01.005"
+      },
+      {
+        "title": "Wikipedia: Triassic（引用 Torsvik, T. H. & Cocks, L. R. M. (2017). Earth History and Palaeogeography. Cambridge University Press）",
+        "url": "https://en.wikipedia.org/wiki/Triassic"
+      },
+      {
+        "title": "Wikipedia: Triassic（引用 Dell'Amore, C. (2012). National Geographic）",
+        "url": "https://en.wikipedia.org/wiki/Triassic"
+      },
+      {
+        "title": "Encyclopaedia Britannica: Triassic Period – Paleoclimate",
+        "url": "https://www.britannica.com/science/Triassic-Period/Paleoclimate"
+      },
+      {
+        "title": "Bristol University News (2008). Dinosaurs were lucky（報導 Brusatte, S. L., Benton, M. J., Ruta, M., & Lloyd, G. T. (2008). Superiority, competition, and opportunism in the evolutionary radiation of dinosaurs. Science）",
+        "url": "https://www.bristol.ac.uk/news/2008/5884.html"
+      },
+      {
+        "title": "Natural History Museum (2022). Earliest known mammal is identified using fossil tooth records（報導 Cabreira, S. F., et al. (2022). Journal of Anatomy）",
+        "url": "https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html"
+      }
+    ]
+  },
+  "侏羅紀": {
+    "title": "巨人的時代",
+    "lead": "侏羅紀比現在溫暖約 5–10°C，盤古大陸開始分裂，巨大的植食恐龍成為陸地的主角。",
+    "points_title": "侏羅紀的世界",
+    "points": [
+      {
+        "name": "大陸分裂",
+        "text": "盤古大陸開始裂成兩塊，最早裂開的是北美洲和非洲之間。"
+      },
+      {
+        "name": "還沒有花的森林",
+        "text": "森林以針葉樹為主，蘇鐵和銀杏類很多樣；目前沒有被廣泛接受的侏羅紀開花植物化石。"
+      },
+      {
+        "name": "巨型蜥腳類",
+        "text": "腕龍這類蜥腳類成為陸地上主要的大型植食動物。"
+      },
+      {
+        "name": "始祖鳥",
+        "text": "約 1.5 億年前的始祖鳥同時有牙齒、骨質長尾和羽毛翅膀，化石全部出自德國巴伐利亞。"
+      }
+    ],
+    "closing": "劍龍和暴龍相隔的時間，比暴龍和我們相隔的時間還久。",
+    "sources": [
+      {
+        "title": "Wikipedia: Jurassic（引用 Sellwood, B. W. & Valdes, P. J. (2008)）",
+        "url": "https://en.wikipedia.org/wiki/Jurassic"
+      },
+      {
+        "title": "Wikipedia: Jurassic（引用 Frizon de Lamotte, D., et al. (2015)）",
+        "url": "https://en.wikipedia.org/wiki/Jurassic"
+      },
+      {
+        "title": "Wikipedia: Jurassic（引用 Zhou (2009), Palaeoworld；Cai et al. (2018)）",
+        "url": "https://en.wikipedia.org/wiki/Jurassic"
+      },
+      {
+        "title": "Wikipedia: Jurassic（引用 Pol, D., et al. (2020)）",
+        "url": "https://en.wikipedia.org/wiki/Jurassic"
+      },
+      {
+        "title": "Encyclopaedia Britannica: Archaeopteryx",
+        "url": "https://britannica.com/EBchecked/topic/32599/Archaeopteryx"
+      },
+      {
+        "title": "Natural History Museum, Dino Directory: Archaeopteryx",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/archaeopteryx.html"
+      },
+      {
+        "title": "Amgueddfa Cymru – Museum Wales (2011). Archaeopteryx – the missing link between dinosaurs and birds?",
+        "url": "https://museum.wales/articles/1011/Archaeopteryx----y-ddolen-goll-rhwng-deinosoriaid-ac-adar/"
+      },
+      {
+        "title": "U.S. Geological Survey: Did all the dinosaurs live together?",
+        "url": "https://pubs.usgs.gov/gip/dinosaurs/together.html"
+      }
+    ]
+  },
+  "白堊紀": {
+    "title": "恐龍的全盛時期",
+    "lead": "白堊紀氣候溫暖，地球大致沒有冰。暴龍、三角龍、迅猛龍都生活在這個時期。",
+    "points_title": "白堊紀的世界",
+    "points": [
+      {
+        "name": "開花植物出現",
+        "text": "開花植物在白堊紀出現，到白堊紀末成為陸地植物的主要類群。"
+      },
+      {
+        "name": "海平面很高",
+        "text": "海水最高時淹沒了現今陸地的三分之一，一條內陸海道把北美洲分成東西兩半。"
+      },
+      {
+        "name": "恐龍多樣性高峰",
+        "text": "化石紀錄顯示，恐龍的多樣性在晚白堊世達到高峰。"
+      },
+      {
+        "name": "天空與海洋",
+        "text": "天空中有翼展 3–6 公尺的無齒翼龍，海中有最長約 17 公尺的滄龍，牠們都不是恐龍。"
+      }
+    ],
+    "closing": "白堊紀在一次大滅絕中結束，普遍認為原因是一顆小行星撞擊地球。",
+    "sources": [
+      {
+        "title": "Wikipedia: Cretaceous（引用 Rodríguez-López, J. P., et al. (2016)）",
+        "url": "https://en.wikipedia.org/wiki/Cretaceous"
+      },
+      {
+        "title": "Natural History Museum, Dino Directory: Tyrannosaurus",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html"
+      },
+      {
+        "title": "Natural History Museum, Dino Directory: Triceratops",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html"
+      },
+      {
+        "title": "Natural History Museum, Dino Directory: Velociraptor",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/velociraptor.html"
+      },
+      {
+        "title": "Wikipedia: Cretaceous（引用 Coiro, M., et al. (2019)）",
+        "url": "https://en.wikipedia.org/wiki/Cretaceous"
+      },
+      {
+        "title": "Wikipedia: Cretaceous（引用 Dixon, D., et al. (2001)）",
+        "url": "https://en.wikipedia.org/wiki/Cretaceous"
+      },
+      {
+        "title": "Wikipedia: Cretaceous（引用 Brownstein, C. D. (2018)）",
+        "url": "https://en.wikipedia.org/wiki/Cretaceous"
+      },
+      {
+        "title": "Chiarenza, A. A., et al. (2019). Ecological niche modelling does not support climatically-driven dinosaur diversity decline before the Cretaceous/Paleogene mass extinction. Nature Communications, 10, 1091",
+        "url": "https://www.nature.com/articles/s41467-019-08997-2"
+      },
+      {
+        "title": "Bennett, S. C. (2000). Kansas Geological Survey: Pteranodon",
+        "url": "https://www.kgs.ku.edu/Current/2000/bennett/bennett3.html"
+      },
+      {
+        "title": "American Museum of Natural History: Pteranodon longiceps",
+        "url": "https://www.amnh.org/explore/news-blogs/pteranodon-longiceps"
+      },
+      {
+        "title": "Natural History Museum: The truth about pterosaurs",
+        "url": "https://nhm.ac.uk/discover/the-truth-about-pterosaurs.html"
+      },
+      {
+        "title": "Encyclopaedia Britannica: Mosasaur",
+        "url": "https://www.britannica.com/animal/mosasaur"
+      },
+      {
+        "title": "Osterloff, E. Natural History Museum: How an asteroid ended the age of the dinosaurs",
+        "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html"
+      }
+    ]
+  },
+  "白堊紀末大滅絕": {
+    "title": "恐龍時代的終點",
+    "lead": "約 6600 萬年前，地球上約 75% 的動物在同一時間突然消失，其中包括恐龍。",
+    "points_title": "科學家怎麼知道？",
+    "points": [
+      {
+        "name": "小行星撞擊",
+        "text": "一顆寬約 10 到 15 公里的小行星撞上地球，墨西哥的希克蘇魯伯隕石坑就是這次撞擊留下的。"
+      },
+      {
+        "name": "地層裡的銥",
+        "text": "世界各地這個時期的黏土層，都有含量異常高的銥。"
+      },
+      {
+        "name": "撞擊冬天",
+        "text": "撞擊揚起的煤灰傳遍全球，照到地面的陽光減少，植物生長受到影響；氣候模擬顯示撞擊造成長時間的寒冷冬天，全球大部分地區不再適合恐龍生存。"
+      },
+      {
+        "name": "火山也來湊熱鬧",
+        "text": "同一時期，印度德干暗色岩有長達兩百萬年的大量火山活動；2020 年的研究認為主因仍是小行星撞擊，火山造成的暖化反而可能減輕了撞擊的衝擊。"
+      }
+    ],
+    "closing": "非鳥類恐龍全部滅絕了，但恐龍以鳥類的形式活了下來。",
+    "sources": [
+      {
+        "title": "Osterloff, E. Natural History Museum: How an asteroid ended the age of the dinosaurs",
+        "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html"
+      },
+      {
+        "title": "Alvarez, L. W., Alvarez, W., Asaro, F., & Michel, H. V. (1980). Extraterrestrial cause for the Cretaceous-Tertiary extinction. Science, 208, 1095–1108",
+        "url": "https://mantleplumes.awh.durham.ac.uk/WebDocuments/Alvarez1980.pdf"
+      },
+      {
+        "title": "Chiarenza, A. A., et al. (2020). Asteroid impact, not volcanism, caused the end-Cretaceous dinosaur extinction. PNAS, 117(29), 17084–17093",
+        "url": "https://doi.org/10.1073/pnas.2006087117"
+      }
+    ]
+  },
+  "大滅絕之後": {
+    "title": "麻雀也是恐龍",
+    "lead": "恐龍滅絕之後，哺乳類從小型、構造簡單的動物，演化成今天各式各樣的類群。但恐龍其實沒有完全消失，鳥類就是由獸腳類恐龍演化而來的。",
+    "points_title": "科學家怎麼知道？",
+    "points": [
+      {
+        "name": "羽毛",
+        "text": "1996 年發現的中華龍鳥，是第一種確定有羽毛的非鳥類恐龍。"
+      },
+      {
+        "name": "叉骨",
+        "text": "迅猛龍和鳥類一樣有叉骨。"
+      },
+      {
+        "name": "中空的骨頭",
+        "text": "早期恐龍始盜龍的所有長骨都是中空的。"
+      },
+      {
+        "name": "蛋白質證據",
+        "text": "從暴龍化石萃取的膠原蛋白片段，序列和雞最接近。"
+      }
+    ],
+    "closing": "下次在路邊看到麻雀，牠就是一隻活著的恐龍。",
+    "sources": [
+      {
+        "title": "Wikipedia: Paleogene（引用 Meredith, R. W., et al. (2011). Science）",
+        "url": "https://en.wikipedia.org/wiki/Paleogene"
+      },
+      {
+        "title": "Natural History Museum: How dinosaurs evolved into birds",
+        "url": "https://www.nhm.ac.uk/discover/how-dinosaurs-evolved-into-birds.html"
+      },
+      {
+        "title": "Natural History Museum, Dino Directory: Sinosauropteryx",
+        "url": "https://www.nhm.ac.uk/discover/dino-directory/sinosauropteryx.html"
+      },
+      {
+        "title": "中國科學報 (2022)，光明網轉載：中華龍鳥",
+        "url": "https://m.gmw.cn/2022-01/13/content_35444845.htm"
+      },
+      {
+        "title": "American Museum of Natural History, OLogy: Velociraptor mongoliensis",
+        "url": "https://www.amnh.org/explore/ology/ology-cards/018-velociraptor-mongoliensis"
+      },
+      {
+        "title": "Wikipedia: Eoraptor（引用 Sereno, P. C., Martínez, R. N., & Alcober, O. A. (2013). Journal of Vertebrate Paleontology Memoir 12）",
+        "url": "https://en.wikipedia.org/wiki/Eoraptor"
+      },
+      {
+        "title": "Harvard Medical School (2007). T. rex protein sequenced（報導 Asara, J. M., et al. (2007). Science）",
+        "url": "https://hms.harvard.edu/news/t-rex-protein-sequenced-mass-spec-tour-de-force"
+      }
+    ]
+  }
+}
