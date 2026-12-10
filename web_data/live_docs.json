@@ -4865,7 +4865,7 @@
   {
     "id": "doc_nautilus",
     "title": "鸚鵡螺",
-    "content": "鸚鵡螺（Nautilus）\n鸚鵡螺是海生的頭足類軟體動物，和魷魚、章魚是遠親，不是恐龍。\n生存年代：37.71 百萬年前至現在。\n殼直徑：16–21 公分。\n食性：肉食，捕食魚和蝦蟹，也吃腐肉。\n棲地：印度－太平洋的珊瑚礁斜坡，白天待在最深約 700 公尺，夜晚上升到約 70 公尺。\n化石發現地：美國華盛頓州Hoko River 組。\n有氣室的外殼：殼內分成許多氣室，用來調節浮力。\n90 多隻觸手：觸手沒有吸盤。\n簡單的眼睛：眼睛只能感覺明暗。\n鸚鵡螺有 90 多隻觸手，是頭足類中最多的。\n鸚鵡螺是唯一有外殼的頭足類，成年的殼有 30 個氣室。\n鸚鵡螺靠殼裡的氣室調節浮力，用噴射推進往後游。\n鸚鵡螺在 2018 年被美國列為受威脅物種。\n常見的錯誤說法是「鸚鵡螺是從恐龍時代一路活到現在的活化石」；事實上，鸚鵡螺屬最古老的化石來自晚始新世，是恐龍滅絕之後才出現的；古生代常被拿來比較的，是其他已滅絕的鸚鵡螺類。\n鸚鵡螺常被當成和恐龍同時代的活化石，但鸚鵡螺屬本身的化石只到始新世，是恐龍滅絕之後才出現的。",
+    "content": "鸚鵡螺（Nautilus）\n鸚鵡螺是海生的頭足類軟體動物，和魷魚、章魚是遠親，不是恐龍。\n生存年代：37.71 百萬年前至現在。\n殼直徑：16–21 公分。\n食性：肉食，捕食魚和蝦蟹，也吃腐肉。\n棲地：印度－太平洋的珊瑚礁斜坡，白天待在最深約 700 公尺，夜晚上升到約 70 公尺。\n化石發現地：美國華盛頓州Hoko River 組。\n有氣室的外殼：殼內分成許多氣室，用來調節浮力。\n90 多隻觸手：觸手沒有吸盤。\n簡單的眼睛：眼睛只能感覺明暗。\n鸚鵡螺有 90 多隻觸手，是頭足類中最多的。\n鸚鵡螺是唯一有外殼的頭足類，成年的殼有 30 個氣室。\n鸚鵡螺靠殼裡的氣室調節浮力，用噴射推進往後游。\n鸚鵡螺在 2018 年被美國列為受威脅物種。\n古生代的鸚鵡螺類殼形很多樣，許多是又長又直的殼；現在的鸚鵡螺則是緊密捲曲的殼。\n常見的錯誤說法是「鸚鵡螺是從恐龍時代一路活到現在的活化石」；事實上，鸚鵡螺屬最古老的化石來自晚始新世，是恐龍滅絕之後才出現的；古生代常被拿來比較的，是其他已滅絕的鸚鵡螺類。\n鸚鵡螺常被當成和恐龍同時代的活化石，但鸚鵡螺屬本身的化石只到始新世，是恐龍滅絕之後才出現的。",
     "lines": [
       {
         "text": "鸚鵡螺（Nautilus）",
@@ -5000,6 +5000,19 @@
         ]
       },
       {
+        "text": "古生代的鸚鵡螺類殼形很多樣，許多是又長又直的殼；現在的鸚鵡螺則是緊密捲曲的殼。",
+        "sources": [
+          {
+            "title": "Digital Atlas of Ancient Life（Paleontological Research Institution）: Nautiloidea",
+            "url": "https://www.digitalatlasofancientlife.org/learn/mollusca/cephalopoda/nautiloidea/"
+          },
+          {
+            "title": "Indiana Geological and Water Survey: Nautiloids",
+            "url": "https://legacy.igws.indiana.edu/FossilsAndTime/nautiloids"
+          }
+        ]
+      },
+      {
         "text": "常見的錯誤說法是「鸚鵡螺是從恐龍時代一路活到現在的活化石」；事實上，鸚鵡螺屬最古老的化石來自晚始新世，是恐龍滅絕之後才出現的；古生代常被拿來比較的，是其他已滅絕的鸚鵡螺類。",
         "sources": [
           {
@@ -5050,6 +5063,14 @@
       {
         "title": "NOAA Fisheries: Chambered nautilus",
         "url": "https://www.fisheries.noaa.gov/species/chambered-nautilus/science"
+      },
+      {
+        "title": "Digital Atlas of Ancient Life（Paleontological Research Institution）: Nautiloidea",
+        "url": "https://www.digitalatlasofancientlife.org/learn/mollusca/cephalopoda/nautiloidea/"
+      },
+      {
+        "title": "Indiana Geological and Water Survey: Nautiloids",
+        "url": "https://legacy.igws.indiana.edu/FossilsAndTime/nautiloids"
       }
     ]
   },

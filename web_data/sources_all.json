@@ -410,6 +410,14 @@
     ]
   },
   {
+    "name": "Digital Atlas of Ancient Life（Paleontological Research Institution）: Nautiloidea",
+    "url": "https://www.digitalatlasofancientlife.org/learn/mollusca/cephalopoda/nautiloidea/",
+    "license": "CC BY-NC-SA 4.0",
+    "used_by": [
+      "鸚鵡螺"
+    ]
+  },
+  {
     "name": "Dinosaur coprolites and the early evolution of grasses and grazers (2005). Science, 310, 1177",
     "url": "https://ui.adsabs.harvard.edu/abs/2005Sci...310.1177P/abstract",
     "license": "版權所有",
@@ -912,6 +920,14 @@
     "license": "版權所有",
     "used_by": [
       "劍龍"
+    ]
+  },
+  {
+    "name": "Indiana Geological and Water Survey: Nautiloids",
+    "url": "https://legacy.igws.indiana.edu/FossilsAndTime/nautiloids",
+    "license": "版權所有",
+    "used_by": [
+      "鸚鵡螺"
     ]
   },
   {

@@ -7724,6 +7724,13 @@
         "src": [
           "s5"
         ]
+      },
+      {
+        "text": "古生代的鸚鵡螺類殼形很多樣，許多是又長又直的殼；現在的鸚鵡螺則是緊密捲曲的殼",
+        "src": [
+          "s6",
+          "s7"
+        ]
       }
     ],
     "features": [
@@ -7805,6 +7812,20 @@
         "url": "https://www.fisheries.noaa.gov/species/chambered-nautilus/science",
         "license": "公有領域",
         "accessed": "2026-12-04"
+      },
+      {
+        "id": "s6",
+        "title": "Digital Atlas of Ancient Life（Paleontological Research Institution）: Nautiloidea",
+        "url": "https://www.digitalatlasofancientlife.org/learn/mollusca/cephalopoda/nautiloidea/",
+        "license": "CC BY-NC-SA 4.0",
+        "accessed": "2026-12-10"
+      },
+      {
+        "id": "s7",
+        "title": "Indiana Geological and Water Survey: Nautiloids",
+        "url": "https://legacy.igws.indiana.edu/FossilsAndTime/nautiloids",
+        "license": "版權所有",
+        "accessed": "2026-12-10"
       }
     ]
   },
