@@ -97,74 +97,88 @@ def convert_species(species, intros):
     return out
 
 
-def doc_text_species(r):
-    lines = [f"{r['name_zh']}（{r['name_sci']}）"]
+def src_of(x):
+    return list(x.get("src") or []) if isinstance(x, dict) else []
+
+
+def doc_lines_species(r):
+    """回傳 [(一行文字, 來源 id 清單)]；第一行是名稱，沒有來源。"""
+    lines = [(f"{r['name_zh']}（{r['name_sci']}）", [])]
     if r["not_dinosaur_note"]:
-        lines.append(r["not_dinosaur_note"] + "。")
+        lines.append((r["not_dinosaur_note"] + "。", []))
     t = r["time_range"]
     end = "現在" if t["end_mya"] == 0 else f" {num(t['end_mya'])} 百萬年前"
-    lines.append(f"生存年代：{num(t['start_mya'])} 百萬年前至{end}。")
+    lines.append((f"生存年代：{num(t['start_mya'])} 百萬年前至{end}。", src_of(t)))
     sz = r["size"]
     for label, key, units in [("體長", "length_m", LEN), ("臀高", "hip_height_m", LEN),
                               ("身高", "height_m", LEN), ("體重", "weight_kg", MASS)]:
         v = fmt_range(sz[key], units)
         if v:
-            lines.append(f"{label}：{v}。")
+            lines.append((f"{label}：{v}。", src_of(sz[key])))
     for m in sz["other_measurements"]:
-        lines.append(f"{m['label']}：{fmt_range(m, LEN)}。")
+        lines.append((f"{m['label']}：{fmt_range(m, LEN)}。", src_of(m)))
     d = r["diet"]
-    lines.append(f"食性：{'、'.join(d['types'])}" + (f"，{d['detail']}" if d["detail"] else "") + "。")
+    lines.append((f"食性：{'、'.join(d['types'])}" + (f"，{d['detail']}" if d["detail"] else "") + "。", src_of(d)))
     h = r["habitat"]
     if h["detail"]:
-        lines.append(f"棲地：{h['detail']}。")
+        lines.append((f"棲地：{h['detail']}。", src_of(h)))
     locs = ["".join(x for x in [l["country"], l["region"], l["formation"]] if x) for l in r["fossil_locations"]]
     if locs:
-        lines.append("化石發現地：" + "、".join(locs) + "。")
+        ids = []
+        for l in r["fossil_locations"]:
+            ids += [i for i in src_of(l) if i not in ids]
+        lines.append(("化石發現地：" + "、".join(locs) + "。", ids))
     for f in r["features"]:
-        lines.append(f"{f['name']}：{f['text']}。")
+        lines.append((f"{f['name']}：{f['text']}。", src_of(f)))
     for f in r["fun_facts"]:
-        lines.append(f["text"] + "。")
+        lines.append((f["text"] + "。", src_of(f)))
     myths = ([r["myths"]["signature"]] if r["myths"]["signature"] else []) + r["myths"]["others"]
     for m in myths:
-        lines.append(f"常見的錯誤說法是「{m['myth']}」；事實上，{m['fact']}。")
+        lines.append((f"常見的錯誤說法是「{m['myth']}」；事實上，{m['fact']}。", src_of(m)))
     link = r["link_to_dinosaurs"]
     if link:
-        lines.append(link["text"] + "。")
-    return "\n".join(lines)
+        lines.append((link["text"] + "。", src_of(link)))
+    return lines
 
 
-def doc_text_era(e):
+def doc_lines_era(e):
     t = e["time_range"]
     if t["start_mya"] == t["end_mya"]:
         when = f"約 {num(t['start_mya'])} 百萬年前"
     else:
         end = "現在" if t["end_mya"] == 0 else f" {num(t['end_mya'])} 百萬年前"
         when = f"{num(t['start_mya'])} 百萬年前至{end}"
-    lines = [f"{e['name_zh']}（{e['name_en']}）", f"年代：{when}。"]
+    lines = [(f"{e['name_zh']}（{e['name_en']}）", []), (f"年代：{when}。", src_of(t))]
     env = e["environment"] or {}
     for label, key in [("氣候", "climate"), ("地理", "geography"), ("海平面", "sea_level"), ("植物", "plants")]:
         if env.get(key):
-            lines.append(f"{label}：{env[key]['text']}。")
+            lines.append((f"{label}：{env[key]['text']}。", src_of(env[key])))
     for group, label in [("causes", "原因"), ("evidence", "證據"), ("effects", "影響"), ("key_events", "")]:
         for x in e[group]:
-            lines.append((f"{label}－" if label else "") + f"{x['name']}：{x['text']}。")
+            lines.append(((f"{label}－" if label else "") + f"{x['name']}：{x['text']}。", src_of(x)))
     for f in e["fun_facts"]:
-        lines.append(f["text"] + "。")
+        lines.append((f["text"] + "。", src_of(f)))
     myths = ([e["myths"]["signature"]] if e["myths"]["signature"] else []) + e["myths"]["others"]
     for m in myths:
-        lines.append(f"常見的錯誤說法是「{m['myth']}」；事實上，{m['fact']}。")
-    return "\n".join(lines)
+        lines.append((f"常見的錯誤說法是「{m['myth']}」；事實上，{m['fact']}。", src_of(m)))
+    return lines
+
+
+def make_doc(rec, lines):
+    by_id = {s["id"]: {"title": s["title"], "url": s["url"]} for s in rec["sources"]}
+    return {
+        "id": f"doc_{rec['id']}",
+        "title": rec["name_zh"],
+        "content": "\n".join(text for text, _ in lines),
+        "lines": [{"text": text, "sources": [by_id[i] for i in ids if i in by_id]} for text, ids in lines],
+        "source": src_list(rec)[0],
+        "sources": src_list(rec),
+    }
 
 
 def convert_docs(species, eras):
-    docs = []
-    for r in species:
-        docs.append({"id": f"doc_{r['id']}", "title": r["name_zh"], "content": doc_text_species(r),
-                     "source": src_list(r)[0], "sources": src_list(r)})
-    for e in eras:
-        docs.append({"id": f"doc_{e['id']}", "title": e["name_zh"], "content": doc_text_era(e),
-                     "source": src_list(e)[0], "sources": src_list(e)})
-    return docs
+    return ([make_doc(r, doc_lines_species(r)) for r in species] +
+            [make_doc(e, doc_lines_era(e)) for e in eras])
 
 
 OVERVIEW = ["earth_formation", "cambrian_explosion", "end_permian_extinction",
