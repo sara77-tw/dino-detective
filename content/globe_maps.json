@@ -1,0 +1,9 @@
+[
+  {"id": "cambrian",   "label": "寒武紀",   "map_mya": 520, "eras": ["cambrian"]},
+  {"id": "paleozoic",  "label": "古生代",   "map_mya": 300, "eras": ["ordovician", "silurian", "devonian", "carboniferous", "permian"]},
+  {"id": "triassic",   "label": "三疊紀",   "map_mya": 220, "eras": ["triassic"]},
+  {"id": "jurassic",   "label": "侏羅紀",   "map_mya": 150, "eras": ["jurassic"]},
+  {"id": "cretaceous", "label": "白堊紀",   "map_mya": 70,  "eras": ["cretaceous"]},
+  {"id": "cenozoic",   "label": "新生代",   "map_mya": 50,  "eras": ["paleogene", "neogene", "quaternary"]},
+  {"id": "present",    "label": "現代",     "map_mya": 0,   "eras": []}
+]

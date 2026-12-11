@@ -14,6 +14,9 @@ TAICA「生成式AI：文字與圖像生成的原理與實務」期末專題，�
 - `db/`：主資料庫。`species_db.json`（30 筆：時間線物種 20、現存古老生物標記 10）、`eras_db.json`（25 筆），以及 `validate.py`。
 - `content/`：事先寫好的內容，例如 `era_notes.json`（7 張時代介紹卡）。
 - `tools/`：`convert.py`（db 與 content → web_data）、`collect_sources.py`（整理全部來源）。
+- `tools/globe/`：恐龍地圖的資料工具（PaleoDEM 下載、PBDB 候選採集點、古座標換算、地球貼圖）。
+- `globe_work/`：恐龍地圖的核對清單與選擇檔。
+- `sources/paleodem/`：PaleoDEM 原始檔，不進 git。
 - `web_data/`：網站讀取的資料，一律由程式產生，不要手改。
 - `ai_outputs/`：AI 產生、經人工檢查的內容，例如 `intros.json`。
 - `docs/`：資料庫格式規格、資料來源清單、全部來源。
@@ -26,6 +29,7 @@ TAICA「生成式AI：文字與圖像生成的原理與實務」期末專題，�
 - 產生網站資料：`python3 tools/convert.py`
 - 整理來源：`python3 tools/collect_sources.py`
 - 改過 db 或 content 之後，三個都要依序重跑。
+- 恐龍地圖：`download_paleodem.py` → `pbdb_candidates.py` → Sara 在 `globe_work/site_choices.json` 選採集點 → `apply_sites.py`（先不加參數核對，再加 `--write`）→ `paleo_coords.py` → `make_textures.py`，都在 `tools/globe/` 中。產地的 `site` 改過後要重跑 `paleo_coords.py`。
 
 ## 資料規則
 - 資料庫是唯一準則。網站規格或視覺模型和資料庫不一致時，以資料庫為準。
@@ -42,6 +46,7 @@ TAICA「生成式AI：文字與圖像生成的原理與實務」期末專題，�
 - 題庫 70 題（先產生約 140 題候選，再由 Sara 審題）。
 - 比較器只由程式計算，不用 AI 說明。
 - 不新增石炭紀、新近紀的物種；鱷魚和科摩多巨蜥已刪除。
+- 恐龍地圖：地圖為寒武紀 520、古生代 300、三疊紀 220、侏羅紀 150、白堊紀 70、新生代 50 百萬年前與現代；標示時間線 20 種生物的主要產地（每筆 `fossil_locations` 一個代表採集點，模式標本產地優先）；產地只在所屬時期的地圖上可以點選，其他時期為灰點，現代地圖不放標記；古座標存在程式產生的 `db/paleo_coords.json`，不寫入 species_db。
 
 ## 寫作與溝通
 - 只用繁體中文，禁止簡體字。不用 emoji。語氣理性，不要附和。

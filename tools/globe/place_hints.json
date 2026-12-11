@@ -1,0 +1,757 @@
+{
+ "trilobite": [
+  {
+   "cc": "CA",
+   "states": [
+    "British Columbia"
+   ],
+   "formations": [
+    "Burgess"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "CA",
+   "states": [
+    "Quebec"
+   ],
+   "formations": [],
+   "keywords": [
+    "Anticosti"
+   ]
+  },
+  {
+   "cc": "US",
+   "states": [
+    "New York"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Ohio"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Oklahoma"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Utah"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "California"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "New Mexico"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "BO",
+   "states": [
+    "La Paz"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "UK",
+   "states": [],
+   "formations": [],
+   "keywords": [
+    "Dudley",
+    "Wren"
+   ]
+  },
+  {
+   "cc": "PT",
+   "states": [],
+   "formations": [
+    "Valongo"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "CZ",
+   "states": [],
+   "formations": [
+    "Jince"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "RU",
+   "states": [],
+   "formations": [],
+   "keywords": [
+    "Volkhov"
+   ]
+  },
+  {
+   "cc": "RU",
+   "states": [],
+   "formations": [],
+   "keywords": [
+    "Lena",
+    "Anabar"
+   ]
+  },
+  {
+   "cc": "BE",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "CN",
+   "states": [
+    "Yunnan"
+   ],
+   "formations": [
+    "Chiungchussu",
+    "Qiongzhusi",
+    "Yu'anshan",
+    "Yuanshan"
+   ],
+   "keywords": [
+    "Chengjiang"
+   ]
+  },
+  {
+   "cc": "KZ",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "MA",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "AU",
+   "states": [
+    "South Australia"
+   ],
+   "formations": [
+    "Emu Bay"
+   ],
+   "keywords": [
+    "Kangaroo"
+   ]
+  }
+ ],
+ "dimetrodon": [
+  {
+   "cc": "US",
+   "states": [
+    "Texas"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "DE",
+   "states": [],
+   "formations": [],
+   "keywords": [
+    "Bromacker"
+   ]
+  }
+ ],
+ "eoraptor": [
+  {
+   "cc": "AR",
+   "states": [
+    "San Juan"
+   ],
+   "formations": [
+    "Ischigualasto"
+   ],
+   "keywords": []
+  }
+ ],
+ "plateosaurus": [
+  {
+   "cc": "DE",
+   "states": [
+    "Baden"
+   ],
+   "formations": [],
+   "keywords": [
+    "Trossingen"
+   ]
+  },
+  {
+   "cc": "CH",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "FR",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  }
+ ],
+ "plesiosaurus": [
+  {
+   "cc": "UK",
+   "states": [],
+   "formations": [],
+   "keywords": [
+    "Lyme Regis",
+    "Dorset"
+   ]
+  }
+ ],
+ "dilophosaurus": [
+  {
+   "cc": "US",
+   "states": [
+    "Arizona"
+   ],
+   "formations": [
+    "Kayenta"
+   ],
+   "keywords": []
+  }
+ ],
+ "allosaurus": [
+  {
+   "cc": "US",
+   "states": [
+    "Colorado"
+   ],
+   "formations": [
+    "Morrison"
+   ],
+   "keywords": [
+    "Garden Park"
+   ]
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Utah"
+   ],
+   "formations": [
+    "Morrison"
+   ],
+   "keywords": [
+    "Cleveland",
+    "Dinosaur National"
+   ]
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Oklahoma"
+   ],
+   "formations": [
+    "Morrison"
+   ],
+   "keywords": [
+    "Kenton"
+   ]
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Wyoming"
+   ],
+   "formations": [
+    "Morrison"
+   ],
+   "keywords": [
+    "Howe"
+   ]
+  },
+  {
+   "cc": "PT",
+   "states": [],
+   "formations": [
+    "Alcobaça"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "PT",
+   "states": [],
+   "formations": [
+    "Lourinhã"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "PT",
+   "states": [],
+   "formations": [
+    "Bombarral"
+   ],
+   "keywords": []
+  }
+ ],
+ "stegosaurus": [
+  {
+   "cc": "US",
+   "states": [
+    "Wyoming"
+   ],
+   "formations": [
+    "Morrison"
+   ],
+   "keywords": [
+    "Red Canyon"
+   ]
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Colorado"
+   ],
+   "formations": [
+    "Morrison"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Utah"
+   ],
+   "formations": [
+    "Morrison"
+   ],
+   "keywords": [
+    "Cleveland"
+   ]
+  },
+  {
+   "cc": "PT",
+   "states": [],
+   "formations": [],
+   "keywords": [
+    "Batalha"
+   ]
+  }
+ ],
+ "brachiosaurus": [
+  {
+   "cc": "US",
+   "states": [
+    "Colorado"
+   ],
+   "formations": [
+    "Morrison"
+   ],
+   "keywords": [
+    "Riggs"
+   ]
+  }
+ ],
+ "archaeopteryx": [
+  {
+   "cc": "DE",
+   "states": [
+    "Bayern",
+    "Bavaria"
+   ],
+   "formations": [],
+   "keywords": [
+    "Solnhofen"
+   ]
+  },
+  {
+   "cc": "DE",
+   "states": [
+    "Bayern",
+    "Bavaria"
+   ],
+   "formations": [],
+   "keywords": [
+    "Eichst"
+   ]
+  },
+  {
+   "cc": "DE",
+   "states": [
+    "Bayern",
+    "Bavaria"
+   ],
+   "formations": [
+    "Painten"
+   ],
+   "keywords": [
+    "Schamhaupten"
+   ]
+  }
+ ],
+ "sinosauropteryx": [
+  {
+   "cc": "CN",
+   "states": [
+    "Liaoning"
+   ],
+   "formations": [
+    "Yixian"
+   ],
+   "keywords": [
+    "Beipiao"
+   ]
+  },
+  {
+   "cc": "CN",
+   "states": [
+    "Liaoning"
+   ],
+   "formations": [
+    "Yixian"
+   ],
+   "keywords": [
+    "Lingyuan",
+    "Dawangzhangzi"
+   ]
+  }
+ ],
+ "spinosaurus": [
+  {
+   "cc": "EG",
+   "states": [],
+   "formations": [
+    "Bahariya"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "MA",
+   "states": [],
+   "formations": [
+    "Kem Kem",
+    "Douira",
+    "Gara Sbaa"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "NE",
+   "states": [],
+   "formations": [],
+   "keywords": [
+    "Jenguebi"
+   ]
+  }
+ ],
+ "pteranodon": [
+  {
+   "cc": "US",
+   "states": [
+    "Kansas"
+   ],
+   "formations": [
+    "Niobrara",
+    "Smoky Hill"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Kansas",
+    "South Dakota",
+    "Wyoming"
+   ],
+   "formations": [
+    "Pierre"
+   ],
+   "keywords": []
+  }
+ ],
+ "velociraptor": [
+  {
+   "cc": "MN",
+   "states": [],
+   "formations": [
+    "Djadokhta"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "CN",
+   "states": [],
+   "formations": [
+    "Bayan Mandahu"
+   ],
+   "keywords": []
+  }
+ ],
+ "mosasaurus": [
+  {
+   "cc": "NL",
+   "states": [],
+   "formations": [
+    "Maastricht"
+   ],
+   "keywords": [
+    "Sint-Pietersberg",
+    "Maastricht"
+   ]
+  },
+  {
+   "cc": "BE",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Alabama"
+   ],
+   "formations": [
+    "Demopolis",
+    "Ripley",
+    "Prairie Bluff"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "South Dakota",
+    "Missouri",
+    "New Jersey"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "IT",
+   "states": [],
+   "formations": [
+    "Argille Varicolori"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "MA",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "AA",
+   "states": [],
+   "formations": [
+    "López de Bertodano"
+   ],
+   "keywords": [
+    "Seymour"
+   ]
+  }
+ ],
+ "pachycephalosaurus": [
+  {
+   "cc": "US",
+   "states": [
+    "Montana"
+   ],
+   "formations": [
+    "Hell Creek"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "South Dakota"
+   ],
+   "formations": [
+    "Hell Creek"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Wyoming"
+   ],
+   "formations": [
+    "Lance"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "CA",
+   "states": [
+    "Alberta"
+   ],
+   "formations": [
+    "Scollard"
+   ],
+   "keywords": []
+  }
+ ],
+ "triceratops": [
+  {
+   "cc": "US",
+   "states": [
+    "Montana"
+   ],
+   "formations": [
+    "Hell Creek"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "North Dakota"
+   ],
+   "formations": [
+    "Hell Creek"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "South Dakota"
+   ],
+   "formations": [
+    "Hell Creek"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Wyoming"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "CA",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  }
+ ],
+ "tyrannosaurus": [
+  {
+   "cc": "US",
+   "states": [
+    "Montana"
+   ],
+   "formations": [
+    "Hell Creek"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "South Dakota"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "North Dakota"
+   ],
+   "formations": [
+    "Hell Creek"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Wyoming"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "CA",
+   "states": [
+    "Saskatchewan"
+   ],
+   "formations": [],
+   "keywords": []
+  }
+ ],
+ "ammonite": [
+  {
+   "cc": "UK",
+   "states": [],
+   "formations": [],
+   "keywords": [
+    "Whitby",
+    "Keynsham"
+   ]
+  },
+  {
+   "cc": "DE",
+   "states": [],
+   "formations": [],
+   "keywords": [
+    "Seppenrade"
+   ]
+  },
+  {
+   "cc": "MA",
+   "states": [],
+   "formations": [],
+   "keywords": [
+    "Tafilalt"
+   ]
+  },
+  {
+   "cc": "MG",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  }
+ ],
+ "modern_bird": [
+  {
+   "cc": "AA",
+   "states": [],
+   "formations": [
+    "López de Bertodano",
+    "Sandwich Bluff"
+   ],
+   "keywords": [
+    "Vega"
+   ]
+  }
+ ]
+}
