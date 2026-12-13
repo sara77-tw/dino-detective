@@ -1,0 +1,6290 @@
+[
+ {
+  "id": "q001",
+  "statement": "三葉蟲和恐龍生活在同一個時代",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "三葉蟲約 2.52 億年前就從化石紀錄中消失了，恐龍要到約 2.33 億年前才出現，兩者完美錯過。",
+  "source_label": "Live Science、Desojo 等人 (2020)",
+  "sources": [
+   {
+    "label": "Live Science",
+    "title": "Live Science: Why did trilobites go extinct?",
+    "url": "https://www.livescience.com/why-trilobites-went-extinct.html"
+   },
+   {
+    "label": "Desojo 等人 (2020)",
+    "title": "Desojo, J. B., et al. (2020). The Late Triassic Ischigualasto Formation at Cerro Las Lajas (La Rioja, Argentina): fossil tetrapods, high-resolution chronostratigraphy, and faunal correlations. Scientific Reports, 10",
+    "url": "https://doi.org/10.1038/s41598-020-67854-1"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_trilobite",
+   "draft": {
+    "statement": "三葉蟲和恐龍生活在同一個時代",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法。實際上三葉蟲約在2.52億年前就從化石紀錄中消失，而恐龍要到約2.33億年前才出現，兩者並未同時代。",
+    "quote": "常見的錯誤說法是「三葉蟲和恐龍生活在同一個時代」"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "三葉蟲和恐龍生活在同一個時代",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法。實際上三葉蟲約在2.52億年前就從化石紀錄中消失，而恐龍要到約2.33億年前才出現，兩者並未同時代。",
+      "quote": "常見的錯誤說法是「三葉蟲和恐龍生活在同一個時代」",
+      "source_doc_id": "doc_trilobite",
+      "card_title": "三葉蟲真的與恐龍同時代嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1661,
+     "gen_tokens": 2004,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 根據資料，三葉蟲約在2.52億年前消失，恐龍約在2.33億年前才出現，兩者未同時代，故答案為false。",
+       "quote_found: 資料中確實包含「常見的錯誤說法是「三葉蟲和恐龍生活在同一個時代」」這句話。",
+       "unambiguous: 該敘述語意清晰，無歧義。",
+       "readable: 句子為通順的繁體中文，易於理解。",
+       "worthwhile: 這是常見的誤解，正確回答能澄清知識。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 757,
+     "review_tokens": 1730
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 根據資料，三葉蟲約在2.52億年前消失，恐龍約在2.33億年前才出現，兩者未同時代，故答案為false。",
+      "quote_found: 資料中確實包含「常見的錯誤說法是「三葉蟲和恐龍生活在同一個時代」」這句話。",
+      "unambiguous: 該敘述語意清晰，無歧義。",
+      "readable: 句子為通順的繁體中文，易於理解。",
+      "worthwhile: 這是常見的誤解，正確回答能澄清知識。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「三葉蟲和恐龍生活在同一個時代」",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c001"
+ },
+ {
+  "id": "q002",
+  "statement": "三葉蟲的眼睛是由方解石構成。",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "真的！三葉蟲的眼睛是由方解石構成的，方解石是一種礦物，這在動物界獨一無二。",
+  "source_label": "Encyclopaedia Britannica、Natural History Museum",
+  "sources": [
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Trilobite",
+    "url": "https://www.britannica.com/animal/trilobite"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: How trilobites conquered prehistoric oceans",
+    "url": "https://www.nhm.ac.uk/discover/how-trilobites-conquered-prehistoric-oceans.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_trilobite",
+   "draft": {
+    "statement": "三葉蟲的眼睛由方解石構成，動物界唯一。",
+    "answer": true,
+    "explanation": "此敘述為真。資料中說明三葉蟲的眼睛是由方解石構成，且在動物界是獨一無二的。",
+    "quote": "三葉蟲的眼睛是由方解石構成的，這在動物界獨一無二。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "三葉蟲的眼睛由方解石構成，動物界唯一。",
+      "answer": true,
+      "explanation": "此敘述為真。資料中說明三葉蟲的眼睛是由方解石構成，且在動物界是獨一無二的。",
+      "quote": "三葉蟲的眼睛是由方解石構成的，這在動物界獨一無二。",
+      "source_doc_id": "doc_trilobite",
+      "card_title": "三葉蟲眼睛真的用方解石嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 2057,
+     "gen_tokens": 2089,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案正確，引用正確，無歧義，易讀，題目有價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1038,
+     "review_tokens": 1953
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案正確，引用正確，無歧義，易讀，題目有價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "方解石眼睛：大多數三葉蟲有一對複眼，眼睛由方解石構成；也有些三葉蟲沒有眼睛。",
+   "human_edit": "敘述由「三葉蟲的眼睛由方解石構成，動物界唯一。」改為「三葉蟲的眼睛是由方解石構成。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c002"
+ },
+ {
+  "id": "q003",
+  "statement": "三葉蟲是陸生動物。",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "三葉蟲一輩子都待在海裡，有的在海底爬、有的鑽進泥裡，有的可能在水裡游泳，從來沒上過岸。",
+  "source_label": "Natural History Museum、Encyclopaedia Britannica",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: How trilobites conquered prehistoric oceans",
+    "url": "https://www.nhm.ac.uk/discover/how-trilobites-conquered-prehistoric-oceans.html"
+   },
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Trilobite",
+    "url": "https://www.britannica.com/animal/trilobite"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_trilobite",
+   "draft": {
+    "statement": "三葉蟲是陸生的，屬於恐龍類群。",
+    "answer": false,
+    "explanation": "這是錯誤的說法。資料指出三葉蟲「是只生活在海裡的節肢動物，和恐龍分屬完全不同的動物類群」。因此它們不是陸生，也不屬於恐龍類群。",
+    "quote": "三葉蟲是只生活在海裡的節肢動物，和恐龍分屬完全不同的動物類群。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "三葉蟲是陸生的，屬於恐龍類群。",
+      "answer": false,
+      "explanation": "這是錯誤的說法。資料指出三葉蟲「是只生活在海裡的節肢動物，和恐龍分屬完全不同的動物類群」。因此它們不是陸生，也不屬於恐龍類群。",
+      "quote": "三葉蟲是只生活在海裡的節肢動物，和恐龍分屬完全不同的動物類群。",
+      "source_doc_id": "doc_trilobite",
+      "card_title": "三葉蟲真的和恐龍同屬嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 2924,
+     "gen_tokens": 2669,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 根據資料，三葉蟲是海棲節肢動物，與恐龍屬性完全不同，故說法為假。",
+       "quote_found: 引用「三葉蟲是只生活在海裡的節肢動物，和恐龍分屬完全不同的動物類群。」完整出現在資料中。",
+       "unambiguous: 語句表達清晰，無多重解讀。",
+       "readable: 句子通順，易於一般讀者理解。",
+       "worthwhile: 這是常見的誤解，檢驗此說法對知識正確性的判斷具有實際意義。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 930,
+     "review_tokens": 1842
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 根據資料，三葉蟲是海棲節肢動物，與恐龍屬性完全不同，故說法為假。",
+      "quote_found: 引用「三葉蟲是只生活在海裡的節肢動物，和恐龍分屬完全不同的動物類群。」完整出現在資料中。",
+      "unambiguous: 語句表達清晰，無多重解讀。",
+      "readable: 句子通順，易於一般讀者理解。",
+      "worthwhile: 這是常見的誤解，檢驗此說法對知識正確性的判斷具有實際意義。"
+     ]
+    }
+   ],
+   "source_excerpt": "三葉蟲是只生活在海裡的節肢動物，和恐龍分屬完全不同的動物類群。",
+   "human_edit": "敘述由「三葉蟲是陸生的，屬於恐龍類群。」改為「三葉蟲是陸生動物。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c003"
+ },
+ {
+  "id": "q004",
+  "statement": "異齒龍不是恐龍。",
+  "answer": true,
+  "difficulty": "入門",
+  "explanation": "異齒龍不是恐龍，甚至不是爬行動物，而是和原始哺乳類有親緣關係的合弓類；牠在第一批恐龍出現之前很久很久就已經演化出來。",
+  "source_label": "Smithsonian Magazine",
+  "sources": [
+   {
+    "label": "Smithsonian Magazine",
+    "title": "Smithsonian Magazine: The Dimetrodon in Your Family Tree",
+    "url": "https://www.smithsonianmag.com/science-nature/the-dimetrodon-in-your-family-tree-54302176/"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_dimetrodon",
+   "draft": {
+    "statement": "異齒龍不是恐龍，是與哺乳類近緣的合弓類。",
+    "answer": true,
+    "explanation": "這句敘述為真。異齒龍雖然外觀像恐龍，但根據分類學，它屬於合弓類，與早期哺乳類關係較近，且不屬於爬行動物。常見的錯誤說法把它當成恐龍，其實它在恐龍出現前已經滅絕。",
+    "quote": "異齒龍不是恐龍，甚至不是爬行動物，而是和原始哺乳類有親緣關係的合弓類。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "異齒龍不是恐龍，是與哺乳類近緣的合弓類。",
+      "answer": true,
+      "explanation": "這句敘述為真。異齒龍雖然外觀像恐龍，但根據分類學，它屬於合弓類，與早期哺乳類關係較近，且不屬於爬行動物。常見的錯誤說法把它當成恐龍，其實它在恐龍出現前已經滅絕。",
+      "quote": "異齒龍不是恐龍，甚至不是爬行動物，而是和原始哺乳類有親緣關係的合弓類。",
+      "source_doc_id": "doc_dimetrodon",
+      "card_title": "異齒龍真的屬於恐龍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 3456,
+     "gen_tokens": 2302,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋與答案相符，題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 650,
+     "review_tokens": 1566
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋與答案相符，題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「背上有帆的異齒龍是恐龍」；事實上，異齒龍不是恐龍，甚至不是爬行動物，在第一批恐龍出現之前很久就已經演化出來。",
+   "human_edit": "敘述由「異齒龍不是恐龍，是與哺乳類近緣的合弓類。」改為「異齒龍不是恐龍。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c004"
+ },
+ {
+  "id": "q005",
+  "statement": "異齒龍的背上有很大的背帆。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "異齒龍背上有一片很大的背帆，它的功能仍有爭議：曾被認為用來調節體溫，但研究發現散熱效果不好。",
+  "source_label": "Encyclopaedia Britannica、Wikipedia",
+  "sources": [
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Dimetrodon",
+    "url": "https://www.britannica.com/animal/Dimetrodon"
+   },
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Dimetrodon",
+    "url": "https://en.wikipedia.org/wiki/Dimetrodon"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_dimetrodon",
+   "draft": {
+    "statement": "異齒龍的背帆主要是用來調節體溫。",
+    "answer": false,
+    "explanation": "這個說法是錯的。雖然曾有人認為背帆用於調節體溫，但研究發現它的散熱效果不好。更可能的功能是性徵選擇的結果。",
+    "quote": "背帆的功能仍有爭議：曾被認為用來調節體溫，但研究發現它散熱的效果不好；也有研究認為它主要是性擇的結果。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "異齒龍的背帆主要是用來調節體溫。",
+      "answer": false,
+      "explanation": "這個說法是錯的。雖然曾有人認為背帆用於調節體溫，但研究發現它的散熱效果不好。更可能的功能是性徵選擇的結果。",
+      "quote": "背帆的功能仍有爭議：曾被認為用來調節體溫，但研究發現它散熱的效果不好；也有研究認為它主要是性擇的結果。",
+      "source_doc_id": "doc_dimetrodon",
+      "card_title": "背帆真的能調節體溫嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 2785,
+     "gen_tokens": 1963,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，說法為假；引用文字完整出現在資料中；敘述無歧義；語句通順且解釋與答案相符；題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1138,
+     "review_tokens": 1689
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，說法為假；引用文字完整出現在資料中；敘述無歧義；語句通順且解釋與答案相符；題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "背帆：背帆的功能仍有爭議：曾被認為用來調節體溫，但研究發現它散熱的效果不好；也有研究認為它主要是性擇的結果。",
+   "human_edit": "敘述由「異齒龍的背帆主要是用來調節體溫。」改為「異齒龍的背上有很大的背帆。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c005"
+ },
+ {
+  "id": "q008",
+  "statement": "蛇頸龍不是恐龍。",
+  "answer": true,
+  "difficulty": "入門",
+  "explanation": "雖然常被誤認為恐龍，但蛇頸龍其實是古代的海生爬行動物。牠只是與恐龍同時代。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Mary Anning's fossils",
+    "url": "https://www.nhm.ac.uk/discover/mary-anning-fossils.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_plesiosaurus",
+   "draft": {
+    "statement": "蛇頸龍不是恐龍。",
+    "answer": true,
+    "explanation": "這是真的。雖然常被誤認為恐龍，但資料明確指出蛇頸龍是古代的海生爬行動物。牠與恐龍同時代卻屬於不同的分類。",
+    "quote": "蛇頸龍是古代的海生爬行動物，不是恐龍。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "蛇頸龍不是恐龍。",
+      "answer": true,
+      "explanation": "這是真的。雖然常被誤認為恐龍，但資料明確指出蛇頸龍是古代的海生爬行動物。牠與恐龍同時代卻屬於不同的分類。",
+      "quote": "蛇頸龍是古代的海生爬行動物，不是恐龍。",
+      "source_doc_id": "doc_plesiosaurus",
+      "card_title": "蛇頸龍真的屬於恐龍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 7354,
+     "gen_tokens": 1945,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "所有檢查均符合要求。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 892,
+     "review_tokens": 1581
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "所有檢查均符合要求。"
+     ]
+    }
+   ],
+   "source_excerpt": "蛇頸龍是古代的海生爬行動物，不是恐龍。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c010"
+ },
+ {
+  "id": "q009",
+  "statement": "雙冠龍會噴毒液，脖子上還有褶傘",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "會噴毒液、脖子會張開褶傘的雙冠龍是電影的設定，化石裡完全找不到這些證據。真正的雙冠龍約 6 公尺長。",
+  "source_label": "Natural History Museum、UT Austin News",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Debunking dinosaur myths and movie misconceptions",
+    "url": "https://nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+   },
+   {
+    "label": "UT Austin News",
+    "title": "UT Austin News (2020). Famous Jurassic Park dinosaur is less lizard, more bird",
+    "url": "https://news.utexas.edu/2020/07/07/famous-jurassic-park-dinosaur-is-less-lizard-more-bird"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_dilophosaurus",
+   "draft": {
+    "statement": "雙冠龍會噴毒液，脖子上還有褶傘",
+    "answer": false,
+    "explanation": "這個說法是錯誤的。資料指出沒有任何證據顯示雙冠龍或其他恐龍能噴出毒液，也沒有脖子上有褶傘的化石證據。實際上，雙冠龍約 6 公尺長，沒有毒液或褶傘的特徵。",
+    "quote": "常見的錯誤說法是「雙冠龍會噴毒液，脖子上還有褶傘」"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "雙冠龍會噴毒液，脖子上還有褶傘",
+      "answer": false,
+      "explanation": "這個說法是錯誤的。資料指出沒有任何證據顯示雙冠龍或其他恐龍能噴出毒液，也沒有脖子上有褶傘的化石證據。實際上，雙冠龍約 6 公尺長，沒有毒液或褶傘的特徵。",
+      "quote": "常見的錯誤說法是「雙冠龍會噴毒液，脖子上還有褶傘」",
+      "source_doc_id": "doc_dilophosaurus",
+      "card_title": "雙冠龍真的會噴毒液嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 11912,
+     "gen_tokens": 1982,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 根據資料，說法為錯誤，答案 false 正確。",
+       "quote_found: 引用「常見的錯誤說法是「雙冠龍會噴毒液，脖子上還有褶傘」」完整出現在資料中。",
+       "unambiguous: 說法表達清晰，無多重解讀。",
+       "readable: 句子通順，解釋與答案一致。",
+       "worthwhile: 針對常見誤解，對一般人有教育意義。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 752,
+     "review_tokens": 1443
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 根據資料，說法為錯誤，答案 false 正確。",
+      "quote_found: 引用「常見的錯誤說法是「雙冠龍會噴毒液，脖子上還有褶傘」」完整出現在資料中。",
+      "unambiguous: 說法表達清晰，無多重解讀。",
+      "readable: 句子通順，解釋與答案一致。",
+      "worthwhile: 針對常見誤解，對一般人有教育意義。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「雙冠龍會噴毒液，脖子上還有褶傘」",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c012"
+ },
+ {
+  "id": "q010",
+  "statement": "雙冠龍頭上有一對骨質頭冠。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "雙冠龍的頭上長有一對骨質頭冠，內部有氣室，可能是用來加強結構或吸引配偶。",
+  "source_label": "UT Austin News、Natural History Museum",
+  "sources": [
+   {
+    "label": "UT Austin News",
+    "title": "UT Austin News (2020). Famous Jurassic Park dinosaur is less lizard, more bird",
+    "url": "https://news.utexas.edu/2020/07/07/famous-jurassic-park-dinosaur-is-less-lizard-more-bird"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Debunking dinosaur myths and movie misconceptions",
+    "url": "https://nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_dilophosaurus",
+   "draft": {
+    "statement": "雙冠龍頭上有一對骨質頭冠。",
+    "answer": true,
+    "explanation": "這句話根據資料直接描述，雙冠龍的頭上確實長有一對骨質頭冠。頭冠內部有氣室，可能用來加強結構或吸引配偶。",
+    "quote": "一對頭冠：頭上有一對骨質頭冠，骨頭裡有氣室加強結構；用途不明，可能用來吸引配偶。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "雙冠龍頭上有一對骨質頭冠。",
+      "answer": true,
+      "explanation": "這句話根據資料直接描述，雙冠龍的頭上確實長有一對骨質頭冠。頭冠內部有氣室，可能用來加強結構或吸引配偶。",
+      "quote": "一對頭冠：頭上有一對骨質頭冠，骨頭裡有氣室加強結構；用途不明，可能用來吸引配偶。",
+      "source_doc_id": "doc_dilophosaurus",
+      "card_title": "雙冠龍真的有兩個頭冠嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 4392,
+     "gen_tokens": 1605,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "根據資料，敘述正確。",
+       "引用逐字出現在資料中。",
+       "敘述無歧義。",
+       "語句通順，解釋一致。",
+       "此題涉及具體生物學特徵，對學習有價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 922,
+     "review_tokens": 1660
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "根據資料，敘述正確。",
+      "引用逐字出現在資料中。",
+      "敘述無歧義。",
+      "語句通順，解釋一致。",
+      "此題涉及具體生物學特徵，對學習有價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "一對頭冠：頭上有一對骨質頭冠，骨頭裡有氣室加強結構；用途不明，可能用來吸引配偶。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c013"
+ },
+ {
+  "id": "q011",
+  "statement": "雙冠龍是當時北美洲最大的陸生動物。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "雙冠龍在它的生存時期是北美洲最大的陸生動物，在當時的生態系中占據頂端位置。",
+  "source_label": "UT Austin News",
+  "sources": [
+   {
+    "label": "UT Austin News",
+    "title": "UT Austin News (2020). Famous Jurassic Park dinosaur is less lizard, more bird",
+    "url": "https://news.utexas.edu/2020/07/07/famous-jurassic-park-dinosaur-is-less-lizard-more-bird"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_dilophosaurus",
+   "draft": {
+    "statement": "雙冠龍是當時北美洲最大的陸生動物。",
+    "answer": true,
+    "explanation": "此敘述屬實。資料指出雙冠龍在其生存時期是北美洲最大的陸生動物，顯示牠在當時的生態系中占據頂端位置。",
+    "quote": "雙冠龍是當時北美洲最大的陸生動物。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "雙冠龍是當時北美洲最大的陸生動物。",
+      "answer": true,
+      "explanation": "此敘述屬實。資料指出雙冠龍在其生存時期是北美洲最大的陸生動物，顯示牠在當時的生態系中占據頂端位置。",
+      "quote": "雙冠龍是當時北美洲最大的陸生動物。",
+      "source_doc_id": "doc_dilophosaurus",
+      "card_title": "雙冠龍當時是北美最大的陸生動物嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 12918,
+     "gen_tokens": 1895,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "所有檢查項目均符合要求。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 906,
+     "review_tokens": 1423
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "所有檢查項目均符合要求。"
+     ]
+    }
+   ],
+   "source_excerpt": "雙冠龍是當時北美洲最大的陸生動物。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c014"
+ },
+ {
+  "id": "q012",
+  "statement": "異特龍是暴龍的近親。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "異特龍和暴龍的親緣關係不近，異特龍還比暴龍早出現 8000 萬年以上，兩隻從來沒見過面。",
+  "source_label": "Natural History Museum、Natural History Museum of Utah",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Allosaurus",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/allosaurus.html"
+   },
+   {
+    "label": "Natural History Museum of Utah",
+    "title": "Natural History Museum of Utah (2024). The state fossil of Utah: Allosaurus fragilis",
+    "url": "https://nhmu.utah.edu/articles/state-fossil-utah-allosaurus-fragilis"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_allosaurus",
+   "draft": {
+    "statement": "異特龍是暴龍的近親",
+    "answer": false,
+    "explanation": "這個說法是錯誤的。資料指出常見的錯誤說法是「異特龍是暴龍的近親」，但實際上兩者的親緣關係不近，異特龍比暴龍早出現約8000萬年，從未同時存在。",
+    "quote": "常見的錯誤說法是「異特龍是暴龍的近親」；事實上，兩者親緣關係不近；異特龍比暴龍早出現 8000 萬年以上，從來沒有相遇過。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "異特龍是暴龍的近親",
+      "answer": false,
+      "explanation": "這個說法是錯誤的。資料指出常見的錯誤說法是「異特龍是暴龍的近親」，但實際上兩者的親緣關係不近，異特龍比暴龍早出現約8000萬年，從未同時存在。",
+      "quote": "常見的錯誤說法是「異特龍是暴龍的近親」；事實上，兩者親緣關係不近；異特龍比暴龍早出現 8000 萬年以上，從來沒有相遇過。",
+      "source_doc_id": "doc_allosaurus",
+      "card_title": "異特龍真的跟暴龍是近親嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 11560,
+     "gen_tokens": 2175,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "所有檢查項目均符合要求。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1022,
+     "review_tokens": 2014
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "所有檢查項目均符合要求。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「異特龍是暴龍的近親」；事實上，兩者親緣關係不近；異特龍比暴龍早出現 8000 萬年以上，從來沒有相遇過。",
+   "human_edit": "敘述由「異特龍是暴龍的近親」改為「異特龍是暴龍的近親。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c015"
+ },
+ {
+  "id": "q013",
+  "statement": "異特龍是白堊紀最常見的掠食者",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "異特龍生活在晚侏羅世，是那時最常見的掠食者，但牠沒有活到白堊紀。",
+  "source_label": "Bureau of Land Management、Museums of Western Colorado",
+  "sources": [
+   {
+    "label": "Bureau of Land Management",
+    "title": "Bureau of Land Management: Cleveland-Lloyd Dinosaur Quarry brochure",
+    "url": "https://www.blm.gov/sites/blm.gov/files/documents/files/Cleveland%20Lloyd%20Brochure.pdf"
+   },
+   {
+    "label": "Museums of Western Colorado",
+    "title": "Museums of Western Colorado: Morrison Formation",
+    "url": "https://www.museumofwesternco.com/?p=12914"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_allosaurus",
+   "draft": {
+    "statement": "異特龍是白堊紀最常見的掠食者",
+    "answer": false,
+    "explanation": "這個說法是錯誤的。資料顯示異特龍生活於晚侏羅世，且是那個時期最常見的掠食者，並未出現在白堊紀。",
+    "quote": "異特龍是晚侏羅世最常見的掠食者。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "異特龍是白堊紀最常見的掠食者",
+      "answer": false,
+      "explanation": "這個說法是錯誤的。資料顯示異特龍生活於晚侏羅世，且是那個時期最常見的掠食者，並未出現在白堊紀。",
+      "quote": "異特龍是晚侏羅世最常見的掠食者。",
+      "source_doc_id": "doc_allosaurus",
+      "card_title": "異特龍真的在白堊紀稱霸嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 13587,
+     "gen_tokens": 2126,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，題目具備教育意義。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 644,
+     "review_tokens": 1670
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，題目具備教育意義。"
+     ]
+    }
+   ],
+   "source_excerpt": "異特龍是晚侏羅世最常見的掠食者。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c017"
+ },
+ {
+  "id": "q014",
+  "statement": "劍龍的背骨板沒有跟脊椎連接",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "劍龍的骨板長在皮膚裡，沒有接在骨骼上，沿著脊椎交錯排列（可能是用來警告掠食者、辨認同類或調節體溫）。",
+  "source_label": "Natural History Museum、Prehistoric Museum, Utah State University Eastern",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Stegosaurus",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html"
+   },
+   {
+    "label": "Prehistoric Museum, Utah State University Eastern",
+    "title": "Prehistoric Museum, Utah State University Eastern: Stegosaurus stenops exhibit handout",
+    "url": "https://eastern.usu.edu/prehistoric-museum/_files/exhibits/handout-stegosaurus.pdf"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_stegosaurus",
+   "draft": {
+    "statement": "劍龍的腦只有李子大小。",
+    "answer": true,
+    "explanation": "這句敘述屬實，劍龍的大腦體積非常小，只有李子大小。資料明確寫道劍龍的腦只有李子大小，顯示牠的腦容量遠小於許多其他動物。",
+    "quote": "劍龍的腦只有李子大小。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "劍龍的腦只有李子大小。",
+      "answer": true,
+      "explanation": "這句敘述屬實，劍龍的大腦體積非常小，只有李子大小。資料明確寫道劍龍的腦只有李子大小，顯示牠的腦容量遠小於許多其他動物。",
+      "quote": "劍龍的腦只有李子大小。",
+      "source_doc_id": "doc_stegosaurus",
+      "card_title": "劍龍的腦真的只有李子大小嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 10343,
+     "gen_tokens": 1927,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "1. answer_correct：資料中確實寫有「劍龍的腦只有李子大小」，與答案一致。",
+       "2. quote_found：引用的句子完整出現在資料中。",
+       "3. unambiguous：敘述語意單一，無歧義。",
+       "4. readable：語句通順，易於理解。",
+       "5. worthwhile：此說法僅為一個平淡的數值描述，缺乏驚奇或學習價值，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 938,
+     "review_tokens": 1877
+    },
+    {
+     "gen": {
+      "statement": "劍龍的背骨板長在皮膚裡，未接骨骼。",
+      "answer": true,
+      "explanation": "這句敘述屬實。資料指出「骨板長在皮膚裡、沒有接在骨骼上」，說明劍龍的背部骨板並非直接連接到骨骼，而是嵌在皮膚裡。這與我們常見的「骨板像盔甲」印象不同。",
+      "quote": "背上骨板：骨板長在皮膚裡、沒有接在骨骼上，沿脊椎交錯排列；可能用來警告掠食者、辨認同類或調節體溫。",
+      "source_doc_id": "doc_stegosaurus",
+      "card_title": "劍龍背上的骨板真的不接骨骼嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 17303,
+     "gen_tokens": 3035,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 資料明確說明骨板長在皮膚裡、未接骨骼，與答案一致。",
+       "quote_found: 引用文字逐字出現在資料中，且支持判斷。",
+       "unambiguous: 語句表達清晰，無多重解讀。",
+       "readable: 句子通順，解釋與答案相符。",
+       "worthwhile: 這個結構性事實對一般人來說較不常見，具備教育意義。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1044,
+     "review_tokens": 2093
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "1. answer_correct：資料中確實寫有「劍龍的腦只有李子大小」，與答案一致。",
+      "2. quote_found：引用的句子完整出現在資料中。",
+      "3. unambiguous：敘述語意單一，無歧義。",
+      "4. readable：語句通順，易於理解。",
+      "5. worthwhile：此說法僅為一個平淡的數值描述，缺乏驚奇或學習價值，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 資料明確說明骨板長在皮膚裡、未接骨骼，與答案一致。",
+      "quote_found: 引用文字逐字出現在資料中，且支持判斷。",
+      "unambiguous: 語句表達清晰，無多重解讀。",
+      "readable: 句子通順，解釋與答案相符。",
+      "worthwhile: 這個結構性事實對一般人來說較不常見，具備教育意義。"
+     ]
+    }
+   ],
+   "source_excerpt": "背上骨板：骨板長在皮膚裡、沒有接在骨骼上，沿脊椎交錯排列；可能用來警告掠食者、辨認同類或調節體溫。",
+   "human_edit": "敘述由「劍龍的背骨板長在皮膚裡，未接骨骼。」改為「劍龍的背骨板沒有跟脊椎連接」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c018"
+ },
+ {
+  "id": "q015",
+  "statement": "劍龍的屁股裡有第二個腦。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "劍龍只有一個腦。牠臀部的脊椎管有一塊膨大，可能是用來儲存養分，或是控制後腿和尾巴的脊髓，不是第二個腦。",
+  "source_label": "Natural History Museum、American Museum of Natural History",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Debunking dinosaur myths and movie misconceptions",
+    "url": "https://nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Stegosaurus brought to life",
+    "url": "https://nhm.ac.uk/discover/stegosaurus-brought-to-life.html"
+   },
+   {
+    "label": "American Museum of Natural History",
+    "title": "American Museum of Natural History, OLogy: Stegosaurus stenops",
+    "url": "https://www.amnh.org/explore/ology/ology-cards/017-stegosaurus-stenops"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_stegosaurus",
+   "draft": {
+    "statement": "劍龍的屁股裡有第二個腦。",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法。實際上劍龍沒有第二個腦，臀部脊椎管的膨大可能是用來儲存養分或控制後腿與尾巴的脊髓。",
+    "quote": "常見的錯誤說法是「劍龍的屁股裡有第二個腦」；事實上，劍龍沒有第二個腦；臀部脊椎管的膨大處可能用來儲存養分，或是控制後腿和尾巴的脊髓膨大。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "劍龍的屁股裡有第二個腦。",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法。實際上劍龍沒有第二個腦，臀部脊椎管的膨大可能是用來儲存養分或控制後腿與尾巴的脊髓。",
+      "quote": "常見的錯誤說法是「劍龍的屁股裡有第二個腦」；事實上，劍龍沒有第二個腦；臀部脊椎管的膨大處可能用來儲存養分，或是控制後腿和尾巴的脊髓膨大。",
+      "source_doc_id": "doc_stegosaurus",
+      "card_title": "劍龍真的有第二顆腦嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 16371,
+     "gen_tokens": 2132,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用文字完整且正確，敘述無歧義，語句通順且易懂，題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 900,
+     "review_tokens": 2018
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用文字完整且正確，敘述無歧義，語句通順且易懂，題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「劍龍的屁股裡有第二個腦」；事實上，劍龍沒有第二個腦；臀部脊椎管的膨大處可能用來儲存養分，或是控制後腿和尾巴的脊髓膨大。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c019"
+ },
+ {
+  "id": "q016",
+  "statement": "腕龍的脖子長 8.5 公尺。",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "腕龍的脖子化石其實從來沒被找到過，真正多長沒人知道。8.5 公尺是牠的近親長頸巨龍的脖子長度，很多腕龍復原圖都是借長頸巨龍的比例畫的。",
+  "source_label": "Taylor 等人 (2013)、Taylor (2014)、Natural History Museum",
+  "sources": [
+   {
+    "label": "Taylor 等人 (2013)",
+    "title": "Taylor, M. P. & Wedel, M. J. (2013). Why sauropods had long necks; and why giraffes have short necks. PeerJ, 1, e36",
+    "url": "https://peerj.com/articles/36/"
+   },
+   {
+    "label": "Taylor (2014)",
+    "title": "Taylor, M. P. (2014). How big was Brachiosaurus altithorax? I mean, really?, SV-POW!",
+    "url": "https://svpow.com/2014/06/02/how-big-was-brachiosaurus-altithorax-i-mean-really/"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Brachiosaurus",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_brachiosaurus",
+   "draft": {
+    "statement": "腕龍的脖子長 8.5 公尺。",
+    "answer": false,
+    "explanation": "這是錯誤的說法。腕龍的脖子化石從未被發現，實際長度不明。8.5 公尺是其近親長頸巨龍（Giraffatitan）的脖子長度，許多腕龍的復原是借用了長頸巨龍的比例。",
+    "quote": "常見的錯誤說法是「腕龍的脖子約 8.5 公尺長」；事實上，腕龍的脖子化石從來沒有被找到過；8.5 公尺是近親長頸巨龍的脖子長度，大部分腕龍的完整復原都是借用長頸巨龍的比例。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "腕龍的脖子長 8.5 公尺。",
+      "answer": false,
+      "explanation": "這是錯誤的說法。腕龍的脖子化石從未被發現，實際長度不明。8.5 公尺是其近親長頸巨龍（Giraffatitan）的脖子長度，許多腕龍的復原是借用了長頸巨龍的比例。",
+      "quote": "常見的錯誤說法是「腕龍的脖子約 8.5 公尺長」；事實上，腕龍的脖子化石從來沒有被找到過；8.5 公尺是近親長頸巨龍的脖子長度，大部分腕龍的完整復原都是借用長頸巨龍的比例。",
+      "source_doc_id": "doc_brachiosaurus",
+      "card_title": "腕龍真的有 8.5 公尺長的脖子嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 10215,
+     "gen_tokens": 2577,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 817,
+     "review_tokens": 2126
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「腕龍的脖子約 8.5 公尺長」；事實上，腕龍的脖子化石從來沒有被找到過；8.5 公尺是近親長頸巨龍的脖子長度，大部分腕龍的完整復原都是借用長頸巨龍的比例。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c022"
+ },
+ {
+  "id": "q017",
+  "statement": "始祖鳥的腳趾不太能抓握樹枝。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "始祖鳥的腳趾只能有限度地抓握，與現代能靈活抓握樹枝的鳥類不一樣。",
+  "source_label": "Amgueddfa Cymru – Museum Wales",
+  "sources": [
+   {
+    "label": "Amgueddfa Cymru – Museum Wales",
+    "title": "Amgueddfa Cymru – Museum Wales (2011). Archaeopteryx – the missing link between dinosaurs and birds?",
+    "url": "https://museum.wales/articles/1011/Archaeopteryx----y-ddolen-goll-rhwng-deinosoriaid-ac-adar/"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_archaeopteryx",
+   "draft": {
+    "statement": "始祖鳥的腳趾不能抓握樹枝。",
+    "answer": true,
+    "explanation": "這句話屬實，始祖鳥的腳趾沒有完全反轉，因而不太能抓握樹枝。資料中明確指出牠的腳趾結構與現代在地面覓食的鳥類相似，但缺乏抓握能力。",
+    "quote": "腳趾：沒有完全反轉的腳趾，不太能抓握樹枝。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "始祖鳥的腳趾不能抓握樹枝。",
+      "answer": true,
+      "explanation": "這句話屬實，始祖鳥的腳趾沒有完全反轉，因而不太能抓握樹枝。資料中明確指出牠的腳趾結構與現代在地面覓食的鳥類相似，但缺乏抓握能力。",
+      "quote": "腳趾：沒有完全反轉的腳趾，不太能抓握樹枝。",
+      "source_doc_id": "doc_archaeopteryx",
+      "card_title": "始祖鳥真的能抓樹枝嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 14665,
+     "gen_tokens": 1989,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "answer_correct: 資料中只說腳趾「不太能抓握樹枝」，並未明確說「不能抓握」，因此無法直接支持「不能抓握」的說法。",
+       "quote_found: 引用文字正確出現在資料中。",
+       "unambiguous: 語句表達清晰，無多重解讀。",
+       "readable: 句子通順，解釋與答案一致。",
+       "worthwhile: 該說法具有一定學術價值。"
+      ],
+      "checks": {
+       "answer_correct": false,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1810,
+     "review_tokens": 2545
+    },
+    {
+     "gen": {
+      "statement": "始祖鳥的腳趾不太能抓握樹枝。",
+      "answer": true,
+      "explanation": "這句話屬實，資料中明確寫道「腳趾：沒有完全反轉的腳趾，不太能抓握樹枝。」因此始祖鳥的腳趾只能有限度地抓握，與現代能靈活抓握樹枝的鳥類不同。",
+      "quote": "腳趾：沒有完全反轉的腳趾，不太能抓握樹枝。",
+      "source_doc_id": "doc_archaeopteryx",
+      "card_title": "始祖鳥真的能抓住樹枝嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 10639,
+     "gen_tokens": 2275,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用文字完整出現在資料中，敘述無歧義，語句通順且解釋符合答案，且此題目涉及具體且不常見的生物學細節，具備學習價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 755,
+     "review_tokens": 1719
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "answer_correct: 資料中只說腳趾「不太能抓握樹枝」，並未明確說「不能抓握」，因此無法直接支持「不能抓握」的說法。",
+      "quote_found: 引用文字正確出現在資料中。",
+      "unambiguous: 語句表達清晰，無多重解讀。",
+      "readable: 句子通順，解釋與答案一致。",
+      "worthwhile: 該說法具有一定學術價值。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用文字完整出現在資料中，敘述無歧義，語句通順且解釋符合答案，且此題目涉及具體且不常見的生物學細節，具備學習價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "腳趾：沒有完全反轉的腳趾，不太能抓握樹枝。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c023"
+ },
+ {
+  "id": "q018",
+  "statement": "始祖鳥不太會飛。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "始祖鳥會飛，但可能只能飛短距離；牠的翅骨結構和偶爾才飛一下的雉雞最像。",
+  "source_label": "Encyclopaedia Britannica、Uppsala University、EurekAlert!",
+  "sources": [
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Archaeopteryx",
+    "url": "https://britannica.com/EBchecked/topic/32599/Archaeopteryx"
+   },
+   {
+    "label": "Uppsala University",
+    "title": "Uppsala University (2018). Archaeopteryx was an active flyer",
+    "url": "https://www.uu.se/en/news/2018/2018-03-20-archaeopteryx-was-an-active-flyer"
+   },
+   {
+    "label": "EurekAlert!",
+    "title": "EurekAlert! (2025). Chicago Archaeopteryx",
+    "url": "https://www.eurekalert.org/news-releases/1084030"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_archaeopteryx",
+   "draft": {
+    "statement": "始祖鳥完全不會飛。",
+    "answer": false,
+    "explanation": "這句是錯的。資料顯示始祖鳥是能飛的，只是可能只能短距離飛行，翅骨結構與偶爾主動飛行的雉雞最像。",
+    "quote": "能飛，但可能只能短距離飛行，翅骨結構和偶爾主動飛行的雉雞最像"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "始祖鳥完全不會飛。",
+      "answer": false,
+      "explanation": "這句是錯的。資料顯示始祖鳥是能飛的，只是可能只能短距離飛行，翅骨結構與偶爾主動飛行的雉雞最像。",
+      "quote": "能飛，但可能只能短距離飛行，翅骨結構和偶爾主動飛行的雉雞最像",
+      "source_doc_id": "doc_archaeopteryx",
+      "card_title": "始祖鳥真的不會飛嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 12906,
+     "gen_tokens": 2042,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，且題目能澄清常見誤解，具備學習價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 861,
+     "review_tokens": 1772
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，且題目能澄清常見誤解，具備學習價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "能飛，但可能只能短距離飛行，翅骨結構和偶爾主動飛行的雉雞最像",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c024"
+ },
+ {
+  "id": "q019",
+  "statement": "中華龍鳥是一種鳥類。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "中華龍鳥名字裡有「鳥」，但牠不是鳥，而是第一種被確認有羽毛的非鳥類恐龍。名字很會騙人嘛。",
+  "source_label": "季強、姬書安、中國科學報、Live Science",
+  "sources": [
+   {
+    "label": "季強、姬書安",
+    "title": "季強、姬書安 (1997)。《中國地質》1997 年第 3 期",
+    "url": "https://www.cgsjournals.com/zgdzdcqkw-data/zgdz/1997/03/PDF/DIZI199703012.pdf"
+   },
+   {
+    "label": "中國科學報",
+    "title": "中國科學報 (2022)，光明網轉載：中華龍鳥",
+    "url": "https://m.gmw.cn/2022-01/13/content_35444845.htm"
+   },
+   {
+    "label": "Live Science",
+    "title": "Live Science (2026). The fluffy fossil that finally showed the world that birds are dinosaurs",
+    "url": "https://www.livescience.com/animals/dinosaurs/he-began-to-cry-and-almost-fell-to-the-floor-the-fluffy-fossil-that-finally-showed-the-world-that-birds-are-dinosaurs"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_sinosauropteryx",
+   "draft": {
+    "statement": "中華龍鳥是一種鳥類。",
+    "answer": false,
+    "explanation": "這個說法是錯誤的。中華龍鳥雖然名字裡有「鳥」字，但它被認定為第一種確定有羽毛的非鳥類恐龍，而非真正的鳥類。",
+    "quote": "現在牠被認定為第一種確定有羽毛的非鳥類恐龍。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "中華龍鳥是一種鳥類。",
+      "answer": false,
+      "explanation": "這個說法是錯誤的。中華龍鳥雖然名字裡有「鳥」字，但它被認定為第一種確定有羽毛的非鳥類恐龍，而非真正的鳥類。",
+      "quote": "現在牠被認定為第一種確定有羽毛的非鳥類恐龍。",
+      "source_doc_id": "doc_sinosauropteryx",
+      "card_title": "中華龍鳥真的屬於鳥類嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 4937,
+     "gen_tokens": 1991,
+     "review": {
+      "verdict": "pass",
+      "reasons": [],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 884,
+     "review_tokens": 1711
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": []
+    }
+   ],
+   "source_excerpt": "現在牠被認定為第一種確定有羽毛的非鳥類恐龍。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c025"
+ },
+ {
+  "id": "q020",
+  "statement": "棘龍可能打敗過暴龍。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "棘龍打敗暴龍是電影《侏羅紀公園 3》的劇情。棘龍和暴龍生存的年代相差約 2500 萬年，根本沒有機會打架。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Debunking dinosaur myths and movie misconceptions",
+    "url": "https://nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_spinosaurus",
+   "draft": {
+    "statement": "常見的錯誤說法是「棘龍打敗過暴龍」",
+    "answer": true,
+    "explanation": "這句話本身描述的是一個常見的錯誤觀念，確實在大眾中流傳。實際上，棘龍與暴龍相差約2500萬年，根本不可能相遇。相關情節只出現在《侏羅紀公園 3》電影中。",
+    "quote": "常見的錯誤說法是「棘龍打敗過暴龍」；事實上，這個場景出自電影《侏羅紀公園 3》；棘龍和暴龍生存的年代相差約 2500 萬年，從來沒有相遇過。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "常見的錯誤說法是「棘龍打敗過暴龍」",
+      "answer": true,
+      "explanation": "這句話本身描述的是一個常見的錯誤觀念，確實在大眾中流傳。實際上，棘龍與暴龍相差約2500萬年，根本不可能相遇。相關情節只出現在《侏羅紀公園 3》電影中。",
+      "quote": "常見的錯誤說法是「棘龍打敗過暴龍」；事實上，這個場景出自電影《侏羅紀公園 3》；棘龍和暴龍生存的年代相差約 2500 萬年，從來沒有相遇過。",
+      "source_doc_id": "doc_spinosaurus",
+      "card_title": "棘龍真的打敗過暴龍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 13738,
+     "gen_tokens": 2047,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "資料中明確提到「常見的錯誤說法是『棘龍打敗過暴龍』」",
+       "引用的文字逐字出現在資料中",
+       "敘述語意清晰，無歧義",
+       "使用的繁體中文通順易懂，解釋與答案一致",
+       "此題涉及常見誤解，對學習者有教育價值"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1008,
+     "review_tokens": 1969
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "資料中明確提到「常見的錯誤說法是『棘龍打敗過暴龍』」",
+      "引用的文字逐字出現在資料中",
+      "敘述語意清晰，無歧義",
+      "使用的繁體中文通順易懂，解釋與答案一致",
+      "此題涉及常見誤解，對學習者有教育價值"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「棘龍打敗過暴龍」；事實上，這個場景出自電影《侏羅紀公園 3》；棘龍和暴龍生存的年代相差約 2500 萬年，從來沒有相遇過。",
+   "human_edit": "敘述由「常見的錯誤說法是「棘龍打敗過暴龍」」改為「棘龍可能打敗過暴龍。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c028"
+ },
+ {
+  "id": "q022",
+  "statement": "無齒翼龍不是恐龍。",
+  "answer": true,
+  "difficulty": "入門",
+  "explanation": "事實上，無齒翼龍屬於翼龍，與恐龍是不同的爬行動物類群，只是親緣關係比較近。",
+  "source_label": "Natural History Museum、Naish",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: The truth about pterosaurs",
+    "url": "https://nhm.ac.uk/discover/the-truth-about-pterosaurs.html"
+   },
+   {
+    "label": "Naish",
+    "title": "Naish, D.: Pterosaur myths, Pterosaur.net",
+    "url": "https://www.pterosaur.net/myths.php"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_pteranodon",
+   "draft": {
+    "statement": "無齒翼龍不是恐龍。",
+    "answer": true,
+    "explanation": "這是一個常見的誤解，許多人以為無齒翼龍屬於恐龍。事實上，無齒翼龍屬於翼龍，與恐龍是不同的爬行動物類群，只是親緣關係較近。",
+    "quote": "常見的錯誤說法是「無齒翼龍是會飛的恐龍」；事實上，翼龍不是恐龍，而是恐龍的近親。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "無齒翼龍不是恐龍。",
+      "answer": true,
+      "explanation": "這是一個常見的誤解，許多人以為無齒翼龍屬於恐龍。事實上，無齒翼龍屬於翼龍，與恐龍是不同的爬行動物類群，只是親緣關係較近。",
+      "quote": "常見的錯誤說法是「無齒翼龍是會飛的恐龍」；事實上，翼龍不是恐龍，而是恐龍的近親。",
+      "source_doc_id": "doc_pteranodon",
+      "card_title": "無齒翼龍真的屬於恐龍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 8088,
+     "gen_tokens": 2063,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案正確，資料明確指出無齒翼龍屬於翼龍而非恐龍。",
+       "引用文字完全符合資料中的原句，且支持判斷。",
+       "敘述「無齒翼龍不是恐龍」語意單一，無歧義。",
+       "語句通順，符合一般繁體中文閱讀習慣，說明亦與答案一致。",
+       "此題涉及常見誤解，對學習者具有教育意義，值得作為題目。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 938,
+     "review_tokens": 1860
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案正確，資料明確指出無齒翼龍屬於翼龍而非恐龍。",
+      "引用文字完全符合資料中的原句，且支持判斷。",
+      "敘述「無齒翼龍不是恐龍」語意單一，無歧義。",
+      "語句通順，符合一般繁體中文閱讀習慣，說明亦與答案一致。",
+      "此題涉及常見誤解，對學習者具有教育意義，值得作為題目。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「無齒翼龍是會飛的恐龍」；事實上，翼龍不是恐龍，而是恐龍的近親。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c030"
+ },
+ {
+  "id": "q023",
+  "statement": "有一節被找到的無齒翼龍的頸椎化石卡著鯊魚牙齒。",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "有一節無齒翼龍的頸椎化石卡著一種白堊紀鯊魚（白堊刃齒鯊）的牙齒；科學家無法判斷牠是被鯊魚獵殺，還是死後才被吃。",
+  "source_label": "Hone 等人 (2018)",
+  "sources": [
+   {
+    "label": "Hone 等人 (2018)",
+    "title": "Hone, D. W. E., Witton, M. P., & Habib, M. B. (2018). Evidence for the Cretaceous shark Cretoxyrhina mantelli feeding on the pterosaur Pteranodon from the Niobrara Formation. PeerJ, 6, e6031",
+    "url": "https://peerj.com/articles/6031/"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_pteranodon",
+   "draft": {
+    "statement": "無齒翼龍的翼展可達六公尺。",
+    "answer": true,
+    "explanation": "這句話屬實。資料顯示無齒翼龍的翼展介於 3 至 6 公尺，最大可達六公尺。",
+    "quote": "翼展：3–6 公尺。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "無齒翼龍的翼展可達六公尺。",
+      "answer": true,
+      "explanation": "這句話屬實。資料顯示無齒翼龍的翼展介於 3 至 6 公尺，最大可達六公尺。",
+      "quote": "翼展：3–6 公尺。",
+      "source_doc_id": "doc_pteranodon",
+      "card_title": "無齒翼龍的翼展能有多長？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 12746,
+     "gen_tokens": 1902,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "題目僅檢查翼展數值，屬於平淡數字資料，無實質學習價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 962,
+     "review_tokens": 1754
+    },
+    {
+     "gen": {
+      "statement": "無齒翼龍是美國首發現的翼龍。",
+      "answer": true,
+      "explanation": "這句話屬實。資料指出無齒翼龍是美國發現的第一種翼龍，代表它是當時在美國首次被科學界確認的翼龍類。這也說明了無齒翼龍在美國古生物學史上的重要地位。",
+      "quote": "無齒翼龍是美國發現的第一種翼龍。",
+      "source_doc_id": "doc_pteranodon",
+      "card_title": "美國第一種被發現的翼龍是？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1822,
+     "gen_tokens": 2225,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "answer_correct: 根據資料，敘述與 answer 一致。",
+       "quote_found: 引用逐字出現在資料中。",
+       "unambiguous: 敘述只有一種理解。",
+       "readable: 句子通順且解釋一致。",
+       "worthwhile: 該題目僅為平淡的歷史事實，缺乏挑戰性，故不具備題目價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1367,
+     "review_tokens": 2285
+    },
+    {
+     "gen": {
+      "statement": "無齒翼龍的頸椎卡住白堊刃齒鯊牙齒。",
+      "answer": true,
+      "explanation": "這句話屬實，化石中發現有一節無齒翼龍的頸椎卡著白堊刃齒鯊的牙齒。雖然無法確定是被獵殺還是死後被吃，但確實留下了這樣的痕跡。",
+      "quote": "有一節無齒翼龍的頸椎卡著白堊刃齒鯊的牙齒；無法判斷是被獵殺，還是死後被吃。",
+      "source_doc_id": "doc_pteranodon",
+      "card_title": "無齒翼龍頸椎曾卡住鯊魚牙齒？",
+      "difficulty": "進階"
+     },
+     "gen_ms": 2240,
+     "gen_tokens": 2582,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致；引用文字完整出現在資料中；敘述無歧義；語句通順且解釋符合答案；此事實具有一定的知識價值，值得作為題目。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 783,
+     "review_tokens": 1741
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "題目僅檢查翼展數值，屬於平淡數字資料，無實質學習價值。"
+     ]
+    },
+    {
+     "verdict": "fail",
+     "reasons": [
+      "answer_correct: 根據資料，敘述與 answer 一致。",
+      "quote_found: 引用逐字出現在資料中。",
+      "unambiguous: 敘述只有一種理解。",
+      "readable: 句子通順且解釋一致。",
+      "worthwhile: 該題目僅為平淡的歷史事實，缺乏挑戰性，故不具備題目價值。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致；引用文字完整出現在資料中；敘述無歧義；語句通順且解釋符合答案；此事實具有一定的知識價值，值得作為題目。"
+     ]
+    }
+   ],
+   "source_excerpt": "有一節無齒翼龍的頸椎卡著白堊刃齒鯊的牙齒；無法判斷是被獵殺，還是死後被吃。",
+   "human_edit": "敘述由「無齒翼龍的頸椎卡住白堊刃齒鯊牙齒。」改為「有一節被找到的無齒翼龍的頸椎化石卡著鯊魚牙齒。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c031"
+ },
+ {
+  "id": "q024",
+  "statement": "迅猛龍和成年人差不多高。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "迅猛龍其實只有火雞那麼大。《侏羅紀公園》裡的迅猛龍，是照體型大很多的「恐爪龍」做的。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Debunking dinosaur myths and movie misconceptions",
+    "url": "https://nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Velociraptor",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/velociraptor.html"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Vicious Velociraptor: tales of a turkey-sized dinosaur",
+    "url": "https://www.nhm.ac.uk/discover/velociraptor-facts.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_velociraptor",
+   "draft": {
+    "statement": "迅猛龍和人差不多高，身上沒有羽毛",
+    "answer": false,
+    "explanation": "這句描述是錯誤的。資料指出迅猛龍只有火雞大小，且全身有羽毛。實際上牠的身高約50公分，體長1.5–1.8公尺，並且有羽毛覆蓋。",
+    "quote": "常見的錯誤說法是「迅猛龍和人差不多高，身上沒有羽毛」；事實上，迅猛龍只有火雞大小，而且有羽毛；電影《侏羅紀公園》裡的迅猛龍，是照恐爪龍的大小和比例做的。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "迅猛龍和人差不多高，身上沒有羽毛",
+      "answer": false,
+      "explanation": "這句描述是錯誤的。資料指出迅猛龍只有火雞大小，且全身有羽毛。實際上牠的身高約50公分，體長1.5–1.8公尺，並且有羽毛覆蓋。",
+      "quote": "常見的錯誤說法是「迅猛龍和人差不多高，身上沒有羽毛」；事實上，迅猛龍只有火雞大小，而且有羽毛；電影《侏羅紀公園》裡的迅猛龍，是照恐爪龍的大小和比例做的。",
+      "source_doc_id": "doc_velociraptor",
+      "card_title": "迅猛龍真的跟人一樣高且無羽毛嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 5206,
+     "gen_tokens": 2178,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 根據資料，說法為錯誤，答案為 false 正確。",
+       "quote_found: 引用文字完全出現在資料中，且支持判斷。",
+       "unambiguous: 語句表達清晰，無多重解讀。",
+       "readable: 句子通順，易於理解。",
+       "worthwhile: 該題目針對常見誤解，具備教育意義。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1026,
+     "review_tokens": 1944
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 根據資料，說法為錯誤，答案為 false 正確。",
+      "quote_found: 引用文字完全出現在資料中，且支持判斷。",
+      "unambiguous: 語句表達清晰，無多重解讀。",
+      "readable: 句子通順，易於理解。",
+      "worthwhile: 該題目針對常見誤解，具備教育意義。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「迅猛龍和人差不多高，身上沒有羽毛」；事實上，迅猛龍只有火雞大小，而且有羽毛；電影《侏羅紀公園》裡的迅猛龍，是照恐爪龍的大小和比例做的。",
+   "human_edit": "敘述由「迅猛龍和人差不多高，身上沒有羽毛」改為「迅猛龍和成年人差不多高。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c032"
+ },
+ {
+  "id": "q025",
+  "statement": "迅猛龍會飛。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "迅猛龍有羽毛，也有像翅膀的前肢，但牠不會飛：前肢太短、身體太重，叉骨的形狀不適合拍翅，羽毛也是左右對稱的，跟會飛的鳥不一樣。",
+  "source_label": "Natural History Museum、Bindellini 等人 (2025)、American Museum of Natural History",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Vicious Velociraptor: tales of a turkey-sized dinosaur",
+    "url": "https://www.nhm.ac.uk/discover/velociraptor-facts.html"
+   },
+   {
+    "label": "Bindellini 等人 (2025)",
+    "title": "Bindellini, G., Moscarella, A., Makovicky, P., Manucci, F., & Romano, M. (2025). Velociraptor: the state of the art 100 years after the discovery of this iconic dinosaur. Italian Journal of Geosciences, 144(3), 460–486",
+    "url": "https://doi.org/10.3301/IJG.2025.22"
+   },
+   {
+    "label": "American Museum of Natural History",
+    "title": "American Museum of Natural History (2007). Velociraptor had feathers",
+    "url": "https://www.amnh.org/research/science-news/2007/velociraptor-had-feathers"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_velociraptor",
+   "draft": {
+    "statement": "迅猛龍會飛，因為前肢像翅膀且有羽毛。",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法。事實上，迅猛龍不會飛，前肢太短、體型太重，叉骨形狀不適合拍翅，羽毛也與會飛的鳥類不同。",
+    "quote": "常見的錯誤說法是「迅猛龍有像翅膀的前肢和羽毛，所以會飛」；事實上，迅猛龍不會飛：前肢太短、體型太重，叉骨的形狀不適合拍翅，羽毛也是左右對稱的，和會飛的鳥類不同。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "迅猛龍會飛，因為前肢像翅膀且有羽毛。",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法。事實上，迅猛龍不會飛，前肢太短、體型太重，叉骨形狀不適合拍翅，羽毛也與會飛的鳥類不同。",
+      "quote": "常見的錯誤說法是「迅猛龍有像翅膀的前肢和羽毛，所以會飛」；事實上，迅猛龍不會飛：前肢太短、體型太重，叉骨的形狀不適合拍翅，羽毛也是左右對稱的，和會飛的鳥類不同。",
+      "source_doc_id": "doc_velociraptor",
+      "card_title": "迅猛龍真的會飛嗎？科學上",
+      "difficulty": "入門"
+     },
+     "gen_ms": 10758,
+     "gen_tokens": 2522,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 根據資料，迅猛龍不會飛，故答案為 false。",
+       "quote_found: 引用文字完全出現在資料中。",
+       "unambiguous: 語句表達清晰，無歧義。",
+       "readable: 句子通順，易於理解。",
+       "worthwhile: 該題目測試常見誤解，具有教育意義。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 925,
+     "review_tokens": 1926
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 根據資料，迅猛龍不會飛，故答案為 false。",
+      "quote_found: 引用文字完全出現在資料中。",
+      "unambiguous: 語句表達清晰，無歧義。",
+      "readable: 句子通順，易於理解。",
+      "worthwhile: 該題目測試常見誤解，具有教育意義。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「迅猛龍有像翅膀的前肢和羽毛，所以會飛」；事實上，迅猛龍不會飛：前肢太短、體型太重，叉骨的形狀不適合拍翅，羽毛也是左右對稱的，和會飛的鳥類不同。",
+   "human_edit": "敘述由「迅猛龍會飛，因為前肢像翅膀且有羽毛。」改為「迅猛龍會飛。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c033"
+ },
+ {
+  "id": "q026",
+  "statement": "滄龍不是恐龍。",
+  "answer": true,
+  "difficulty": "入門",
+  "explanation": "滄龍是海生爬行動物，屬於有鱗類，和巨蜥有親緣關係。",
+  "source_label": "The Philadelphia Inquirer、Encyclopaedia Britannica",
+  "sources": [
+   {
+    "label": "The Philadelphia Inquirer",
+    "title": "The Philadelphia Inquirer (2015). The real monster behind the Jurassic World beast",
+    "url": "https://www.inquirer.com/philly/health/science/20150621_The_real_monster_behind_the__Jurassic_World__beast.html"
+   },
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Mosasaur",
+    "url": "https://www.britannica.com/animal/mosasaur"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_mosasaurus",
+   "draft": {
+    "statement": "滄龍不是恐龍，屬有鱗類爬行動物。",
+    "answer": true,
+    "explanation": "這句是真實的。滄龍屬於海生有鱗類爬行動物，與現代巨蜥較為親近，並非恐龍。資料明確說它「不是恐龍」而是「海生爬行動物」。",
+    "quote": "常見的錯誤說法是「滄龍是恐龍」；事實上，滄龍是海生爬行動物，屬於有鱗類，和巨蜥有親緣關係。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "滄龍不是恐龍，屬有鱗類爬行動物。",
+      "answer": true,
+      "explanation": "這句是真實的。滄龍屬於海生有鱗類爬行動物，與現代巨蜥較為親近，並非恐龍。資料明確說它「不是恐龍」而是「海生爬行動物」。",
+      "quote": "常見的錯誤說法是「滄龍是恐龍」；事實上，滄龍是海生爬行動物，屬於有鱗類，和巨蜥有親緣關係。",
+      "source_doc_id": "doc_mosasaurus",
+      "card_title": "滄龍真的不是恐龍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 10638,
+     "gen_tokens": 2013,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "所有檢查項目均符合要求。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1095,
+     "review_tokens": 1837
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "所有檢查項目均符合要求。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「滄龍是恐龍」；事實上，滄龍是海生爬行動物，屬於有鱗類，和巨蜥有親緣關係。",
+   "human_edit": "敘述由「滄龍不是恐龍，屬有鱗類爬行動物。」改為「滄龍不是恐龍。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c034"
+ },
+ {
+  "id": "q027",
+  "statement": "滄龍可能直接生下幼崽，而不是產卵。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "滄龍很可能直接產下小滄龍，而非產卵，與大部分爬行動物不同。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "維基百科：Mosasaurus",
+    "url": "https://en.wikipedia.org/wiki/Mosasaurus"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_mosasaurus",
+   "draft": {
+    "statement": "滄龍可能直接生下幼崽，而不是產卵。",
+    "answer": true,
+    "explanation": "這句敘述屬於真題，因為資料中指出滄龍很可能直接產下小滄龍，而非產卵。這表示牠與大部分爬行動物不同，採胎生方式。",
+    "quote": "滄龍很可能是直接生下小滄龍，而不是產卵。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "滄龍可能直接生下幼崽，而不是產卵。",
+      "answer": true,
+      "explanation": "這句敘述屬於真題，因為資料中指出滄龍很可能直接產下小滄龍，而非產卵。這表示牠與大部分爬行動物不同，採胎生方式。",
+      "quote": "滄龍很可能是直接生下小滄龍，而不是產卵。",
+      "source_doc_id": "doc_mosasaurus",
+      "card_title": "滄龍是直接產仔還是下蛋？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 12182,
+     "gen_tokens": 2105,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 資料中明確說明滄龍可能直接生下幼崽，與答案一致。",
+       "quote_found: 引用逐字出現在資料中，支持判斷。",
+       "unambiguous: 語句表達清晰，無歧義。",
+       "readable: 句子通順，易於理解。",
+       "worthwhile: 這個事實對一般人來說較不常見，具有教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1363,
+     "review_tokens": 2253
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 資料中明確說明滄龍可能直接生下幼崽，與答案一致。",
+      "quote_found: 引用逐字出現在資料中，支持判斷。",
+      "unambiguous: 語句表達清晰，無歧義。",
+      "readable: 句子通順，易於理解。",
+      "worthwhile: 這個事實對一般人來說較不常見，具有教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "滄龍很可能是直接生下小滄龍，而不是產卵。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c035"
+ },
+ {
+  "id": "q028",
+  "statement": "厚頭龍確定會用頭互相衝撞。",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "有研究發現約 22% 的成年厚頭龍頭頂有癒合的傷痕，所以牠們可能會撞頭；但也有學者認為牠們撞的是對方的側腹，或頭頂只是拿來展示，到現在還沒有定論。",
+  "source_label": "National Geographic、Natural History Museum",
+  "sources": [
+   {
+    "label": "National Geographic",
+    "title": "National Geographic (2013). Butting heads over skull injuries and dinosaur head-butts",
+    "url": "https://www.nationalgeographic.com/science/article/butting-heads-over-skull-injuries-and-dinosaur-head-butts"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Pachycephalosaurus",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/pachycephalosaurus.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_pachycephalosaurus",
+   "draft": {
+    "statement": "厚頭龍確定會用頭互相衝撞。",
+    "answer": false,
+    "explanation": "這個說法是錯誤的。雖然有研究發現約 22% 的成熟圓頂有癒合傷痕，支持可能的頭部衝撞，但也有學者認為牠們可能撞擊側腹或僅用圓頂作展示，至今仍無定論。",
+    "quote": "常見的錯誤說法是「厚頭龍確定會用頭互相衝撞」；事實上，研究發現約 22% 的成熟圓頂有癒合的傷痕，平頭的個體沒有，研究者認為支持互撞；但也有學者認為牠們撞的是對方側腹，或圓頂主要用來展示，至今仍有爭議。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "厚頭龍確定會用頭互相衝撞。",
+      "answer": false,
+      "explanation": "這個說法是錯誤的。雖然有研究發現約 22% 的成熟圓頂有癒合傷痕，支持可能的頭部衝撞，但也有學者認為牠們可能撞擊側腹或僅用圓頂作展示，至今仍無定論。",
+      "quote": "常見的錯誤說法是「厚頭龍確定會用頭互相衝撞」；事實上，研究發現約 22% 的成熟圓頂有癒合的傷痕，平頭的個體沒有，研究者認為支持互撞；但也有學者認為牠們撞的是對方側腹，或圓頂主要用來展示，至今仍有爭議。",
+      "source_doc_id": "doc_pachycephalosaurus",
+      "card_title": "厚頭龍真的會用頭互相衝撞嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 13528,
+     "gen_tokens": 2209,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，說法為錯誤。",
+       "引用文字完整出現在資料中。",
+       "敘述無歧義。",
+       "語句通順易懂。",
+       "題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1230,
+     "review_tokens": 2158
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，說法為錯誤。",
+      "引用文字完整出現在資料中。",
+      "敘述無歧義。",
+      "語句通順易懂。",
+      "題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「厚頭龍確定會用頭互相衝撞」；事實上，研究發現約 22% 的成熟圓頂有癒合的傷痕，平頭的個體沒有，研究者認為支持互撞；但也有學者認為牠們撞的是對方側腹，或圓頂主要用來展示，至今仍有爭議。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c037"
+ },
+ {
+  "id": "q029",
+  "statement": "三角龍的重量可能只比大象重一點。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "成年三角龍的體重推估約 6–12 公噸；有紀錄最重的非洲象是 1974 年在安哥拉獵到的一頭公象，推算約 10.4–12.25 公噸。最大的大象跟三角龍，可能其實差不多重。",
+  "source_label": "American Museum of Natural History、Cosmos / ConnectSci、Guinness World Records、Wikipedia",
+  "sources": [
+   {
+    "label": "American Museum of Natural History",
+    "title": "American Museum of Natural History, OLogy: Triceratops horridus",
+    "url": "https://www.amnh.org/explore/ology/ology-cards/010-triceratops-horridus"
+   },
+   {
+    "label": "Cosmos / ConnectSci",
+    "title": "Cosmos / ConnectSci (2024). Biggest find of Triceratops fossils proves they were social dinosaurs",
+    "url": "https://connectsci.au/news/news-parent/3704/Biggest-find-of-Triceratops-fossils-proves-they"
+   },
+   {
+    "label": "Guinness World Records",
+    "title": "Guinness World Records: Largest mammal on land",
+    "url": "https://www.guinnessworldrecords.com/world-records/70471-largest-mammal-on-land-largest-ungulate"
+   },
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Largest and heaviest animals",
+    "url": "https://en.wikipedia.org/wiki/Largest_and_heaviest_animals"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_triceratops",
+   "draft": {
+    "statement": "成年三角龍比現今最大的大象還重。",
+    "answer": true,
+    "explanation": "這句敘述為真。成年三角龍的體重約5.45–10公噸，已超過現今最大的大象的重量。資料顯示『成年三角龍比現今最大的大象還重。』",
+    "quote": "成年三角龍比現今最大的大象還重。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "成年三角龍比現今最大的大象還重。",
+      "answer": true,
+      "explanation": "這句敘述為真。成年三角龍的體重約5.45–10公噸，已超過現今最大的大象的重量。資料顯示『成年三角龍比現今最大的大象還重。』",
+      "quote": "成年三角龍比現今最大的大象還重。",
+      "source_doc_id": "doc_triceratops",
+      "card_title": "成年三角龍真的比最大的大象還重嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 9520,
+     "gen_tokens": 1962,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "所有檢查項目均符合要求。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 996,
+     "review_tokens": 1846
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "所有檢查項目均符合要求。"
+     ]
+    }
+   ],
+   "source_excerpt": "成年三角龍比現今最大的大象還重。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c040"
+ },
+ {
+  "id": "q030",
+  "statement": "三角龍是犀牛的祖先。",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "三角龍是恐龍，犀牛是哺乳類，兩者沒有祖孫關係。牠們演化出相似的樣子，叫做趨同演化。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Triceratops",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_triceratops",
+   "draft": {
+    "statement": "三角龍是犀牛的祖先或近親。",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法。三角龍屬於恐龍，屬爬行類，而犀牛是哺乳類，兩者並無血緣關係，只是因為都有角與粗壯身形而在演化上呈現趨同。",
+    "quote": "常見的錯誤說法是「三角龍是犀牛的祖先或近親」；事實上，三角龍是恐龍，犀牛是哺乳類；兩者都有鼻角、身體粗壯，是趨同演化的結果。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "三角龍是犀牛的祖先或近親。",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法。三角龍屬於恐龍，屬爬行類，而犀牛是哺乳類，兩者並無血緣關係，只是因為都有角與粗壯身形而在演化上呈現趨同。",
+      "quote": "常見的錯誤說法是「三角龍是犀牛的祖先或近親」；事實上，三角龍是恐龍，犀牛是哺乳類；兩者都有鼻角、身體粗壯，是趨同演化的結果。",
+      "source_doc_id": "doc_triceratops",
+      "card_title": "三角龍真的和犀牛有親緣關係嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 8204,
+     "gen_tokens": 2165,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且逐字相符，敘述無歧義，語句通順且符合一般讀者理解，且此題針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 922,
+     "review_tokens": 1768
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且逐字相符，敘述無歧義，語句通順且符合一般讀者理解，且此題針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「三角龍是犀牛的祖先或近親」；事實上，三角龍是恐龍，犀牛是哺乳類；兩者都有鼻角、身體粗壯，是趨同演化的結果。",
+   "human_edit": "敘述由「三角龍是犀牛的祖先或近親。」改為「三角龍是犀牛的祖先。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c041"
+ },
+ {
+  "id": "q031",
+  "statement": "暴龍的咬合力約是非洲獅的三倍",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "暴龍的咬合力約是非洲獅的三倍，而且是已測量過的動物中最強的。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Debunking dinosaur myths and movie misconceptions",
+    "url": "https://nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_tyrannosaurus",
+   "draft": {
+    "statement": "暴龍的咬合力約是非洲獅的三倍",
+    "answer": true,
+    "explanation": "這是真的。資料指出暴龍的咬合力約是非洲獅的三倍，且是已測量過的動物中最強的。",
+    "quote": "暴龍的咬合力約是非洲獅的三倍，是已測量過的動物中最強的。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "暴龍的咬合力約是非洲獅的三倍",
+      "answer": true,
+      "explanation": "這是真的。資料指出暴龍的咬合力約是非洲獅的三倍，且是已測量過的動物中最強的。",
+      "quote": "暴龍的咬合力約是非洲獅的三倍，是已測量過的動物中最強的。",
+      "source_doc_id": "doc_tyrannosaurus",
+      "card_title": "暴龍的咬合力真的比非洲獅強三倍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 8351,
+     "gen_tokens": 1914,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 資料中明確說明暴龍咬合力約是非洲獅的三倍，與答案一致。",
+       "quote_found: 引用文字完整出現在資料中。",
+       "unambiguous: 語句表達清晰，無多重解讀。",
+       "readable: 句子通順，解釋與答案相符。",
+       "worthwhile: 這個具體且可能被誤解的科學事實值得作為題目。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 989,
+     "review_tokens": 1806
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 資料中明確說明暴龍咬合力約是非洲獅的三倍，與答案一致。",
+      "quote_found: 引用文字完整出現在資料中。",
+      "unambiguous: 語句表達清晰，無多重解讀。",
+      "readable: 句子通順，解釋與答案相符。",
+      "worthwhile: 這個具體且可能被誤解的科學事實值得作為題目。"
+     ]
+    }
+   ],
+   "source_excerpt": "暴龍的咬合力約是非洲獅的三倍，是已測量過的動物中最強的。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c042"
+ },
+ {
+  "id": "q032",
+  "statement": "最完整的暴龍化石 Sue 死於28歲，骨頭還有關節炎。",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "最完整的暴龍化石 Sue 死時 28 歲，骨頭上有關節炎的痕跡。",
+  "source_label": "Field Museum",
+  "sources": [
+   {
+    "label": "Field Museum",
+    "title": "Field Museum: How well do you know SUE?",
+    "url": "https://www.fieldmuseum.org/blog/how-well-do-you-know-sue"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_tyrannosaurus",
+   "draft": {
+    "statement": "暴龍牙齒最長可達二十公分。",
+    "answer": true,
+    "explanation": "這句話屬實，資料中明確寫到暴龍的咬碎骨頭的牙齒最長可達 20 公分。暴龍擁有約 60 顆鋸齒尖牙，足以咬碎骨頭。",
+    "quote": "咬碎骨頭的牙：約 60 顆有鋸齒的尖牙，最長可達 20 公分。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "暴龍牙齒最長可達二十公分。",
+      "answer": true,
+      "explanation": "這句話屬實，資料中明確寫到暴龍的咬碎骨頭的牙齒最長可達 20 公分。暴龍擁有約 60 顆鋸齒尖牙，足以咬碎骨頭。",
+      "quote": "咬碎骨頭的牙：約 60 顆有鋸齒的尖牙，最長可達 20 公分。",
+      "source_doc_id": "doc_tyrannosaurus",
+      "card_title": "暴龍的牙齒真的能長到二十公分嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 10835,
+     "gen_tokens": 2133,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "answer_correct：資料中明確寫到牙齒最長可達 20 公分，與答案一致。",
+       "quote_found：引用文字「咬碎骨頭的牙：約 60 顆有鋸齒的尖牙，最長可達 20 公分。」完整出現在資料中。",
+       "unambiguous：敘述只有一種理解，無歧義。",
+       "readable：敘述為通順繁體中文，解釋與答案一致。",
+       "worthwhile：此題僅為平淡的數字資料，缺乏驚奇性或實質性錯誤，對學習者幾乎無益，故不具備題目價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1649,
+     "review_tokens": 2391
+    },
+    {
+     "gen": {
+      "statement": "博物館裡超過 95% 的暴龍標本來自地獄溪組。",
+      "answer": true,
+      "explanation": "這句話屬實，資料中明確指出『博物館裡超過 95% 的暴龍標本來自地獄溪組。』說明大部分保存於各大博物館的暴龍化石，都出土於美國的地獄溪組。這也解釋了為何該組的化石研究最為完整與深入。",
+      "quote": "博物館裡超過 95% 的暴龍標本來自地獄溪組。",
+      "source_doc_id": "doc_tyrannosaurus",
+      "card_title": "大多數暴龍標本都來自同一地層嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 14196,
+     "gen_tokens": 3349,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "answer_correct: 根據資料，敘述為真，符合 answer。",
+       "quote_found: 引用文字完整出現在資料中。",
+       "unambiguous: 敘述無歧義。",
+       "readable: 句子通順，解釋與答案一致。",
+       "worthwhile: 這是一個平淡的數字資料，缺乏驚訝性，對學習價值不高。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1489,
+     "review_tokens": 2402
+    },
+    {
+     "gen": {
+      "statement": "Sue 死於28歲，骨有關節炎。",
+      "answer": true,
+      "explanation": "這句話屬實。資料指出「最完整的暴龍 Sue 死時 28 歲，骨頭上有關節炎的痕跡；牠的骨架還保存了叉骨。」因此 Sue 在 28 歲時死亡，骨骼顯示關節炎痕跡。",
+      "quote": "最完整的暴龍 Sue 死時 28 歲，骨頭上有關節炎的痕跡；牠的骨架還保存了叉骨。",
+      "source_doc_id": "doc_tyrannosaurus",
+      "card_title": "Sue的年齡和關節狀況如何？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 14618,
+     "gen_tokens": 3314,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "題目僅為平淡數字資料，缺乏驚奇性，故不具備題目價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1287,
+     "review_tokens": 2133
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "answer_correct：資料中明確寫到牙齒最長可達 20 公分，與答案一致。",
+      "quote_found：引用文字「咬碎骨頭的牙：約 60 顆有鋸齒的尖牙，最長可達 20 公分。」完整出現在資料中。",
+      "unambiguous：敘述只有一種理解，無歧義。",
+      "readable：敘述為通順繁體中文，解釋與答案一致。",
+      "worthwhile：此題僅為平淡的數字資料，缺乏驚奇性或實質性錯誤，對學習者幾乎無益，故不具備題目價值。"
+     ]
+    },
+    {
+     "verdict": "fail",
+     "reasons": [
+      "answer_correct: 根據資料，敘述為真，符合 answer。",
+      "quote_found: 引用文字完整出現在資料中。",
+      "unambiguous: 敘述無歧義。",
+      "readable: 句子通順，解釋與答案一致。",
+      "worthwhile: 這是一個平淡的數字資料，缺乏驚訝性，對學習價值不高。"
+     ]
+    },
+    {
+     "verdict": "fail",
+     "reasons": [
+      "題目僅為平淡數字資料，缺乏驚奇性，故不具備題目價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "最完整的暴龍 Sue 死時 28 歲，骨頭上有關節炎的痕跡；牠的骨架還保存了叉骨。",
+   "human_edit": "敘述由「Sue 死於28歲，骨有關節炎。」改為「最完整的暴龍化石 Sue 死於28歲，骨頭還有關節炎。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c043"
+ },
+ {
+  "id": "q033",
+  "statement": "菊石是鸚鵡螺的祖先。",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "菊石的殼雖然長得像鸚鵡螺，但牠反而跟魷魚、章魚、烏賊比較親。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: What is an ammonite?",
+    "url": "https://nhm.ac.uk/discover/what-is-an-ammonite.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_ammonite",
+   "draft": {
+    "statement": "菊石是鸚鵡螺的祖先或近親。",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法，實際上菊石的外形雖似鸚鵡螺，但牠與鸚鵡螺並非近親。菊石屬於頭足類，與魷魚、章魚、烏賊的親緣關係較近。",
+    "quote": "常見的錯誤說法是「菊石是鸚鵡螺的祖先或近親」；事實上，菊石的殼雖然像鸚鵡螺，但牠其實和魷魚、章魚、烏賊比較近。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "菊石是鸚鵡螺的祖先或近親。",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法，實際上菊石的外形雖似鸚鵡螺，但牠與鸚鵡螺並非近親。菊石屬於頭足類，與魷魚、章魚、烏賊的親緣關係較近。",
+      "quote": "常見的錯誤說法是「菊石是鸚鵡螺的祖先或近親」；事實上，菊石的殼雖然像鸚鵡螺，但牠其實和魷魚、章魚、烏賊比較近。",
+      "source_doc_id": "doc_ammonite",
+      "card_title": "菊石真的和鸚鵡螺有親緣關係嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 7268,
+     "gen_tokens": 2196,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 根據資料，菊石不是鸚鵡螺的祖先或近親，故答案為 false。",
+       "quote_found: 提供的 quote 完全符合資料中的文字。",
+       "unambiguous: 該敘述只有一種理解方式，沒有語意模糊。",
+       "readable: 句子通順，易於一般大眾理解。",
+       "worthwhile: 該題目針對常見誤解，具有教育意義。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1521,
+     "review_tokens": 1994
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 根據資料，菊石不是鸚鵡螺的祖先或近親，故答案為 false。",
+      "quote_found: 提供的 quote 完全符合資料中的文字。",
+      "unambiguous: 該敘述只有一種理解方式，沒有語意模糊。",
+      "readable: 句子通順，易於一般大眾理解。",
+      "worthwhile: 該題目針對常見誤解，具有教育意義。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「菊石是鸚鵡螺的祖先或近親」；事實上，菊石的殼雖然像鸚鵡螺，但牠其實和魷魚、章魚、烏賊比較近。",
+   "human_edit": "敘述由「菊石是鸚鵡螺的祖先或近親。」改為「菊石是鸚鵡螺的祖先。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c044"
+ },
+ {
+  "id": "q034",
+  "statement": "菊石是恐龍。",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "菊石是生活在海裡的頭足類軟體動物，跟魷魚、章魚是親戚，不是恐龍。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: What is an ammonite?",
+    "url": "https://nhm.ac.uk/discover/what-is-an-ammonite.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_ammonite",
+   "draft": {
+    "statement": "菊石是恐龍。",
+    "answer": false,
+    "explanation": "這個說法是錯誤的。資料明確指出菊石是海生的頭足類軟體動物，和魷魚、章魚是親戚，並非恐龍。",
+    "quote": "菊石是海生的頭足類軟體動物，和魷魚、章魚是親戚，不是恐龍。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "菊石是恐龍。",
+      "answer": false,
+      "explanation": "這個說法是錯誤的。資料明確指出菊石是海生的頭足類軟體動物，和魷魚、章魚是親戚，並非恐龍。",
+      "quote": "菊石是海生的頭足類軟體動物，和魷魚、章魚是親戚，不是恐龍。",
+      "source_doc_id": "doc_ammonite",
+      "card_title": "菊石其實是恐龍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 9996,
+     "gen_tokens": 2086,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，菊石不是恐龍。",
+       "引用文字完整出現在資料中，支持判斷。",
+       "敘述簡單明確，無歧義。",
+       "語句通順，易於理解。",
+       "此題能糾正常見誤解，具有教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1630,
+     "review_tokens": 2230
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，菊石不是恐龍。",
+      "引用文字完整出現在資料中，支持判斷。",
+      "敘述簡單明確，無歧義。",
+      "語句通順，易於理解。",
+      "此題能糾正常見誤解，具有教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "菊石是海生的頭足類軟體動物，和魷魚、章魚是親戚，不是恐龍。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c045"
+ },
+ {
+  "id": "q035",
+  "statement": "菊石從泥盆紀到白堊紀都一直存在。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "菊石從泥盆紀一路生存到白堊紀末，和恐龍生活在同一時代，也在同一次大滅絕中幾乎全部消失。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: What is an ammonite?",
+    "url": "https://nhm.ac.uk/discover/what-is-an-ammonite.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_ammonite",
+   "draft": {
+    "statement": "最大的菊石直徑達1.8公尺。",
+    "answer": true,
+    "explanation": "這是真的。資料指出最大的菊石 Parapuzosia seppenradensis 直徑 1.8 公尺，即使那件化石仍不完整，仍可證明其尺寸如此龐大。",
+    "quote": "最大的菊石 Parapuzosia seppenradensis 直徑 1.8 公尺，而且那件化石還不完整。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "最大的菊石直徑達1.8公尺。",
+      "answer": true,
+      "explanation": "這是真的。資料指出最大的菊石 Parapuzosia seppenradensis 直徑 1.8 公尺，即使那件化石仍不完整，仍可證明其尺寸如此龐大。",
+      "quote": "最大的菊石 Parapuzosia seppenradensis 直徑 1.8 公尺，而且那件化石還不完整。",
+      "source_doc_id": "doc_ammonite",
+      "card_title": "最大的菊石真的有1.8公尺寬嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 7972,
+     "gen_tokens": 2306,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "answer_correct：資料中明確指出最大的菊石 Parapuzosia seppenradensis 直徑 1.8 公尺，與題目敘述一致。",
+       "quote_found：所給的 quote 完全出現在資料中，且直接支持判斷。",
+       "unambiguous：敘述語意清晰，無多重解讀。",
+       "readable：語句通順，易於理解。",
+       "worthwhile：此題僅考察一個平淡的數字事實（最大直徑 1.8 公尺），缺乏驚奇或深度，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規定。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1291,
+     "review_tokens": 2194
+    },
+    {
+     "gen": {
+      "statement": "菊石從泥盆紀到白堊紀，同時代恐龍。",
+      "answer": true,
+      "explanation": "這是真的。資料說菊石從泥盆紀一路生存到白堊紀末，期間與恐龍共存於同一時代。也因此它們在同一次大滅絕中幾乎全部消失。",
+      "quote": "菊石從泥盆紀一路生存到白堊紀末，和恐龍生活在同一時代，也在同一次大滅絕中幾乎全部消失。",
+      "source_doc_id": "doc_ammonite",
+      "card_title": "菊石真的與恐龍同時代嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 19689,
+     "gen_tokens": 2859,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且符合題目要求，且此題目對於一般人來說具有一定的知識價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1170,
+     "review_tokens": 2109
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "answer_correct：資料中明確指出最大的菊石 Parapuzosia seppenradensis 直徑 1.8 公尺，與題目敘述一致。",
+      "quote_found：所給的 quote 完全出現在資料中，且直接支持判斷。",
+      "unambiguous：敘述語意清晰，無多重解讀。",
+      "readable：語句通順，易於理解。",
+      "worthwhile：此題僅考察一個平淡的數字事實（最大直徑 1.8 公尺），缺乏驚奇或深度，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規定。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且符合題目要求，且此題目對於一般人來說具有一定的知識價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "菊石從泥盆紀一路生存到白堊紀末，和恐龍生活在同一時代，也在同一次大滅絕中幾乎全部消失。",
+   "human_edit": "敘述由「菊石從泥盆紀到白堊紀，同時代恐龍。」改為「菊石從泥盆紀到白堊紀都一直存在。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c046"
+ },
+ {
+  "id": "q036",
+  "statement": "鳥類祖先在白堊紀就失去牙齒了。",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "現代鳥類的共同祖先在約 1.16 億年前，也就是白堊紀，就失去了牙齒，改用角質喙和砂囊處理食物。",
+  "source_label": "Meredith 等人 (2014)",
+  "sources": [
+   {
+    "label": "Meredith 等人 (2014)",
+    "title": "Meredith, R. W., Zhang, G., Gilbert, M. T. P., Jarvis, E. D., & Springer, M. S. (2014). Evidence for a single loss of mineralized teeth in the common avian ancestor. Science, 346(6215), 1254390",
+    "url": "https://doi.org/10.1126/science.1254390"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_modern_bird",
+   "draft": {
+    "statement": "現代鳥類祖先在1.16億年前失去牙齒。",
+    "answer": true,
+    "explanation": "這是真的。資料指出現代鳥類的共同祖先在約1.16億年前已經失去了牙齒，改以角質喙和砂囊處理食物。這說明鳥類在很久以前就已經不再長牙。",
+    "quote": "現代鳥類的共同祖先在約 1.16 億年前就失去了牙齒，改用角質喙和砂囊處理食物。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "現代鳥類祖先在1.16億年前失去牙齒。",
+      "answer": true,
+      "explanation": "這是真的。資料指出現代鳥類的共同祖先在約1.16億年前已經失去了牙齒，改以角質喙和砂囊處理食物。這說明鳥類在很久以前就已經不再長牙。",
+      "quote": "現代鳥類的共同祖先在約 1.16 億年前就失去了牙齒，改用角質喙和砂囊處理食物。",
+      "source_doc_id": "doc_modern_bird",
+      "card_title": "鳥類祖先真的沒牙齒嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 10151,
+     "gen_tokens": 1860,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用文字完整且正確，敘述無歧義，語句通順且解釋符合答案，題目內容具備學習價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 640,
+     "review_tokens": 1555
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用文字完整且正確，敘述無歧義，語句通順且解釋符合答案，題目內容具備學習價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "現代鳥類的共同祖先在約 1.16 億年前就失去了牙齒，改用角質喙和砂囊處理食物。",
+   "human_edit": "敘述由「現代鳥類祖先在1.16億年前失去牙齒。」改為「鳥類祖先在白堊紀就失去牙齒了。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c047"
+ },
+ {
+  "id": "q037",
+  "statement": "雞是暴龍的直接後代。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "雞和暴龍是親戚，但雞不是暴龍的後代，暴龍是鳥類的遠親，不是祖先！",
+  "source_label": "Harvard Medical School、Harvard Gazette",
+  "sources": [
+   {
+    "label": "Harvard Medical School",
+    "title": "Harvard Medical School (2007). T. rex protein sequenced",
+    "url": "https://hms.harvard.edu/news/t-rex-protein-sequenced-mass-spec-tour-de-force"
+   },
+   {
+    "label": "Harvard Gazette",
+    "title": "Harvard Gazette (2008). Molecular analysis confirms T. rex's evolutionary link to birds",
+    "url": "https://news.harvard.edu/gazette/story/2008/04/molecular-analysis-confirms-t-rexs-evolutionary-link-to-birds/"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_modern_bird",
+   "draft": {
+    "statement": "雞是暴龍的直接後代。",
+    "answer": false,
+    "explanation": "這句話是常見的錯誤說法，事實上雞與暴龍只是親戚關係，並非直接後代。2007 年從暴龍化石萃取的膠原蛋白片段與雞的序列最相近，只顯示兩者同屬鳥類的遠親。後續研究將暴龍放在鱷魚與雞、鴕鳥之間，證明暴龍不是鳥類的祖先。",
+    "quote": "常見的錯誤說法是「雞是暴龍的後代」；事實上，2007 年從暴龍化石萃取的膠原蛋白片段，和雞的序列最接近，但這只表示兩者是親戚；後續研究把暴龍放在鱷魚和雞、鴕鳥之間，暴龍是鳥類的遠親，不是祖先。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "雞是暴龍的直接後代。",
+      "answer": false,
+      "explanation": "這句話是常見的錯誤說法，事實上雞與暴龍只是親戚關係，並非直接後代。2007 年從暴龍化石萃取的膠原蛋白片段與雞的序列最相近，只顯示兩者同屬鳥類的遠親。後續研究將暴龍放在鱷魚與雞、鴕鳥之間，證明暴龍不是鳥類的祖先。",
+      "quote": "常見的錯誤說法是「雞是暴龍的後代」；事實上，2007 年從暴龍化石萃取的膠原蛋白片段，和雞的序列最接近，但這只表示兩者是親戚；後續研究把暴龍放在鱷魚和雞、鴕鳥之間，暴龍是鳥類的遠親，不是祖先。",
+      "source_doc_id": "doc_modern_bird",
+      "card_title": "雞真的源自暴龍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 8084,
+     "gen_tokens": 2026,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，說明正確；引用文字逐字出現在資料中並支持判斷；敘述無歧義，語句通順；題目針對常見誤解，具有教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1001,
+     "review_tokens": 1553
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，說明正確；引用文字逐字出現在資料中並支持判斷；敘述無歧義，語句通順；題目針對常見誤解，具有教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「雞是暴龍的後代」；事實上，2007 年從暴龍化石萃取的膠原蛋白片段，和雞的序列最接近，但這只表示兩者是親戚；後續研究把暴龍放在鱷魚和雞、鴕鳥之間，暴龍是鳥類的遠親，不是祖先。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c048"
+ },
+ {
+  "id": "q038",
+  "statement": "奧陶紀的鸚鵡螺類長得跟現在的鸚鵡螺幾乎一樣。",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "古生代的鸚鵡螺類殼形很多樣，很多是又長又直的殼；現在的鸚鵡螺則是捲得緊緊的。",
+  "source_label": "Digital Atlas of Ancient Life、Indiana Geological and Water Survey",
+  "sources": [
+   {
+    "label": "Digital Atlas of Ancient Life",
+    "title": "Digital Atlas of Ancient Life（Paleontological Research Institution）: Nautiloidea",
+    "url": "https://www.digitalatlasofancientlife.org/learn/mollusca/cephalopoda/nautiloidea/"
+   },
+   {
+    "label": "Indiana Geological and Water Survey",
+    "title": "Indiana Geological and Water Survey: Nautiloids",
+    "url": "https://legacy.igws.indiana.edu/FossilsAndTime/nautiloids"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_nautilus",
+   "draft": {
+    "statement": "鸚鵡螺的觸手超過 90 根，且沒有吸盤。",
+    "answer": true,
+    "explanation": "鸚鵡螺的觸手數量超過 90 根，且這些觸手都沒有吸盤。這是它在頭足類中觸手最多且結構獨特的特徵。",
+    "quote": "90 多隻觸手：觸手沒有吸盤。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "鸚鵡螺的觸手超過 90 根，且沒有吸盤。",
+      "answer": true,
+      "explanation": "鸚鵡螺的觸手數量超過 90 根，且這些觸手都沒有吸盤。這是它在頭足類中觸手最多且結構獨特的特徵。",
+      "quote": "90 多隻觸手：觸手沒有吸盤。",
+      "source_doc_id": "doc_nautilus",
+      "card_title": "鸚鵡螺的觸手真的沒有吸盤嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1914,
+     "gen_tokens": 2145,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "answer_correct: 根據資料，鸚鵡螺的觸手數量確實超過 90 根且沒有吸盤，與答案一致。",
+       "quote_found: 引用「90 多隻觸手：觸手沒有吸盤。」完整出現在資料中，支持判斷。",
+       "unambiguous: 語句表達清晰，無多重解讀。",
+       "readable: 句子為通順繁體中文，易於理解。",
+       "worthwhile: 該題目僅涉及平淡的數字事實（觸手數量>90且無吸盤），缺乏令人意外或具啟發性的內容，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。"
+      ]
+     },
+     "review_ms": 1257,
+     "review_tokens": 1872
+    },
+    {
+     "gen": {
+      "statement": "鸚鵡螺白天在700公尺，夜升至70公尺。",
+      "answer": true,
+      "explanation": "這是真的。鸚鵡螺白天會待在最深約 700 公尺的水層，夜間則上升到約 70 公尺的較淺水域。這種日夜垂直遷移是牠捕食與避敵的行為。",
+      "quote": "白天待在最深約 700 公尺，夜晚上升到約 70 公尺。",
+      "source_doc_id": "doc_nautilus",
+      "card_title": "鸚鵡螺會白天潛深海嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 13016,
+     "gen_tokens": 3230,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct：資料中明確說明白天在最深約700公尺，夜間上升至約70公尺，與答案一致。",
+       "quote_found：引用的句子「白天待在最深約 700 公尺，夜晚上升到約 70 公尺。」完整出現在資料中。",
+       "unambiguous：敘述語意清晰，無多重解讀。",
+       "readable：使用者提供的中文敘述通順，解釋與答案相符。",
+       "worthwhile：此事實涉及生物日夜垂直遷移，對一般人來說具有一定的知識價值，值得作為題目。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1060,
+     "review_tokens": 1729
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "answer_correct: 根據資料，鸚鵡螺的觸手數量確實超過 90 根且沒有吸盤，與答案一致。",
+      "quote_found: 引用「90 多隻觸手：觸手沒有吸盤。」完整出現在資料中，支持判斷。",
+      "unambiguous: 語句表達清晰，無多重解讀。",
+      "readable: 句子為通順繁體中文，易於理解。",
+      "worthwhile: 該題目僅涉及平淡的數字事實（觸手數量>90且無吸盤），缺乏令人意外或具啟發性的內容，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct：資料中明確說明白天在最深約700公尺，夜間上升至約70公尺，與答案一致。",
+      "quote_found：引用的句子「白天待在最深約 700 公尺，夜晚上升到約 70 公尺。」完整出現在資料中。",
+      "unambiguous：敘述語意清晰，無多重解讀。",
+      "readable：使用者提供的中文敘述通順，解釋與答案相符。",
+      "worthwhile：此事實涉及生物日夜垂直遷移，對一般人來說具有一定的知識價值，值得作為題目。"
+     ]
+    }
+   ],
+   "source_excerpt": "古生代的鸚鵡螺類殼形很多樣，許多是又長又直的殼；現在的鸚鵡螺則是緊密捲曲的殼。",
+   "human_edit": "敘述由「鸚鵡螺白天在700公尺，夜升至70公尺。」改為「奧陶紀的鸚鵡螺類長得跟現在的鸚鵡螺幾乎一樣。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c051"
+ },
+ {
+  "id": "q039",
+  "statement": "鱟的血液是藍色的",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "鱟的血液含有以銅為基礎的血藍蛋白，因此呈藍色。藍色血液在醫學上也被用來檢測細菌污染。",
+  "source_label": "Maryland Department of Natural Resources",
+  "sources": [
+   {
+    "label": "Maryland Department of Natural Resources",
+    "title": "Maryland Department of Natural Resources: Horseshoe crab blood",
+    "url": "https://dnr.maryland.gov/ccs/pages/horseshoecrab-medical.aspx"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_horseshoe_crab",
+   "draft": {
+    "statement": "鱟的血液是藍色的",
+    "answer": true,
+    "explanation": "這是真的。鱟的血液含有以銅為基礎的血藍蛋白，因此呈藍色。藍色血液在醫學上也被用來檢測細菌污染。",
+    "quote": "藍色的血：血液含有以銅為基礎的血藍蛋白，所以是藍色。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "鱟的血液是藍色的",
+      "answer": true,
+      "explanation": "這是真的。鱟的血液含有以銅為基礎的血藍蛋白，因此呈藍色。藍色血液在醫學上也被用來檢測細菌污染。",
+      "quote": "藍色的血：血液含有以銅為基礎的血藍蛋白，所以是藍色。",
+      "source_doc_id": "doc_horseshoe_crab",
+      "card_title": "鱟的血真的會是藍色嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 11199,
+     "gen_tokens": 1962,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋與答案相符，且此題目涉及常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 735,
+     "review_tokens": 1644
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋與答案相符，且此題目涉及常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "藍色的血：血液含有以銅為基礎的血藍蛋白，所以是藍色。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c052"
+ },
+ {
+  "id": "q040",
+  "statement": "鱟是一種螃蟹",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "鱟不是螃蟹，也不是甲殼類，而是劍尾目的動物，跟蜘蛛、蠍子比較親。",
+  "source_label": "NOAA National Ocean Service、Encyclopaedia Britannica",
+  "sources": [
+   {
+    "label": "NOAA National Ocean Service",
+    "title": "NOAA National Ocean Service: Horseshoe crab",
+    "url": "https://oceanservice.noaa.gov/facts/horseshoe-crab.html"
+   },
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Horseshoe crab",
+    "url": "https://www.britannica.com/animal/horseshoe-crab"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_horseshoe_crab",
+   "draft": {
+    "statement": "鱟是一種螃蟹",
+    "answer": false,
+    "explanation": "這句話是錯的。鱟不是螃蟹（甲殼類），而是屬於鱗翅目（Xiphosura），與蜘蛛、蠍子的親緣關係較近。",
+    "quote": "常見的錯誤說法是「鱟是一種螃蟹」；事實上，鱟不是螃蟹（甲殼類），和蜘蛛、蠍子的親緣關係比較近。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "鱟是一種螃蟹",
+      "answer": false,
+      "explanation": "這句話是錯的。鱟不是螃蟹（甲殼類），而是屬於鱗翅目（Xiphosura），與蜘蛛、蠍子的親緣關係較近。",
+      "quote": "常見的錯誤說法是「鱟是一種螃蟹」；事實上，鱟不是螃蟹（甲殼類），和蜘蛛、蠍子的親緣關係比較近。",
+      "source_doc_id": "doc_horseshoe_crab",
+      "card_title": "鱟真的屬於螃蟹類嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 11189,
+     "gen_tokens": 2210,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且逐字相符，敘述無歧義，語句通順且易懂，且題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 956,
+     "review_tokens": 1665
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且逐字相符，敘述無歧義，語句通順且易懂，且題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「鱟是一種螃蟹」；事實上，鱟不是螃蟹（甲殼類），和蜘蛛、蠍子的親緣關係比較近。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c053"
+ },
+ {
+  "id": "q041",
+  "statement": "鱟的血是紅色的。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "鱟的血是藍色的，因為裡面含有以銅為基礎的血藍蛋白。這種藍色的血在醫學上還被拿來檢測細菌污染。",
+  "source_label": "NOAA National Ocean Service、Maryland Department of Natural Resources",
+  "sources": [
+   {
+    "label": "NOAA National Ocean Service",
+    "title": "NOAA National Ocean Service: Horseshoe crab",
+    "url": "https://oceanservice.noaa.gov/facts/horseshoe-crab.html"
+   },
+   {
+    "label": "Maryland Department of Natural Resources",
+    "title": "Maryland Department of Natural Resources: Horseshoe crab blood",
+    "url": "https://dnr.maryland.gov/ccs/pages/horseshoecrab-medical.aspx"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_horseshoe_crab",
+   "draft": {
+    "statement": "鱟的血是紅色的。",
+    "answer": false,
+    "explanation": "這句話是錯的。資料指出鱟的血液含有以銅為基礎的血藍蛋白，因而呈藍色。鱟的血藍色特性也被醫學上用來檢測細菌污染。",
+    "quote": "鱟的血是藍色的，含銅的血液遇到細菌毒素會快速凝固，醫學上用它檢驗點滴藥物、疫苗和醫療器材有沒有被細菌污染。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "鱟的血是紅色的。",
+      "answer": false,
+      "explanation": "這句話是錯的。資料指出鱟的血液含有以銅為基礎的血藍蛋白，因而呈藍色。鱟的血藍色特性也被醫學上用來檢測細菌污染。",
+      "quote": "鱟的血是藍色的，含銅的血液遇到細菌毒素會快速凝固，醫學上用它檢驗點滴藥物、疫苗和醫療器材有沒有被細菌污染。",
+      "source_doc_id": "doc_horseshoe_crab",
+      "card_title": "鱟的血真的是紅色嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 11942,
+     "gen_tokens": 2283,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 根據資料，鱟的血是藍色的，故「鱟的血是紅色的」為錯誤，答案 false 正確。",
+       "quote_found: 引用「鱟的血是藍色的，含銅的血液遇到細菌毒素會快速凝固，醫學上用它檢驗點滴藥物、疫苗和醫療器材有沒有被細菌污染。」與資料中完全一致。",
+       "unambiguous: 該敘述只有一種理解方式，沒有語意模糊。",
+       "readable: 句子通順，易於一般大眾理解，解釋與答案一致。",
+       "worthwhile: 該題目測試常見誤解（血液顏色），對知識普及有實質價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 822,
+     "review_tokens": 1848
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 根據資料，鱟的血是藍色的，故「鱟的血是紅色的」為錯誤，答案 false 正確。",
+      "quote_found: 引用「鱟的血是藍色的，含銅的血液遇到細菌毒素會快速凝固，醫學上用它檢驗點滴藥物、疫苗和醫療器材有沒有被細菌污染。」與資料中完全一致。",
+      "unambiguous: 該敘述只有一種理解方式，沒有語意模糊。",
+      "readable: 句子通順，易於一般大眾理解，解釋與答案一致。",
+      "worthwhile: 該題目測試常見誤解（血液顏色），對知識普及有實質價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "鱟的血是藍色的，含銅的血液遇到細菌毒素會快速凝固，醫學上用它檢驗點滴藥物、疫苗和醫療器材有沒有被細菌污染。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c054"
+ },
+ {
+  "id": "q042",
+  "statement": "鯊魚骨骼是軟骨，和人類的鼻子、耳朵同材質。",
+  "answer": true,
+  "difficulty": "入門",
+  "explanation": "真的，鯊魚的骨骼是軟骨，和人的鼻子、耳朵是同一種材質。",
+  "source_label": "Smithsonian Ocean",
+  "sources": [
+   {
+    "label": "Smithsonian Ocean",
+    "title": "Smithsonian Ocean: Sharks",
+    "url": "https://ocean.si.edu/ocean-life/sharks-rays/sharks"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_shark",
+   "draft": {
+    "statement": "鯊魚骨骼是軟骨，和人鼻耳同材質。",
+    "answer": true,
+    "explanation": "這句是真的。資料指出鯊魚的骨骼是由軟骨構成，與人的鼻子、耳朵的材質相同。也因此鯊魚屬於軟骨魚而非硬骨魚。",
+    "quote": "鯊魚的骨骼是軟骨，和人的鼻子、耳朵是同一種材質。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "鯊魚骨骼是軟骨，和人鼻耳同材質。",
+      "answer": true,
+      "explanation": "這句是真的。資料指出鯊魚的骨骼是由軟骨構成，與人的鼻子、耳朵的材質相同。也因此鯊魚屬於軟骨魚而非硬骨魚。",
+      "quote": "鯊魚的骨骼是軟骨，和人的鼻子、耳朵是同一種材質。",
+      "source_doc_id": "doc_shark",
+      "card_title": "鯊魚的骨骼和人身體哪部位材質相同？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 7032,
+     "gen_tokens": 2128,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "所有檢查項目均符合要求。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 979,
+     "review_tokens": 1587
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "所有檢查項目均符合要求。"
+     ]
+    }
+   ],
+   "source_excerpt": "鯊魚的骨骼是軟骨，和人的鼻子、耳朵是同一種材質。",
+   "human_edit": "敘述由「鯊魚骨骼是軟骨，和人鼻耳同材質。」改為「鯊魚骨骼是軟骨，和人類的鼻子、耳朵同材質。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c055"
+ },
+ {
+  "id": "q043",
+  "statement": "鯊魚是恐龍。",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "鯊魚是軟骨魚，不是恐龍。",
+  "source_label": "Smithsonian Ocean",
+  "sources": [
+   {
+    "label": "Smithsonian Ocean",
+    "title": "Smithsonian Ocean: Sharks",
+    "url": "https://ocean.si.edu/ocean-life/sharks-rays/sharks"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_shark",
+   "draft": {
+    "statement": "鯊魚是恐龍。",
+    "answer": false,
+    "explanation": "這句話是錯的。資料說鯊魚是軟骨魚，並非恐龍。正確說法是鯊魚屬於軟骨魚類，與恐龍沒有血緣關係。",
+    "quote": "鯊魚是骨骼由軟骨構成的魚，不是恐龍。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "鯊魚是恐龍。",
+      "answer": false,
+      "explanation": "這句話是錯的。資料說鯊魚是軟骨魚，並非恐龍。正確說法是鯊魚屬於軟骨魚類，與恐龍沒有血緣關係。",
+      "quote": "鯊魚是骨骼由軟骨構成的魚，不是恐龍。",
+      "source_doc_id": "doc_shark",
+      "card_title": "鯊魚真的屬於恐龍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 9988,
+     "gen_tokens": 1740,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致",
+       "引用文字完整出現在資料中",
+       "敘述無歧義",
+       "語句通順易懂",
+       "題目具有教育意義"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 837,
+     "review_tokens": 1583
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致",
+      "引用文字完整出現在資料中",
+      "敘述無歧義",
+      "語句通順易懂",
+      "題目具有教育意義"
+     ]
+    }
+   ],
+   "source_excerpt": "鯊魚是骨骼由軟骨構成的魚，不是恐龍。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c056"
+ },
+ {
+  "id": "q044",
+  "statement": "腔棘魚的吻部有一個特殊的電感應器官。",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "腔棘魚的吻部具備一個特殊的電感應器官，稱為「吻器」。該器官能偵測電場，協助牠在暗沉的海底捕食。",
+  "source_label": "Smithsonian Ocean",
+  "sources": [
+   {
+    "label": "Smithsonian Ocean",
+    "title": "Smithsonian Ocean: Coelacanth",
+    "url": "https://www.ocean.si.edu/node/110270"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_coelacanth",
+   "draft": {
+    "statement": "腔棘魚的吻部有電感應器官。",
+    "answer": true,
+    "explanation": "這是真的。腔棘魚的吻部配備了特殊的電感應器官，科學上稱為「吻器」。這個器官讓牠能在黑暗環境中偵測獵物的電場。",
+    "quote": "腔棘魚的吻部有電感應器官。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "腔棘魚的吻部有電感應器官。",
+      "answer": true,
+      "explanation": "這是真的。腔棘魚的吻部配備了特殊的電感應器官，科學上稱為「吻器」。這個器官讓牠能在黑暗環境中偵測獵物的電場。",
+      "quote": "腔棘魚的吻部有電感應器官。",
+      "source_doc_id": "doc_coelacanth",
+      "card_title": "腔棘魚的吻部真的有電感應器官嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 7326,
+     "gen_tokens": 2057,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，資料中明確提到腔棘魚吻部有電感應器官；引用文字完全相同；敘述無歧義；語句通順易懂；此題為具體事實檢核，對學習者有實際價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 840,
+     "review_tokens": 1663
+    },
+    {
+     "gen": {
+      "statement": "腔棘魚是肉鰭魚，不是恐龍。",
+      "answer": true,
+      "explanation": "這句話屬實。資料中明確寫道「腔棘魚是肉鰭魚，不是恐龍」。腔棘魚屬於肉鰭魚，與恐龍沒有親緣關係，僅是同時代的海洋生物。",
+      "quote": "腔棘魚是肉鰭魚，不是恐龍。",
+      "source_doc_id": "doc_coelacanth",
+      "card_title": "腔棘魚真的不是恐龍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 11847,
+     "gen_tokens": 2311,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "answer_correct: 正確，資料中明確說明腔棘魚是肉鰭魚，不是恐龍。",
+       "quote_found: 引用文字完全出現在資料中。",
+       "unambiguous: 語句表達清晰，無歧義。",
+       "readable: 句子通順，易於理解。",
+       "worthwhile: 該題目僅重複平淡的分類事實，缺乏挑戰性，故不具備題目價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1537,
+     "review_tokens": 2132
+    },
+    {
+     "gen": {
+      "statement": "腔棘魚的吻部有一個特殊的電感應器官。",
+      "answer": true,
+      "explanation": "這句話屬實。資料指出腔棘魚的吻部具備一個特殊的電感應器官，稱為「吻器」。該器官能偵測電場，協助牠在暗沉的海底捕食。",
+      "quote": "腔棘魚的吻部有一個特殊的電感應器官，叫做「吻器」。",
+      "source_doc_id": "doc_coelacanth",
+      "card_title": "腔棘魚的吻部有神祕裝置嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 15600,
+     "gen_tokens": 3163,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用文字完整出現在資料中，敘述無歧義，語句通順且解釋與答案相符，且此題目涉及腔棘魚獨特的電感應器官，具備學術價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 727,
+     "review_tokens": 1670
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，資料中明確提到腔棘魚吻部有電感應器官；引用文字完全相同；敘述無歧義；語句通順易懂；此題為具體事實檢核，對學習者有實際價值。"
+     ]
+    },
+    {
+     "verdict": "fail",
+     "reasons": [
+      "answer_correct: 正確，資料中明確說明腔棘魚是肉鰭魚，不是恐龍。",
+      "quote_found: 引用文字完全出現在資料中。",
+      "unambiguous: 語句表達清晰，無歧義。",
+      "readable: 句子通順，易於理解。",
+      "worthwhile: 該題目僅重複平淡的分類事實，缺乏挑戰性，故不具備題目價值。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用文字完整出現在資料中，敘述無歧義，語句通順且解釋與答案相符，且此題目涉及腔棘魚獨特的電感應器官，具備學術價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "腔棘魚的吻部有一個特殊的電感應器官，叫做「吻器」。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c057"
+ },
+ {
+  "id": "q045",
+  "statement": "腔棘魚是恐龍。",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "腔棘魚是肉鰭魚，不是恐龍。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Coelacanths: the fish that outdid the Loch Ness Monster",
+    "url": "https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_coelacanth",
+   "draft": {
+    "statement": "腔棘魚是肉鰭魚，不是恐龍。",
+    "answer": true,
+    "explanation": "這句話屬實。資料明確指出腔棘魚屬於肉鰭魚，並非恐龍。雖然外型古老，但牠屬於與四足動物較近的肉鰭魚類。",
+    "quote": "腔棘魚是肉鰭魚，不是恐龍。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "腔棘魚是肉鰭魚，不是恐龍。",
+      "answer": true,
+      "explanation": "這句話屬實。資料明確指出腔棘魚屬於肉鰭魚，並非恐龍。雖然外型古老，但牠屬於與四足動物較近的肉鰭魚類。",
+      "quote": "腔棘魚是肉鰭魚，不是恐龍。",
+      "source_doc_id": "doc_coelacanth",
+      "card_title": "腔棘魚其實不是恐龍嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 4420,
+     "gen_tokens": 2005,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用文字完整出現在資料中，敘述無歧義，語句通順且解釋與答案相符，且此題為真題且非單純數字平淡資訊，符合有價值的題目標準。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1230,
+     "review_tokens": 2162
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用文字完整出現在資料中，敘述無歧義，語句通順且解釋與答案相符，且此題為真題且非單純數字平淡資訊，符合有價值的題目標準。"
+     ]
+    }
+   ],
+   "source_excerpt": "肉鰭：屬於肉鰭魚，和四足動物的親緣關係比和一般魚類近。",
+   "human_edit": "敘述由「腔棘魚是肉鰭魚，不是恐龍。」改為「腔棘魚是恐龍。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c058"
+ },
+ {
+  "id": "q046",
+  "statement": "恐龍時代的地面上也長滿蕨類。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "蕨類從泥盆紀一路存活到現在，且在恐龍時代的地面上也長滿蕨類。換句話說，恐龍與蕨類是同時代的共存者。",
+  "source_label": "Wikipedia、Bomfleur 等人 (2014)",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "維基百科：Fern",
+    "url": "https://en.wikipedia.org/wiki/Fern"
+   },
+   {
+    "label": "Bomfleur 等人 (2014)",
+    "title": "Bomfleur, B., McLoughlin, S., & Vajda, V. (2014). Fossilized nuclei and chromosomes reveal 180 million years of genomic stasis in royal ferns. Science, 343(6177), 1376–1377",
+    "url": "https://lup.lub.lu.se/search/publication/4410970"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_fern",
+   "draft": {
+    "statement": "恐龍時代的地面上也長滿蕨類。",
+    "answer": true,
+    "explanation": "這句話屬實，資料中明確指出蕨類從泥盆紀一路存活到現在，且在恐龍時代的地面上也長滿蕨類。換句話說，恐龍與蕨類是同時代的共存者。",
+    "quote": "蕨類從泥盆紀一路存活到現在，恐龍時代的地面上也長滿蕨類。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "恐龍時代的地面上也長滿蕨類。",
+      "answer": true,
+      "explanation": "這句話屬實，資料中明確指出蕨類從泥盆紀一路存活到現在，且在恐龍時代的地面上也長滿蕨類。換句話說，恐龍與蕨類是同時代的共存者。",
+      "quote": "蕨類從泥盆紀一路存活到現在，恐龍時代的地面上也長滿蕨類。",
+      "source_doc_id": "doc_fern",
+      "card_title": "恐龍時代真的有滿地的蕨類嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 2514,
+     "gen_tokens": 1779,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致。引用文字完整出現在資料中。敘述無歧義，易讀。題目內容有一定知識性，值得檢驗。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1364,
+     "review_tokens": 2005
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致。引用文字完整出現在資料中。敘述無歧義，易讀。題目內容有一定知識性，值得檢驗。"
+     ]
+    }
+   ],
+   "source_excerpt": "蕨類從泥盆紀一路存活到現在，恐龍時代的地面上也長滿蕨類。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c059"
+ },
+ {
+  "id": "q047",
+  "statement": "3 億年前有翼展 70 公分的蜻蜓。",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "這種巨大的昆蟲真的存在，但牠們屬於已經滅絕的另一個目，不是真正的蜻蜓，翅膀的構造也和現代蜻蜓不同。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "維基百科：Meganisoptera",
+    "url": "https://en.wikipedia.org/wiki/Meganisoptera"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_dragonfly",
+   "draft": {
+    "statement": "3 億年前有翼展 70 公分的蜻蜓。",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法。實際上，所謂的巨大蜻蜓屬於已滅絕的另一目，並非真正的蜻蜓，牠們的翅膀結構也與現代蜻蜓不同。",
+    "quote": "常見的錯誤說法是「3 億年前就有翼展 70 公分的巨大蜻蜓」；事實上，巨脈蜻蜓屬於已滅絕的另一個目，常被錯誤地叫做巨型蜻蜓；牠們的翅膀沒有翅痣、翅脈也比較簡單，和真正的蜻蜓不同。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "3 億年前有翼展 70 公分的蜻蜓。",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法。實際上，所謂的巨大蜻蜓屬於已滅絕的另一目，並非真正的蜻蜓，牠們的翅膀結構也與現代蜻蜓不同。",
+      "quote": "常見的錯誤說法是「3 億年前就有翼展 70 公分的巨大蜻蜓」；事實上，巨脈蜻蜓屬於已滅絕的另一個目，常被錯誤地叫做巨型蜻蜓；牠們的翅膀沒有翅痣、翅脈也比較簡單，和真正的蜻蜓不同。",
+      "source_doc_id": "doc_dragonfly",
+      "card_title": "3億年前真的有70公分蜻蜓嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 12050,
+     "gen_tokens": 2400,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "根據資料，說法為錯誤，答案為 false，符合資料。",
+       "引用文字完整出現在資料中。",
+       "敘述沒有歧義。",
+       "語句通順，易於理解。",
+       "題目涉及常見誤解，對學習有價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1371,
+     "review_tokens": 2192
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "根據資料，說法為錯誤，答案為 false，符合資料。",
+      "引用文字完整出現在資料中。",
+      "敘述沒有歧義。",
+      "語句通順，易於理解。",
+      "題目涉及常見誤解，對學習有價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「3 億年前就有翼展 70 公分的巨大蜻蜓」；事實上，巨脈蜻蜓屬於已滅絕的另一個目，常被錯誤地叫做巨型蜻蜓；牠們的翅膀沒有翅痣、翅脈也比較簡單，和真正的蜻蜓不同。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c061"
+ },
+ {
+  "id": "q048",
+  "statement": "蜻蜓的捕獲率高達95%",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "2013 年的研究顯示蜻蜓在飛行中能捕捉約 95% 的獵物，遠高於貓頭鷹、隼、鷹等猛禽的約 25% 捕獲率，令人驚訝。好棒。",
+  "source_label": "Smithsonian Magazine",
+  "sources": [
+   {
+    "label": "Smithsonian Magazine",
+    "title": "Smithsonian Magazine: 14 fun facts about dragonflies",
+    "url": "https://www.smithsonianmag.com/science-nature/14-fun-facts-about-dragonflies-96882693/"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_dragonfly",
+   "draft": {
+    "statement": "蜻蜓成蟲只活約一個月。",
+    "answer": true,
+    "explanation": "這句話屬實。資料指出蜻蜓成蟲的壽命大約只有一個月，雖然牠們的幼蟲期可以長達數月甚至數年。",
+    "quote": "蜻蜓成蟲只活大約一個月，但住在水裡的幼蟲期可以從幾個月到好幾年。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "蜻蜓成蟲只活約一個月。",
+      "answer": true,
+      "explanation": "這句話屬實。資料指出蜻蜓成蟲的壽命大約只有一個月，雖然牠們的幼蟲期可以長達數月甚至數年。",
+      "quote": "蜻蜓成蟲只活大約一個月，但住在水裡的幼蟲期可以從幾個月到好幾年。",
+      "source_doc_id": "doc_dragonfly",
+      "card_title": "蜻蜓成蟲真的只活一個月嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 11280,
+     "gen_tokens": 2152,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "此題僅測試一個平淡的數字事實（成蟲壽命約一個月），並無任何令人意外或具挑戰性的內容，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。其他檢查項目均通過。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1317,
+     "review_tokens": 1760
+    },
+    {
+     "gen": {
+      "statement": "蜻蜓的捕獲率高達95%",
+      "answer": true,
+      "explanation": "這句話屬實。2013 年的研究顯示蜻蜓在飛行中能捕捉約 95% 的獵物，遠高於貓頭鷹、隼、鷹等猛禽的約 25% 捕獲率，令人驚訝。",
+      "quote": "2013 年的研究中，蜻蜓捕到了約 95% 的獵物；貓頭鷹、隼、鷹這類猛禽只能抓到約 25%",
+      "source_doc_id": "doc_dragonfly",
+      "card_title": "蜻蜓真的能抓到95%的獵物嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 8806,
+     "gen_tokens": 2317,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋與答案相符，題目內容具備實質性且一般人可能不熟悉，符合題目價值標準。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 631,
+     "review_tokens": 1570
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "此題僅測試一個平淡的數字事實（成蟲壽命約一個月），並無任何令人意外或具挑戰性的內容，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。其他檢查項目均通過。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋與答案相符，題目內容具備實質性且一般人可能不熟悉，符合題目價值標準。"
+     ]
+    }
+   ],
+   "source_excerpt": "2013 年的研究中，蜻蜓捕到了約 95% 的獵物；貓頭鷹、隼、鷹這類猛禽只能抓到約 25%",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c062"
+ },
+ {
+  "id": "q049",
+  "statement": "蟑螂與恐龍同時代。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "最古老的蟑螂化石出現在白堊紀初期，而那時正是恐龍盛行的時代。這種噁心的東西為什麼要活這麼久呢？",
+  "source_label": "PCT Online",
+  "sources": [
+   {
+    "label": "PCT Online",
+    "title": "PCT Online: Old, but not that old: debunking the myth of ancient cockroaches",
+    "url": "https://www.pctonline.com/article/old-but-not-that-old-debunking-the-myth-of-ancientcockroaches"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_cockroach",
+   "draft": {
+    "statement": "最古老的蟑螂化石約1.2–1.3億年前。",
+    "answer": true,
+    "explanation": "這是真的。常見的錯誤說法認為蟑螂已存活3億年，但最古老的蟑螂化石僅約在1.2至1.3億年前出現。這證明蟑螂的歷史比人們想像的要短。",
+    "quote": "已知最古老的蟑螂化石約 1.2–1.3 億年前。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "最古老的蟑螂化石約1.2–1.3億年前。",
+      "answer": true,
+      "explanation": "這是真的。常見的錯誤說法認為蟑螂已存活3億年，但最古老的蟑螂化石僅約在1.2至1.3億年前出現。這證明蟑螂的歷史比人們想像的要短。",
+      "quote": "已知最古老的蟑螂化石約 1.2–1.3 億年前。",
+      "source_doc_id": "doc_cockroach",
+      "card_title": "蟑螂真的有3億年歷史嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 14120,
+     "gen_tokens": 1882,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "此題僅為平淡的數字資料，缺乏驚訝性，故不具備題目價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1263,
+     "review_tokens": 2184
+    },
+    {
+     "gen": {
+      "statement": "蟑螂與恐龍同時代。",
+      "answer": true,
+      "explanation": "這是真的。最古老的蟑螂化石出現在白堊紀初期，而那時正是恐龍盛行的時代，因此兩者確實共存。許多人只把蟑螂想成現代的害蟲，卻忽略了它們早在恐龍時代就已出現。",
+      "quote": "最古老的蟑螂化石來自白堊紀初，蟑螂和恐龍生活在同一個時代。",
+      "source_doc_id": "doc_cockroach",
+      "card_title": "蟑螂真的和恐龍同時代嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 9634,
+     "gen_tokens": 2175,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋符合答案，題目具備教育意義。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 718,
+     "review_tokens": 1523
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "此題僅為平淡的數字資料，缺乏驚訝性，故不具備題目價值。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋符合答案，題目具備教育意義。"
+     ]
+    }
+   ],
+   "source_excerpt": "最古老的蟑螂化石來自白堊紀初，蟑螂和恐龍生活在同一個時代。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c063"
+ },
+ {
+  "id": "q050",
+  "statement": "蟑螂從3億年前就存在。",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "3 億年前那些長得像蟑螂的化石其實不是蟑螂，今天的螳螂跟蟑螂的關係，都比那些「類蟑螂」還近。已知最古老的蟑螂化石約 1.2–1.3 億年前....天啊真的好噁心。",
+  "source_label": "PCT Online",
+  "sources": [
+   {
+    "label": "PCT Online",
+    "title": "PCT Online: Old, but not that old: debunking the myth of ancient cockroaches",
+    "url": "https://www.pctonline.com/article/old-but-not-that-old-debunking-the-myth-of-ancientcockroaches"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_cockroach",
+   "draft": {
+    "statement": "蟑螂從3億年前活到現在",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法。實際上最古老的蟑螂化石只約有1.2–1.3億年，遠比3億年年輕。",
+    "quote": "常見的錯誤說法是「蟑螂從 3 億年前活到現在」；事實上，3 億年前那些長得像蟑螂的化石不是蟑螂；螳螂和今天的蟑螂的親緣關係，比那些「類蟑螂」還近。已知最古老的蟑螂化石約 1.2–1.3 億年前。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "蟑螂從3億年前活到現在",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法。實際上最古老的蟑螂化石只約有1.2–1.3億年，遠比3億年年輕。",
+      "quote": "常見的錯誤說法是「蟑螂從 3 億年前活到現在」；事實上，3 億年前那些長得像蟑螂的化石不是蟑螂；螳螂和今天的蟑螂的親緣關係，比那些「類蟑螂」還近。已知最古老的蟑螂化石約 1.2–1.3 億年前。",
+      "source_doc_id": "doc_cockroach",
+      "card_title": "蟑螂真的活了3億年嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 9524,
+     "gen_tokens": 2190,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確，敘述無歧義，易讀且題目有教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1073,
+     "review_tokens": 2024
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確，敘述無歧義，易讀且題目有教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「蟑螂從 3 億年前活到現在」；事實上，3 億年前那些長得像蟑螂的化石不是蟑螂；螳螂和今天的蟑螂的親緣關係，比那些「類蟑螂」還近。已知最古老的蟑螂化石約 1.2–1.3 億年前。",
+   "human_edit": "敘述由「蟑螂從3億年前活到現在」改為「蟑螂從3億年前就存在。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c065"
+ },
+ {
+  "id": "q051",
+  "statement": "鴨嘴獸是從恐龍時代就存在的生物。",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "鴨嘴獸所屬的單孔目在恐龍時代就有了，但鴨嘴獸這一屬最古老的化石只到約 250 萬年前的更新世，那時恐龍早就滅絕了。",
+  "source_label": "Flannery 等人 (2026)",
+  "sources": [
+   {
+    "label": "Flannery 等人 (2026)",
+    "title": "Flannery, T., Smith, E. T., Rich, T., et al. (2026). The evolutionary history of the monotremes. Australian Zoologist, 45(1), AZ25054",
+    "url": "https://connectsci.au/az/article/45/1/AZ25054/267844/The-evolutionary-history-of-the-monotremes"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_platypus",
+   "draft": {
+    "statement": "鴨嘴獸是從恐龍時代活到現在的生物",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法。雖然單孔目在恐龍時代已出現，但現生鴨嘴獸的最古老化石只到更新世，約250萬年前才出現。",
+    "quote": "常見的錯誤說法是「鴨嘴獸是從恐龍時代活到現在的生物」；事實上，單孔目在恐龍時代就已出現，但現生鴨嘴獸屬最古老的化石只到更新世，約 250 萬年前。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "鴨嘴獸是從恐龍時代活到現在的生物",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法。雖然單孔目在恐龍時代已出現，但現生鴨嘴獸的最古老化石只到更新世，約250萬年前才出現。",
+      "quote": "常見的錯誤說法是「鴨嘴獸是從恐龍時代活到現在的生物」；事實上，單孔目在恐龍時代就已出現，但現生鴨嘴獸屬最古老的化石只到更新世，約 250 萬年前。",
+      "source_doc_id": "doc_platypus",
+      "card_title": "鴨嘴獸真的從恐龍時代存活到現在嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 9239,
+     "gen_tokens": 2127,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，敘述為假，符合資料所述。",
+       "引用文字逐字出現在資料中，且支持判斷。",
+       "敘述語意明確，無歧義。",
+       "語句通順，易於理解。",
+       "此題涉及常見誤解，具有教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1019,
+     "review_tokens": 1870
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，敘述為假，符合資料所述。",
+      "引用文字逐字出現在資料中，且支持判斷。",
+      "敘述語意明確，無歧義。",
+      "語句通順，易於理解。",
+      "此題涉及常見誤解，具有教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「鴨嘴獸是從恐龍時代活到現在的生物」；事實上，單孔目在恐龍時代就已出現，但現生鴨嘴獸屬最古老的化石只到更新世，約 250 萬年前。",
+   "human_edit": "敘述由「鴨嘴獸是從恐龍時代活到現在的生物」改為「鴨嘴獸是從恐龍時代就存在的生物。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c068"
+ },
+ {
+  "id": "q054",
+  "statement": "從古至今都只有雌蚊會吸血",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "目前最古老的蚊子化石是兩隻雄蚊，牠們的口器能刺穿皮膚，很可能也會吸血。",
+  "source_label": "Azar 等人 (2023)、Australian Science Media / ConnectSci",
+  "sources": [
+   {
+    "label": "Azar 等人 (2023)",
+    "title": "Azar, D., Nel, A., Huang, D., & Engel, M. S. (2023). The earliest fossil mosquito. Current Biology, 33(23), 5240",
+    "url": "https://www.eurekalert.org/news-releases/1009552"
+   },
+   {
+    "label": "Australian Science Media / ConnectSci",
+    "title": "Australian Science Media / ConnectSci (2023). Oldest mosquito fossils upend blood-sucking evolution theory",
+    "url": "https://connectsci.au/news/news-parent/5513/Oldest-mosquito-fossils-upend-blood-sucking"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_mosquito",
+   "draft": {
+    "statement": "只有雌蚊會吸血，從古至今都是這樣。",
+    "answer": false,
+    "explanation": "這個說法是錯的。資料指出最古老的蚊子化石是兩隻雄蚊，牠們的口器能刺穿皮膚，可能會吸血；而現代雄蚊則不吸血。",
+    "quote": "常見的錯誤說法是「只有雌蚊會吸血，從古至今都是這樣」；事實上，最古老的蚊子化石是兩隻雄蚊，口器能刺穿皮膚，很可能會吸血；現代的雄蚊則不吸血。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "只有雌蚊會吸血，從古至今都是這樣。",
+      "answer": false,
+      "explanation": "這個說法是錯的。資料指出最古老的蚊子化石是兩隻雄蚊，牠們的口器能刺穿皮膚，可能會吸血；而現代雄蚊則不吸血。",
+      "quote": "常見的錯誤說法是「只有雌蚊會吸血，從古至今都是這樣」；事實上，最古老的蚊子化石是兩隻雄蚊，口器能刺穿皮膚，很可能會吸血；現代的雄蚊則不吸血。",
+      "source_doc_id": "doc_mosquito",
+      "card_title": "古代雄蚊也會吸血嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 7852,
+     "gen_tokens": 1836,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "所有檢查項目均符合要求。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1020,
+     "review_tokens": 1777
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "所有檢查項目均符合要求。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「只有雌蚊會吸血，從古至今都是這樣」；事實上，最古老的蚊子化石是兩隻雄蚊，口器能刺穿皮膚，很可能會吸血；現代的雄蚊則不吸血。",
+   "human_edit": "敘述由「只有雌蚊會吸血，從古至今都是這樣。」改為「從古至今都只有雌蚊會吸血」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c071"
+ },
+ {
+  "id": "q055",
+  "statement": "蚊子和恐龍生活在同一個時代。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "已知最古老的蚊子化石來自早白堊世，與恐龍同時代。可確認蚊子與恐龍在地球上共存，為什麼不一起滅亡就好了？",
+  "source_label": "L'Orient Today、Azar 等人 (2023)",
+  "sources": [
+   {
+    "label": "L'Orient Today",
+    "title": "L'Orient Today (2023). The oldest mosquito in the world is Lebanese",
+    "url": "https://today.lorientlejour.com/article/1359617/the-oldest-mosquito-in-the-world-is-lebanese.html"
+   },
+   {
+    "label": "Azar 等人 (2023)",
+    "title": "Azar, D., Nel, A., Huang, D., & Engel, M. S. (2023). The earliest fossil mosquito. Current Biology, 33(23), 5240",
+    "url": "https://www.eurekalert.org/news-releases/1009552"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_mosquito",
+   "draft": {
+    "statement": "蚊子和恐龍生活在同一個時代。",
+    "answer": true,
+    "explanation": "這句話屬實。資料指出已知最古老的蚊子化石來自早白堊世，與恐龍同時代。因而可確認蚊子與恐龍在地球上共存。",
+    "quote": "已知最古老的蚊子化石來自早白堊世，蚊子和恐龍生活在同一個時代。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "蚊子和恐龍生活在同一個時代。",
+      "answer": true,
+      "explanation": "這句話屬實。資料指出已知最古老的蚊子化石來自早白堊世，與恐龍同時代。因而可確認蚊子與恐龍在地球上共存。",
+      "quote": "已知最古老的蚊子化石來自早白堊世，蚊子和恐龍生活在同一個時代。",
+      "source_doc_id": "doc_mosquito",
+      "card_title": "蚊子與恐龍真的同時代嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 13661,
+     "gen_tokens": 1970,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致。",
+       "引用文字完整出現在資料中。",
+       "敘述無歧義。",
+       "語句通順易懂。",
+       "題目具備教育意義。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1274,
+     "review_tokens": 1642
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致。",
+      "引用文字完整出現在資料中。",
+      "敘述無歧義。",
+      "語句通順易懂。",
+      "題目具備教育意義。"
+     ]
+    }
+   ],
+   "source_excerpt": "已知最古老的蚊子化石來自早白堊世，蚊子和恐龍生活在同一個時代。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c072"
+ },
+ {
+  "id": "q056",
+  "statement": "太古宙的太陽亮度只有現在的 75–80%。",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "太古宙時太陽的亮度只有現在的 75–80%；當時大氣幾乎沒有游離氧。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Archean",
+    "url": "https://en.wikipedia.org/wiki/Archean"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_archean",
+   "draft": {
+    "statement": "太古宙的太陽亮度只有現在的50%。",
+    "answer": false,
+    "explanation": "這句敘述是假的。資料顯示太古宙時太陽的亮度只有現在的75–80%，遠高於50%。因此說只有50%是不正確的。",
+    "quote": "氣候：當時太陽的亮度只有現在的 75–80%；大氣幾乎沒有游離氧，氧氣濃度不到現在的 0.001%。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "太古宙的太陽亮度只有現在的50%。",
+      "answer": false,
+      "explanation": "這句敘述是假的。資料顯示太古宙時太陽的亮度只有現在的75–80%，遠高於50%。因此說只有50%是不正確的。",
+      "quote": "氣候：當時太陽的亮度只有現在的 75–80%；大氣幾乎沒有游離氧，氧氣濃度不到現在的 0.001%。",
+      "source_doc_id": "doc_archean",
+      "card_title": "太古宙太陽亮度只有50%嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 10112,
+     "gen_tokens": 1874,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct：資料明確指出太陽亮度為75–80%，與50%相違，答案為false正確。",
+       "quote_found：引用文字與資料完全一致。",
+       "unambiguous：敘述語意清晰，無歧義。",
+       "readable：語句通順，解釋與答案一致。",
+       "worthwhile：此數值誤差具實質性，易被誤信，題目具教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1215,
+     "review_tokens": 1446
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct：資料明確指出太陽亮度為75–80%，與50%相違，答案為false正確。",
+      "quote_found：引用文字與資料完全一致。",
+      "unambiguous：敘述語意清晰，無歧義。",
+      "readable：語句通順，解釋與答案一致。",
+      "worthwhile：此數值誤差具實質性，易被誤信，題目具教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "氣候：當時太陽的亮度只有現在的 75–80%；大氣幾乎沒有游離氧，氧氣濃度不到現在的 0.001%。",
+   "human_edit": "敘述由「太古宙的太陽亮度只有現在的50%。」改為「太古宙的太陽亮度只有現在的 75–80%。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c076"
+ },
+ {
+  "id": "q057",
+  "statement": "約32億年前就已經有陸地微生物。",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "真的。約 32.2 億年前的陸地微生物墊化石顯示，生命當時已經在陸地上出現。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Archean",
+    "url": "https://en.wikipedia.org/wiki/Archean"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_archean",
+   "draft": {
+    "statement": "太古宙深海曾完全覆蓋大陸。",
+    "answer": true,
+    "explanation": "這是真的。資料指出「太古宙的深海可能完全覆蓋大陸，直到太古宙末大陸才露出海面」，說明在太古宙期間海水曾覆蓋整個大陸。",
+    "quote": "太古宙的深海可能完全覆蓋大陸，直到太古宙末大陸才露出海面。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "太古宙深海曾完全覆蓋大陸。",
+      "answer": true,
+      "explanation": "這是真的。資料指出「太古宙的深海可能完全覆蓋大陸，直到太古宙末大陸才露出海面」，說明在太古宙期間海水曾覆蓋整個大陸。",
+      "quote": "太古宙的深海可能完全覆蓋大陸，直到太古宙末大陸才露出海面。",
+      "source_doc_id": "doc_archean",
+      "card_title": "太古宙的海洋曾覆蓋陸地嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 2432,
+     "gen_tokens": 1875,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "答案不正確，資料只說「可能」覆蓋，並未證實確定性。",
+       "解釋亦錯誤地將「可能」視為確定。"
+      ],
+      "checks": {
+       "answer_correct": false,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 907,
+     "review_tokens": 1565
+    },
+    {
+     "gen": {
+      "statement": "約32.2億年前已有陸地微生物。",
+      "answer": true,
+      "explanation": "這是真的。資料指出「約 32.2 億年前的陸地微生物墊化石顯示，生命當時已在陸地上出現」，證明在太古宙時期陸地上已存在微生物。",
+      "quote": "約 32.2 億年前的陸地微生物墊化石顯示，生命當時已在陸地上出現。",
+      "source_doc_id": "doc_archean",
+      "card_title": "太古宙已有陸地微生物嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 2768,
+     "gen_tokens": 2127,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用文字完整出現在資料中，敘述無歧義且通順，且題目涉及早期陸地生命的有趣事實，具備學習價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 766,
+     "review_tokens": 1388
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "答案不正確，資料只說「可能」覆蓋，並未證實確定性。",
+      "解釋亦錯誤地將「可能」視為確定。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用文字完整出現在資料中，敘述無歧義且通順，且題目涉及早期陸地生命的有趣事實，具備學習價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "陸地上的生命：約 32.2 億年前的陸地微生物墊化石顯示，生命當時已在陸地上出現。",
+   "human_edit": "敘述由「約32.2億年前已有陸地微生物。」改為「約32億年前就已經有陸地微生物。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c077"
+ },
+ {
+  "id": "q058",
+  "statement": "恐龍時代的氣候比現在更寒冷。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "恐龍生活的中生代大致很溫暖，赤道和兩極的溫差也比現在小。",
+  "source_label": "Encyclopaedia Britannica",
+  "sources": [
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Mesozoic Era",
+    "url": "https://www.britannica.com/science/Mesozoic-Era"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_mesozoic",
+   "draft": {
+    "statement": "中生代的氣候比現在更寒冷。",
+    "answer": false,
+    "explanation": "這句是錯誤的。資料顯示中生代的氣候大致溫暖，且赤道與極區的溫差比現在小。正確的說法是中生代氣候較暖，溫差較小。",
+    "quote": "氣候：大致溫暖，赤道和極區的溫差比現在小。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "中生代的氣候比現在更寒冷。",
+      "answer": false,
+      "explanation": "這句是錯誤的。資料顯示中生代的氣候大致溫暖，且赤道與極區的溫差比現在小。正確的說法是中生代氣候較暖，溫差較小。",
+      "quote": "氣候：大致溫暖，赤道和極區的溫差比現在小。",
+      "source_doc_id": "doc_mesozoic",
+      "card_title": "中生代真的很寒冷嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1914,
+     "gen_tokens": 1728,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋與答案相符，題目為實質性錯誤，值得檢驗。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 766,
+     "review_tokens": 1300
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋與答案相符，題目為實質性錯誤，值得檢驗。"
+     ]
+    }
+   ],
+   "source_excerpt": "氣候：大致溫暖，赤道和極區的溫差比現在小。",
+   "human_edit": "敘述由「中生代的氣候比現在更寒冷。」改為「恐龍時代的氣候比現在更寒冷。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c086"
+ },
+ {
+  "id": "q059",
+  "statement": "盤古大陸在中生代分裂。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "真的。在中生代，超大陸盤古大陸劇烈分裂，逐漸形成後來的各大陸。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Mesozoic",
+    "url": "https://en.wikipedia.org/wiki/Mesozoic"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_mesozoic",
+   "draft": {
+    "statement": "中生代地理是大陸持續合併成超大陸。",
+    "answer": false,
+    "explanation": "此說法與資料相反。資料指出中生代的地理特徵是「超大陸盤古大陸劇烈分裂」，表示大陸在此期間不斷裂解而非持續合併。正確的情況是盤古大陸在中生代逐漸分裂成多個大陸。",
+    "quote": "地理：超大陸盤古大陸劇烈分裂。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "中生代地理是大陸持續合併成超大陸。",
+      "answer": false,
+      "explanation": "此說法與資料相反。資料指出中生代的地理特徵是「超大陸盤古大陸劇烈分裂」，表示大陸在此期間不斷裂解而非持續合併。正確的情況是盤古大陸在中生代逐漸分裂成多個大陸。",
+      "quote": "地理：超大陸盤古大陸劇烈分裂。",
+      "source_doc_id": "doc_mesozoic",
+      "card_title": "中生代的地理是大陸合併還是分裂？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 3132,
+     "gen_tokens": 2277,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，題目具備教育意義。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 733,
+     "review_tokens": 1214
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，題目具備教育意義。"
+     ]
+    }
+   ],
+   "source_excerpt": "地理：超大陸盤古大陸劇烈分裂。",
+   "human_edit": "敘述由「中生代地理是大陸持續合併成超大陸。」改為「盤古大陸在中生代分裂。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c087"
+ },
+ {
+  "id": "q060",
+  "statement": "新生代期間，各大陸已經移動到現在的位置。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "真的。在恐龍滅絕後的新生代，各大陸移動到了現在的位置。",
+  "source_label": "Encyclopaedia Britannica",
+  "sources": [
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Cenozoic Era",
+    "url": "https://www.britannica.com/science/Cenozoic-Era"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_cenozoic",
+   "draft": {
+    "statement": "新生代的年代是6600萬年至今。",
+    "answer": true,
+    "explanation": "這句話屬實。資料中寫明新生代的年代是 66 百萬年前至現在，表示從約 6600 萬年前一直延續到今天。",
+    "quote": "年代：66 百萬年前至現在。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "新生代的年代是6600萬年至今。",
+      "answer": true,
+      "explanation": "這句話屬實。資料中寫明新生代的年代是 66 百萬年前至現在，表示從約 6600 萬年前一直延續到今天。",
+      "quote": "年代：66 百萬年前至現在。",
+      "source_doc_id": "doc_cenozoic",
+      "card_title": "新生代的時間範圍有多長？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 12623,
+     "gen_tokens": 1647,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "answer_correct：根據資料，66 百萬年前等於 6600 萬年，敘述與資料一致，故答案正確。",
+       "quote_found：引用「年代：66 百萬年前至現在。」出現在資料中，且支持判斷。",
+       "unambiguous：敘述只有一種理解方式，無歧義。",
+       "readable：敘述與解釋皆為通順繁體中文，易於理解。",
+       "worthwhile：此題僅考查一個平淡的數字事實，缺乏挑戰性或意外性，符合「不值得當題」的判準。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1963,
+     "review_tokens": 2316
+    },
+    {
+     "gen": {
+      "statement": "新生代期間，各大陸已移動至現在位置。",
+      "answer": true,
+      "explanation": "這句話屬實。資料中說明在新生代的地理變遷中，各大陸已移動到現在的位置。這表示在 66 百萬年前至今的時間裡，大陸板塊的運動已完成主要的定位。",
+      "quote": "地理：各大陸移動到現在的位置。",
+      "source_doc_id": "doc_cenozoic",
+      "card_title": "新生代大陸已到現在位置嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 6881,
+     "gen_tokens": 1850,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且逐字相符，敘述無歧義且通順，且題目為一個真實且有意義的科學事實，符合「值得」的標準。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1391,
+     "review_tokens": 1889
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "answer_correct：根據資料，66 百萬年前等於 6600 萬年，敘述與資料一致，故答案正確。",
+      "quote_found：引用「年代：66 百萬年前至現在。」出現在資料中，且支持判斷。",
+      "unambiguous：敘述只有一種理解方式，無歧義。",
+      "readable：敘述與解釋皆為通順繁體中文，易於理解。",
+      "worthwhile：此題僅考查一個平淡的數字事實，缺乏挑戰性或意外性，符合「不值得當題」的判準。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且逐字相符，敘述無歧義且通順，且題目為一個真實且有意義的科學事實，符合「值得」的標準。"
+     ]
+    }
+   ],
+   "source_excerpt": "地理：各大陸移動到現在的位置。",
+   "human_edit": "敘述由「新生代期間，各大陸已移動至現在位置。」改為「新生代期間，各大陸已經移動到現在的位置。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c091"
+ },
+ {
+  "id": "q062",
+  "statement": "寒武紀的氣候是冰河期",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "寒武紀是溫室氣候，和當時大氣中二氧化碳濃度偏高有關。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Cambrian",
+    "url": "https://en.wikipedia.org/wiki/Cambrian"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_cambrian",
+   "draft": {
+    "statement": "寒武紀的氣候是冰河期，二氧化碳濃度極低。",
+    "answer": false,
+    "explanation": "這句是假說。資料顯示寒武紀的氣候為溫室氣候，且大氣中二氧化碳濃度偏高，與冰河期及低二氧化碳濃度相反。",
+    "quote": "氣候：溫室氣候，和大氣中二氧化碳濃度偏高有關。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "寒武紀的氣候是冰河期，二氧化碳濃度極低。",
+      "answer": false,
+      "explanation": "這句是假說。資料顯示寒武紀的氣候為溫室氣候，且大氣中二氧化碳濃度偏高，與冰河期及低二氧化碳濃度相反。",
+      "quote": "氣候：溫室氣候，和大氣中二氧化碳濃度偏高有關。",
+      "source_doc_id": "doc_cambrian",
+      "card_title": "寒武紀的氣候真的很冷嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 12962,
+     "gen_tokens": 2351,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "根據資料，寒武紀氣候為溫室氣候，二氧化碳濃度偏高，與說法相反，故答案正確且引用正確，敘述無歧義，易讀且具教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 831,
+     "review_tokens": 1621
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "根據資料，寒武紀氣候為溫室氣候，二氧化碳濃度偏高，與說法相反，故答案正確且引用正確，敘述無歧義，易讀且具教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "氣候：溫室氣候，和大氣中二氧化碳濃度偏高有關。",
+   "human_edit": "敘述由「寒武紀的氣候是冰河期，二氧化碳濃度極低。」改為「寒武紀的氣候是冰河期」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c093"
+ },
+ {
+  "id": "q063",
+  "statement": "泥盆紀被稱為「魚類時代」。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "泥盆紀常被稱為「魚類時代」，因為那段時間海洋中魚類多樣化達到高峰。",
+  "source_label": "Encyclopaedia Britannica",
+  "sources": [
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Devonian Period",
+    "url": "https://www.britannica.com/science/Devonian-Period"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_devonian",
+   "draft": {
+    "statement": "泥盆紀被稱為「魚類時代」。",
+    "answer": true,
+    "explanation": "這個說法屬實。泥盆紀常被稱為「魚類時代」，因為那段時間海洋中魚類多樣化達到高峰。此稱呼反映了該紀的主要生物特徵。",
+    "quote": "泥盆紀有時被稱為「魚類時代」。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "泥盆紀被稱為「魚類時代」。",
+      "answer": true,
+      "explanation": "這個說法屬實。泥盆紀常被稱為「魚類時代」，因為那段時間海洋中魚類多樣化達到高峰。此稱呼反映了該紀的主要生物特徵。",
+      "quote": "泥盆紀有時被稱為「魚類時代」。",
+      "source_doc_id": "doc_devonian",
+      "card_title": "泥盆紀真的被稱為魚類時代嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 12338,
+     "gen_tokens": 1532,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案正確，資料中明確說明泥盆紀有時被稱為「魚類時代」",
+       "引用文字「泥盆紀有時被稱為「魚類時代」」完整出現在資料中",
+       "敘述「泥盆紀被稱為「魚類時代」」語意清晰，無歧義",
+       "敘述與解釋均為通順的繁體中文，易於理解",
+       "此題為真題且提供有意義的知識點，值得作為測驗"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1735,
+     "review_tokens": 2311
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案正確，資料中明確說明泥盆紀有時被稱為「魚類時代」",
+      "引用文字「泥盆紀有時被稱為「魚類時代」」完整出現在資料中",
+      "敘述「泥盆紀被稱為「魚類時代」」語意清晰，無歧義",
+      "敘述與解釋均為通順的繁體中文，易於理解",
+      "此題為真題且提供有意義的知識點，值得作為測驗"
+     ]
+    }
+   ],
+   "source_excerpt": "泥盆紀有時被稱為「魚類時代」。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c101"
+ },
+ {
+  "id": "q064",
+  "statement": "節胸蜈蚣重約 50 公斤，是已知最大的節肢動物",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "真的。石炭紀的節胸蜈蚣長約 2.7 公尺、重約 50 公斤，被認為是已知最大的節肢動物。",
+  "source_label": "Texas Public Radio / NPR",
+  "sources": [
+   {
+    "label": "Texas Public Radio / NPR",
+    "title": "Texas Public Radio / NPR (2021). An extinct millipede the length of a car once roamed northern England",
+    "url": "https://www.tpr.org/2021-12-20/an-extinct-millipede-the-length-of-a-car-once-roamed-northern-england"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_carboniferous",
+   "draft": {
+    "statement": "石炭紀的大氣氧含量達30%。",
+    "answer": true,
+    "explanation": "這是真的。資料指出，石炭紀的大氣含氧量從紀初的低點上升到25–30%。因此，最高可達約30%。這也是當時許多大型昆蟲得以出現的原因。",
+    "quote": "大氣含氧量從紀初的低點上升到 25–30%。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "石炭紀的大氣氧含量達30%。",
+      "answer": true,
+      "explanation": "這是真的。資料指出，石炭紀的大氣含氧量從紀初的低點上升到25–30%。因此，最高可達約30%。這也是當時許多大型昆蟲得以出現的原因。",
+      "quote": "大氣含氧量從紀初的低點上升到 25–30%。",
+      "source_doc_id": "doc_carboniferous",
+      "card_title": "石炭紀的氧氣含量真的這麼高嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 5058,
+     "gen_tokens": 1724,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "題目僅檢驗一個平淡的數字事實，缺乏挑戰性或意外性，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。",
+       "因此「worthwhile」判定為 false。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1229,
+     "review_tokens": 1886
+    },
+    {
+     "gen": {
+      "statement": "節胸蜈蚣長2.7公尺，是最大節肢動物。",
+      "answer": true,
+      "explanation": "這是真的。資料顯示節胸蜈蚣長約2.7公尺，重量約50公斤，且被認為是已知最大的節肢動物。",
+      "quote": "節胸蜈蚣長約 2.7 公尺、重約 50 公斤，被認為是已知最大的節肢動物。",
+      "source_doc_id": "doc_carboniferous",
+      "card_title": "節胸蜈蚣真的有2.7公尺長嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 4993,
+     "gen_tokens": 2455,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋符合答案，題目內容具備學習價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 643,
+     "review_tokens": 1479
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "題目僅檢驗一個平淡的數字事實，缺乏挑戰性或意外性，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。",
+      "因此「worthwhile」判定為 false。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋符合答案，題目內容具備學習價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "節胸蜈蚣長約 2.7 公尺、重約 50 公斤，被認為是已知最大的節肢動物。",
+   "human_edit": "敘述由「節胸蜈蚣長2.7公尺，是最大節肢動物。」改為「節胸蜈蚣長約 2.7 公尺、重約 50 公斤，是已知最大的節肢動物」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c104"
+ },
+ {
+  "id": "q065",
+  "statement": "巨脈蜻蜓是史上最大的飛行昆蟲。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "巨脈蜻蜓是地球史上最大的飛行昆蟲。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Carboniferous",
+    "url": "https://en.wikipedia.org/wiki/Carboniferous"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_carboniferous",
+   "draft": {
+    "statement": "巨脈蜻蜓是史上最大的飛行昆蟲。",
+    "answer": true,
+    "explanation": "這句話屬實。資料指出，巨脈蜻蜓是地球史上最大的飛行昆蟲，代表在石炭紀時出現的這種昆蟲體型最大。",
+    "quote": "巨脈蜻蜓是地球史上最大的飛行昆蟲。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "巨脈蜻蜓是史上最大的飛行昆蟲。",
+      "answer": true,
+      "explanation": "這句話屬實。資料指出，巨脈蜻蜓是地球史上最大的飛行昆蟲，代表在石炭紀時出現的這種昆蟲體型最大。",
+      "quote": "巨脈蜻蜓是地球史上最大的飛行昆蟲。",
+      "source_doc_id": "doc_carboniferous",
+      "card_title": "巨脈蜻蜓真的最大嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 10059,
+     "gen_tokens": 2084,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且逐字出現，敘述無歧義，語句通順且解釋符合答案，且題目內容具備學習價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 614,
+     "review_tokens": 1450
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且逐字出現，敘述無歧義，語句通順且解釋符合答案，且題目內容具備學習價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "巨脈蜻蜓是地球史上最大的飛行昆蟲。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c105"
+ },
+ {
+  "id": "q066",
+  "statement": "恐龍一出現就稱霸地球。",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "三疊紀時，鱷魚的親戚（鑲嵌踝類）在很多生態系裡數量比恐龍多，有時種類也更多。恐龍要到早侏羅世才成為陸地上的主角。",
+  "source_label": "Bristol University News",
+  "sources": [
+   {
+    "label": "Bristol University News",
+    "title": "Bristol University News (2008). Dinosaurs were lucky",
+    "url": "https://www.bristol.ac.uk/news/2008/5884.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_triassic",
+   "draft": {
+    "statement": "恐龍一出現就稱霸地球。",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法。事實上，三疊紀時鱷類的親戚（鑶嵌踝類）在許多生態系中比恐龍數量更多，恐龍直到早侏羅世才成為主要陸棲脊椎動物。",
+    "quote": "常見的錯誤說法是「恐龍一出現就稱霸地球」；事實上，三疊紀時，鱷類的親戚（鑶嵌踝類）在許多生態系中比恐龍數量更多，有時種類也更多；恐龍熬過三疊紀末大滅絕，到早侏羅世才迅速成為全世界陸地上的主要脊椎動物。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "恐龍一出現就稱霸地球。",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法。事實上，三疊紀時鱷類的親戚（鑶嵌踝類）在許多生態系中比恐龍數量更多，恐龍直到早侏羅世才成為主要陸棲脊椎動物。",
+      "quote": "常見的錯誤說法是「恐龍一出現就稱霸地球」；事實上，三疊紀時，鱷類的親戚（鑶嵌踝類）在許多生態系中比恐龍數量更多，有時種類也更多；恐龍熬過三疊紀末大滅絕，到早侏羅世才迅速成為全世界陸地上的主要脊椎動物。",
+      "source_doc_id": "doc_triassic",
+      "card_title": "恐龍一出現就稱霸地球嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 9837,
+     "gen_tokens": 2143,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確，敘述無歧義，易讀且具教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1058,
+     "review_tokens": 2017
+    },
+    {
+     "gen": {
+      "statement": "恐龍一出現就稱霸地球",
+      "answer": false,
+      "explanation": "這句說法是常見的錯誤觀念。事實上，三疊紀時鱷類的親戚（鑶嵌踝類）在許多生態系中比恐龍數量更多，甚至種類也較多，恐龍直到早侏羅世才成為主要陸棲脊椎動物。",
+      "quote": "常見的錯誤說法是「恐龍一出現就稱霸地球」；事實上，三疊紀時，鱷類的親戚（鑶嵌踝類）在許多生態系中比恐龍數量更多，有時種類也更多；恐龍熬過三疊紀末大滅絕，到早侏羅世才迅速成為全世界陸地上的主要脊椎動物。",
+      "source_doc_id": "doc_triassic",
+      "card_title": "恐龍一出現就稱霸地球嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 11547,
+     "gen_tokens": 2598,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用逐字出現且支持判斷，敘述無歧義，語句通順且解釋與答案相符，題目內容具實質性且能糾正常見誤解。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 677,
+     "review_tokens": 1631
+    },
+    {
+     "gen": {
+      "statement": "恐龍一出現就稱霸地球。",
+      "answer": false,
+      "explanation": "這是一個常見的錯誤說法。事實上，三疊紀時鱷類的親戚（鑶嵌踝類）在許多生態系中比恐龍數量更多，有時種類也更多。恐龍直到早侏羅世才迅速成為陸地上的主要脊椎動物。",
+      "quote": "常見的錯誤說法是「恐龍一出現就稱霸地球」",
+      "source_doc_id": "doc_triassic",
+      "card_title": "恐龍出現即稱霸地球嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 12894,
+     "gen_tokens": 2414,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "資料明確支持答案為 false，且引用正確，敘述無歧義，易讀且具教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 800,
+     "review_tokens": 1778
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確，敘述無歧義，易讀且具教育價值。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用逐字出現且支持判斷，敘述無歧義，語句通順且解釋與答案相符，題目內容具實質性且能糾正常見誤解。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "資料明確支持答案為 false，且引用正確，敘述無歧義，易讀且具教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「恐龍一出現就稱霸地球」",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c109"
+ },
+ {
+  "id": "q067",
+  "statement": "三疊紀兩極沒有冰，氣候炎熱乾燥。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "三疊紀的氣候大致炎熱乾燥，盤古大陸內陸有大片沙漠，兩極沒有冰。",
+  "source_label": "Wikipedia、Encyclopaedia Britannica",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Triassic",
+    "url": "https://en.wikipedia.org/wiki/Triassic"
+   },
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Triassic Period – Paleoclimate",
+    "url": "https://www.britannica.com/science/Triassic-Period/Paleoclimate"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_triassic",
+   "draft": {
+    "statement": "三疊紀兩極沒有冰，氣候全年乾熱。",
+    "answer": true,
+    "explanation": "這句話屬實。資料指出三疊紀的氣候大致炎熱乾燥，且「兩極沒有冰」。因此在那個時期，兩極並未被冰層覆蓋。",
+    "quote": "氣候：氣候大致炎熱乾燥，盤古大陸內陸有大片沙漠，兩極沒有冰。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "三疊紀兩極沒有冰，氣候全年乾熱。",
+      "answer": true,
+      "explanation": "這句話屬實。資料指出三疊紀的氣候大致炎熱乾燥，且「兩極沒有冰」。因此在那個時期，兩極並未被冰層覆蓋。",
+      "quote": "氣候：氣候大致炎熱乾燥，盤古大陸內陸有大片沙漠，兩極沒有冰。",
+      "source_doc_id": "doc_triassic",
+      "card_title": "三疊紀的兩極真的沒有冰嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 8892,
+     "gen_tokens": 2041,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 根據資料，三疊紀兩極沒有冰且氣候炎熱乾燥，與答案一致。",
+       "quote_found: 引用文字與資料完全相同，支持判斷。",
+       "unambiguous: 語句表達清晰，無歧義。",
+       "readable: 句子通順，解釋與答案相符。",
+       "worthwhile: 雖為一般氣候描述，但非數字平淡，具備學習價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1669,
+     "review_tokens": 2462
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 根據資料，三疊紀兩極沒有冰且氣候炎熱乾燥，與答案一致。",
+      "quote_found: 引用文字與資料完全相同，支持判斷。",
+      "unambiguous: 語句表達清晰，無歧義。",
+      "readable: 句子通順，解釋與答案相符。",
+      "worthwhile: 雖為一般氣候描述，但非數字平淡，具備學習價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "氣候：氣候大致炎熱乾燥，盤古大陸內陸有大片沙漠，兩極沒有冰。",
+   "human_edit": "敘述由「三疊紀兩極沒有冰，氣候全年乾熱。」改為「三疊紀兩極沒有冰，氣候炎熱乾燥。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c110"
+ },
+ {
+  "id": "q068",
+  "statement": "《侏羅紀公園》裡的恐龍全部生活在侏羅紀。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "《侏羅紀公園》裡很多恐龍其實不是生活在侏羅紀，只有雙冠龍等少數是真正的侏羅紀恐龍。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Debunking dinosaur myths and movie misconceptions",
+    "url": "https://nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_jurassic",
+   "draft": {
+    "statement": "《侏羅紀公園》裡的恐龍全部生活在侏羅紀。",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法，實際上《侏羅紀公園》中的許多爬行動物並非生活在侏羅紀。只有雙脊龍等少數恐龍是真正的侏羅紀生物。",
+    "quote": "常見的錯誤說法是「電影《侏羅紀公園》裡的恐龍都生活在侏羅紀」；事實上，片中許多爬行動物並不是生活在侏羅紀，雙脊龍是少數真正生活在侏羅紀的。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "《侏羅紀公園》裡的恐龍全部生活在侏羅紀。",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法，實際上《侏羅紀公園》中的許多爬行動物並非生活在侏羅紀。只有雙脊龍等少數恐龍是真正的侏羅紀生物。",
+      "quote": "常見的錯誤說法是「電影《侏羅紀公園》裡的恐龍都生活在侏羅紀」；事實上，片中許多爬行動物並不是生活在侏羅紀，雙脊龍是少數真正生活在侏羅紀的。",
+      "source_doc_id": "doc_jurassic",
+      "card_title": "《侏羅紀公園》恐龍真的只在侏羅紀嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 13349,
+     "gen_tokens": 2256,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 792,
+     "review_tokens": 1833
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「電影《侏羅紀公園》裡的恐龍都生活在侏羅紀」；事實上，片中許多爬行動物並不是生活在侏羅紀，雙脊龍是少數真正生活在侏羅紀的。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c111"
+ },
+ {
+  "id": "q069",
+  "statement": "暴龍是生活在侏羅紀的恐龍。",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "暴龍生活在白堊紀，不是侏羅紀，就算他出現在侏羅紀公園裡也一樣。",
+  "source_label": "U.S. Geological Survey",
+  "sources": [
+   {
+    "label": "U.S. Geological Survey",
+    "title": "U.S. Geological Survey: Did all the dinosaurs live together?",
+    "url": "https://pubs.usgs.gov/gip/dinosaurs/together.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_jurassic",
+   "draft": {
+    "statement": "暴龍是生活在侏羅紀的恐龍。",
+    "answer": false,
+    "explanation": "這個說法是錯的。資料指出劍龍（侏羅紀恐龍）與暴龍之間的時間差，比暴龍與人類的時間差還大，表示暴龍出現在比劍龍更晚的時代，亦即白堊紀，而非侏羅紀。",
+    "quote": "劍龍和暴龍相隔的時間，比暴龍和人類相隔的時間還久。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "暴龍是生活在侏羅紀的恐龍。",
+      "answer": false,
+      "explanation": "這個說法是錯的。資料指出劍龍（侏羅紀恐龍）與暴龍之間的時間差，比暴龍與人類的時間差還大，表示暴龍出現在比劍龍更晚的時代，亦即白堊紀，而非侏羅紀。",
+      "quote": "劍龍和暴龍相隔的時間，比暴龍和人類相隔的時間還久。",
+      "source_doc_id": "doc_jurassic",
+      "card_title": "暴龍真的在侏羅紀嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 15519,
+     "gen_tokens": 2390,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且逐字出現，敘述無歧義，語句通順，且題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 760,
+     "review_tokens": 1724
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且逐字出現，敘述無歧義，語句通順，且題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "劍龍和暴龍相隔的時間，比暴龍和人類相隔的時間還久。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c112"
+ },
+ {
+  "id": "q070",
+  "statement": "恐龍在小行星撞擊前就已經在衰退。",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "白堊紀末的化石裡恐龍看起來變少了，但研究認為主要是化石樣本不夠多造成的，不代表恐龍在小行星撞擊前已經在衰退。",
+  "source_label": "Chiarenza 等人 (2019)",
+  "sources": [
+   {
+    "label": "Chiarenza 等人 (2019)",
+    "title": "Chiarenza, A. A., et al. (2019). Ecological niche modelling does not support climatically-driven dinosaur diversity decline before the Cretaceous/Paleogene mass extinction. Nature Communications, 10, 1091",
+    "url": "https://www.nature.com/articles/s41467-019-08997-2"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_cretaceous",
+   "draft": {
+    "statement": "白堊紀的白堊比其他時期多。",
+    "answer": true,
+    "explanation": "這句是真的。資料中寫明『白堊紀形成的白堊，比顯生宙其他任何時期都多。』也就是說在白堊紀堆積的白堊量是所有顯生宙時期中最高的。",
+    "quote": "白堊紀形成的白堊，比顯生宙其他任何時期都多。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "白堊紀的白堊比其他時期多。",
+      "answer": true,
+      "explanation": "這句是真的。資料中寫明『白堊紀形成的白堊，比顯生宙其他任何時期都多。』也就是說在白堊紀堆積的白堊量是所有顯生宙時期中最高的。",
+      "quote": "白堊紀形成的白堊，比顯生宙其他任何時期都多。",
+      "source_doc_id": "doc_cretaceous",
+      "card_title": "白堊紀的白堊真的最多嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 9174,
+     "gen_tokens": 1906,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "answer_correct: 根據資料，敘述為真，與 answer 一致。",
+       "quote_found: 引用逐字出現在資料中。",
+       "unambiguous: 敘述只有一種理解。",
+       "readable: 句子通順，解釋與答案一致。",
+       "worthwhile: 該題目僅為平淡數字事實，缺乏學習價值，符合不值得作題的條件。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 1017,
+     "review_tokens": 1844
+    },
+    {
+     "gen": {
+      "statement": "白堊紀末恐龍衰退是取樣不足的錯覺。",
+      "answer": true,
+      "explanation": "這句是真的。資料指出白堊紀晚期看似恐龍多樣性下降，其實是因為化石取樣不足造成的偏差，並不代表恐龍在大滅絕前已經衰退。",
+      "quote": "之後看起來的下降，研究認為主要是化石取樣不足造成，不代表恐龍在大滅絕前已經衰退。",
+      "source_doc_id": "doc_cretaceous",
+      "card_title": "恐龍在白堊紀末真的在衰退嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1673,
+     "gen_tokens": 2120,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且逐字相符，敘述無歧義，語句通順且符合一般讀者理解，題目內容具備實質性且值得檢驗。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 949,
+     "review_tokens": 1737
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "answer_correct: 根據資料，敘述為真，與 answer 一致。",
+      "quote_found: 引用逐字出現在資料中。",
+      "unambiguous: 敘述只有一種理解。",
+      "readable: 句子通順，解釋與答案一致。",
+      "worthwhile: 該題目僅為平淡數字事實，缺乏學習價值，符合不值得作題的條件。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且逐字相符，敘述無歧義，語句通順且符合一般讀者理解，題目內容具備實質性且值得檢驗。"
+     ]
+    }
+   ],
+   "source_excerpt": "恐龍多樣性高峰：化石紀錄顯示恐龍多樣性在晚白堊世坎帕期中晚段達到高峰。之後看起來的下降，研究認為主要是化石取樣不足造成，不代表恐龍在大滅絕前已經衰退。",
+   "human_edit": "敘述由「白堊紀末恐龍衰退是取樣不足的錯覺。」改為「恐龍在小行星撞擊前就已經在衰退。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c114"
+ },
+ {
+  "id": "q071",
+  "statement": "白堊紀的白堊指的是一種白色的石灰岩。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "「白堊紀」的名稱來自拉丁文 creta，意思就是「白堊」。白堊是一種柔軟、白色、多孔的石灰岩，由海中浮游生物的微小外殼碎片堆積在海底形成。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Cretaceous",
+    "url": "https://en.wikipedia.org/wiki/Cretaceous"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_cretaceous",
+   "draft": {
+    "statement": "白堊是一種柔軟、白色、多孔的石灰岩。",
+    "answer": true,
+    "explanation": "這句話屬實。資料中說白堊是柔軟、白色且多孔的石灰岩，主要由海中浮游生物的微小方解石外殼堆積形成。這說明白堊的物質特性與其名稱相符。",
+    "quote": "白堊是一種柔軟、白色、多孔的石灰岩，主要由有孔蟲、顆石藻這類海中浮游生物的微小方解石外殼碎片，堆積在海底形成。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "白堊是一種柔軟、白色、多孔的石灰岩。",
+      "answer": true,
+      "explanation": "這句話屬實。資料中說白堊是柔軟、白色且多孔的石灰岩，主要由海中浮游生物的微小方解石外殼堆積形成。這說明白堊的物質特性與其名稱相符。",
+      "quote": "白堊是一種柔軟、白色、多孔的石灰岩，主要由有孔蟲、顆石藻這類海中浮游生物的微小方解石外殼碎片，堆積在海底形成。",
+      "source_doc_id": "doc_cretaceous",
+      "card_title": "白堊真的像名字說的那樣嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1727,
+     "gen_tokens": 1948,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，說明正確；引用文字逐字出現在資料中，且支持判斷；敘述語意清晰無歧義；語句通順易懂；題目為真題且非單純數字平淡資訊，具備一定學習價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1151,
+     "review_tokens": 2028
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，說明正確；引用文字逐字出現在資料中，且支持判斷；敘述語意清晰無歧義；語句通順易懂；題目為真題且非單純數字平淡資訊，具備一定學習價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "「白堊紀」的名稱來自拉丁文 creta，意思就是「白堊」。",
+   "human_edit": "敘述由「白堊是一種柔軟、白色、多孔的石灰岩。」改為「白堊紀的白堊指的是一種白色的石灰岩。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c116"
+ },
+ {
+  "id": "q072",
+  "statement": "哺乳類是在恐龍滅絕之後才出現的。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "最早的哺乳類約在 2.25 億年前的三疊紀就出現了。恐龍滅絕後，哺乳類才從小小的、構造簡單的動物，變得五花八門。",
+  "source_label": "Natural History Museum、Wikipedia",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum (2022). Earliest known mammal is identified using fossil tooth records",
+    "url": "https://www.nhm.ac.uk/press-office/press-releases/earliest-known-mammal-is-identified-using-fossil-tooth-records.html"
+   },
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Paleogene",
+    "url": "https://en.wikipedia.org/wiki/Paleogene"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_paleogene",
+   "draft": {
+    "statement": "哺乳類是在恐龍滅絕之後才出現的。",
+    "answer": false,
+    "explanation": "這個說法是錯誤的，因為哺乳類並非在恐龍滅絕後才出現。根據研究，最早的哺乳類約在 2.25 億年前的三疊紀就已出現。恐龍滅絕後，哺乳類才從小型、構造簡單的動物多樣化成高度多樣的類群。",
+    "quote": "常見的錯誤說法是「哺乳類是在恐龍滅絕之後才出現的」；事實上，有研究認為最早的哺乳類約 2.25 億年前就已出現，早在三疊紀；恐龍滅絕後，哺乳類才從小型、構造簡單的動物多樣化成高度多樣的類群。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "哺乳類是在恐龍滅絕之後才出現的。",
+      "answer": false,
+      "explanation": "這個說法是錯誤的，因為哺乳類並非在恐龍滅絕後才出現。根據研究，最早的哺乳類約在 2.25 億年前的三疊紀就已出現。恐龍滅絕後，哺乳類才從小型、構造簡單的動物多樣化成高度多樣的類群。",
+      "quote": "常見的錯誤說法是「哺乳類是在恐龍滅絕之後才出現的」；事實上，有研究認為最早的哺乳類約 2.25 億年前就已出現，早在三疊紀；恐龍滅絕後，哺乳類才從小型、構造簡單的動物多樣化成高度多樣的類群。",
+      "source_doc_id": "doc_paleogene",
+      "card_title": "哺乳類真的在恐龍滅絕後才誕生嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 11721,
+     "gen_tokens": 2526,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1096,
+     "review_tokens": 2145
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順，題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「哺乳類是在恐龍滅絕之後才出現的」；事實上，有研究認為最早的哺乳類約 2.25 億年前就已出現，早在三疊紀；恐龍滅絕後，哺乳類才從小型、構造簡單的動物多樣化成高度多樣的類群。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c117"
+ },
+ {
+  "id": "q073",
+  "statement": "鯨魚現存最近的親戚是河馬。",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "鯨和河馬是彼此現存最近的親戚，兩者的共同祖先生活在約 5500 萬年前。",
+  "source_label": "American Museum of Natural History、UC Berkeley News",
+  "sources": [
+   {
+    "label": "American Museum of Natural History",
+    "title": "American Museum of Natural History (2021). Skin Deep: New Study Suggests Aquatic Skin Adaptations of Whales and Hippos Evolved Independently",
+    "url": "https://www.amnh.org/about/press-center/skin-adaptations-whales-hippos"
+   },
+   {
+    "label": "UC Berkeley News",
+    "title": "UC Berkeley News (2005). Scientists find missing link between whale and its closest relative, the hippo",
+    "url": "https://newsarchive.berkeley.edu/news/media/releases/2005/01/24_hippos.shtml"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_paleogene",
+   "draft": {
+    "statement": "鯨與河馬是最近的現存親戚",
+    "answer": true,
+    "explanation": "此敘述為真。資料顯示鯨與河馬在現存哺乳類中關係最為接近，DNA 分析證實它們的最近共同祖先約於 5500 萬年前。",
+    "quote": "鯨和河馬是彼此現存最近的親戚，DNA 分析支持這個關係，兩者的共同祖先生活在約 5500 萬年前。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "鯨與河馬是最近的現存親戚",
+      "answer": true,
+      "explanation": "此敘述為真。資料顯示鯨與河馬在現存哺乳類中關係最為接近，DNA 分析證實它們的最近共同祖先約於 5500 萬年前。",
+      "quote": "鯨和河馬是彼此現存最近的親戚，DNA 分析支持這個關係，兩者的共同祖先生活在約 5500 萬年前。",
+      "source_doc_id": "doc_paleogene",
+      "card_title": "鯨和河馬真的最親嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1807,
+     "gen_tokens": 2279,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "All checks passed."
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 911,
+     "review_tokens": 1919
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "All checks passed."
+     ]
+    }
+   ],
+   "source_excerpt": "鯨和河馬是彼此現存最近的親戚，DNA 分析支持這個關係，兩者的共同祖先生活在約 5500 萬年前。",
+   "human_edit": "敘述由「鯨與河馬是最近的現存親戚」改為「鯨魚現存最近的親戚是河馬。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c119"
+ },
+ {
+  "id": "q074",
+  "statement": "巨齒鯊最大的個體約10公尺長。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "巨齒鯊最大的個體約 18 公尺長，比 10 公尺大了快兩倍。",
+  "source_label": "Smithsonian Ocean",
+  "sources": [
+   {
+    "label": "Smithsonian Ocean",
+    "title": "Smithsonian Ocean Portal: Megalodon",
+    "url": "https://ocean.si.edu/node/110313"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_neogene",
+   "draft": {
+    "statement": "巨齒鯊最大的個體約10公尺長。",
+    "answer": false,
+    "explanation": "這句敘述與資料不符。資料指出巨齒鯊最大的個體約 18 公尺長，遠大於 10 公尺。故正確的說法是巨齒鯊最大可達約 18 公尺。",
+    "quote": "最大的個體約 18 公尺長。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "巨齒鯊最大的個體約10公尺長。",
+      "answer": false,
+      "explanation": "這句敘述與資料不符。資料指出巨齒鯊最大的個體約 18 公尺長，遠大於 10 公尺。故正確的說法是巨齒鯊最大可達約 18 公尺。",
+      "quote": "最大的個體約 18 公尺長。",
+      "source_doc_id": "doc_neogene",
+      "card_title": "巨齒鯊真的只有10公尺嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1613,
+     "gen_tokens": 1822,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且符合一般閱讀習慣，題目內容具備實質性且易被誤解，符合題目價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 624,
+     "review_tokens": 1445
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且符合一般閱讀習慣，題目內容具備實質性且易被誤解，符合題目價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "最大的個體約 18 公尺長。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c120"
+ },
+ {
+  "id": "q075",
+  "statement": "地球只經歷過一次冰河時期。",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "光是第四紀，地球就經歷了數十次冰期和間冰期。",
+  "source_label": "Encyclopaedia Britannica",
+  "sources": [
+   {
+    "label": "Encyclopaedia Britannica",
+    "title": "Encyclopaedia Britannica: Quaternary",
+    "url": "https://www.britannica.com/science/Quaternary"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_quaternary",
+   "draft": {
+    "statement": "地球只經歷過一次冰河時期。",
+    "answer": false,
+    "explanation": "這個說法是錯誤的。事實上第四紀期間，地球經歷了數十次主要的冰期與間冰期，而不只一次。",
+    "quote": "常見的錯誤說法是「地球只經歷過一次冰河時期」；事實上，光是第四紀就發生了數十次主要的冰期與間冰期。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "地球只經歷過一次冰河時期。",
+      "answer": false,
+      "explanation": "這個說法是錯誤的。事實上第四紀期間，地球經歷了數十次主要的冰期與間冰期，而不只一次。",
+      "quote": "常見的錯誤說法是「地球只經歷過一次冰河時期」；事實上，光是第四紀就發生了數十次主要的冰期與間冰期。",
+      "source_doc_id": "doc_quaternary",
+      "card_title": "地球真的只經歷過一次冰河時期嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1489,
+     "gen_tokens": 1686,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，說法為假且資料直接支持；引用文字完整出現在資料中；敘述無歧義；語句通順且解釋與答案相符；此題為常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 512,
+     "review_tokens": 1294
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，說法為假且資料直接支持；引用文字完整出現在資料中；敘述無歧義；語句通順且解釋與答案相符；此題為常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「地球只經歷過一次冰河時期」；事實上，光是第四紀就發生了數十次主要的冰期與間冰期。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c123"
+ },
+ {
+  "id": "q076",
+  "statement": "二疊紀末大滅絕是最嚴重的大滅絕",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "常被誤以為恐龍滅絕事件最嚴重。實際上二疊紀末大滅絕造成約81%海洋物種與70%陸生脊椎動物物種消失，是已知最嚴重的大滅絕。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Permian–Triassic extinction event",
+    "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+   },
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Permian–Triassic extinction event",
+    "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+   },
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Permian–Triassic extinction event",
+    "url": "https://en.wikipedia.org/wiki/Permian%E2%80%93Triassic_extinction_event"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_end_permian_extinction",
+   "draft": {
+    "statement": "二疊紀末大滅絕是最嚴重的大滅絕",
+    "answer": true,
+    "explanation": "這是真實的說法，常被誤以為恐龍滅絕事件最嚴重。實際上二疊紀末大滅絕造成約81%海洋物種與70%陸生脊椎動物物種消失，是已知最嚴重的大滅絕。",
+    "quote": "事實上，二疊紀末大滅絕才是已知最嚴重的大滅絕：約 81% 的海洋物種和 70% 的陸生脊椎動物物種消失，也是已知規模最大的昆蟲滅絕。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "二疊紀末大滅絕是最嚴重的大滅絕",
+      "answer": true,
+      "explanation": "這是真實的說法，常被誤以為恐龍滅絕事件最嚴重。實際上二疊紀末大滅絕造成約81%海洋物種與70%陸生脊椎動物物種消失，是已知最嚴重的大滅絕。",
+      "quote": "事實上，二疊紀末大滅絕才是已知最嚴重的大滅絕：約 81% 的海洋物種和 70% 的陸生脊椎動物物種消失，也是已知規模最大的昆蟲滅絕。",
+      "source_doc_id": "doc_end_permian_extinction",
+      "card_title": "二疊紀滅絕真是最嚴重嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 9992,
+     "gen_tokens": 1975,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用文字完整出現在資料中，敘述無歧義，語句通順且對一般讀者易懂，且此題能糾正常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 958,
+     "review_tokens": 1857
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用文字完整出現在資料中，敘述無歧義，語句通順且對一般讀者易懂，且此題能糾正常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "事實上，二疊紀末大滅絕才是已知最嚴重的大滅絕：約 81% 的海洋物種和 70% 的陸生脊椎動物物種消失，也是已知規模最大的昆蟲滅絕。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c130"
+ },
+ {
+  "id": "q078",
+  "statement": "恐龍最早出現在侏羅紀",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "恐龍最早出現在約 2.33 億年前的三疊紀，不是侏羅紀。",
+  "source_label": "Desojo 等人 (2020)",
+  "sources": [
+   {
+    "label": "Desojo 等人 (2020)",
+    "title": "Desojo, J. B., et al. (2020). The Late Triassic Ischigualasto Formation at Cerro Las Lajas (La Rioja, Argentina): fossil tetrapods, high-resolution chronostratigraphy, and faunal correlations. Scientific Reports, 10",
+    "url": "https://doi.org/10.1038/s41598-020-67854-1"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_dinosaurs_appear",
+   "draft": {
+    "statement": "恐龍最早出現在侏羅紀",
+    "answer": false,
+    "explanation": "這是錯誤的說法。恐龍最早出現在約 2.33 億年前的三疊紀，而非侏羅紀。資料顯示恐龍的出現年代約在 233 百萬年前，屬於三疊紀時期。",
+    "quote": "年代：約 233 百萬年前。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "恐龍最早出現在侏羅紀",
+      "answer": false,
+      "explanation": "這是錯誤的說法。恐龍最早出現在約 2.33 億年前的三疊紀，而非侏羅紀。資料顯示恐龍的出現年代約在 233 百萬年前，屬於三疊紀時期。",
+      "quote": "年代：約 233 百萬年前。",
+      "source_doc_id": "doc_dinosaurs_appear",
+      "card_title": "恐龍真的最早出現在侏羅紀嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 6912,
+     "gen_tokens": 1643,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，說明正確；引用文字完整出現在資料中；敘述無歧義；語句通順易懂；題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 701,
+     "review_tokens": 1181
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，說明正確；引用文字完整出現在資料中；敘述無歧義；語句通順易懂；題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "年代：約 233 百萬年前。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c133"
+ },
+ {
+  "id": "q080",
+  "statement": "恐龍已經全部滅絕了。",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "白堊紀末滅絕的只有非鳥類恐龍，鳥類活了下來。所以窗外的麻雀，其實就是活著的恐龍。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Osterloff, E. Natural History Museum: How an asteroid ended the age of the dinosaurs",
+    "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_end_cretaceous_extinction",
+   "draft": {
+    "statement": "恐龍已經全部滅絕了。",
+    "answer": false,
+    "explanation": "這是常見的錯誤說法。實際上只有非鳥類恐龍在白堊紀末滅絕，鳥類仍然存活，牠們其實是活著的恐龍。",
+    "quote": "常見的錯誤說法是「恐龍已經全部滅絕了」；事實上，滅絕的是非鳥類恐龍，恐龍以鳥類的形式活了下來。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "恐龍已經全部滅絕了。",
+      "answer": false,
+      "explanation": "這是常見的錯誤說法。實際上只有非鳥類恐龍在白堊紀末滅絕，鳥類仍然存活，牠們其實是活著的恐龍。",
+      "quote": "常見的錯誤說法是「恐龍已經全部滅絕了」；事實上，滅絕的是非鳥類恐龍，恐龍以鳥類的形式活了下來。",
+      "source_doc_id": "doc_end_cretaceous_extinction",
+      "card_title": "恐龍真的全部消失了嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1217,
+     "gen_tokens": 1716,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案與資料一致，引用文字完整出現在資料中，敘述無歧義且通順，且題目針對常見誤解，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 886,
+     "review_tokens": 1761
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案與資料一致，引用文字完整出現在資料中，敘述無歧義且通順，且題目針對常見誤解，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "常見的錯誤說法是「恐龍已經全部滅絕了」；事實上，滅絕的是非鳥類恐龍，恐龍以鳥類的形式活了下來。",
+   "human_edit": "未修改"
+  },
+  "candidate_id": "c136"
+ },
+ {
+  "id": "q081",
+  "statement": "最古老的智人化石在非洲被發現。",
+  "answer": true,
+  "difficulty": "入門",
+  "explanation": "真的。已知最古老的智人化石出土於非洲摩洛哥的伊羅島山，約 31.5 萬年前。",
+  "source_label": "Richter 等人 (2017)、Hublin 等人 (2017)、Nature News",
+  "sources": [
+   {
+    "label": "Richter 等人 (2017)",
+    "title": "Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. Nature, 546, 293–296",
+    "url": "https://doi.org/10.1038/nature22335"
+   },
+   {
+    "label": "Hublin 等人 (2017)",
+    "title": "Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature, 546, 289–292",
+    "url": "https://doi.org/10.1038/nature22336"
+   },
+   {
+    "label": "Nature News",
+    "title": "Nature News (2017). Oldest Homo sapiens fossil claim rewrites our species' history",
+    "url": "https://www.nature.com/articles/nature.2017.22114"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_humans_appear",
+   "draft": {
+    "statement": "摩洛哥出土的智人化石約31.5萬年。",
+    "answer": true,
+    "explanation": "這句話描述的是真實情況。根據資料，摩洛哥伊羅島山發現的智人化石約31.5萬年前，是目前已知最古老的智人化石。",
+    "quote": "人類出現：摩洛哥伊羅島山出土的智人化石約 31.5 萬年前（誤差 ±3.4 萬年），是已知最古老的智人化石。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "摩洛哥出土的智人化石約31.5萬年。",
+      "answer": true,
+      "explanation": "這句話描述的是真實情況。根據資料，摩洛哥伊羅島山發現的智人化石約31.5萬年前，是目前已知最古老的智人化石。",
+      "quote": "人類出現：摩洛哥伊羅島山出土的智人化石約 31.5 萬年前（誤差 ±3.4 萬年），是已知最古老的智人化石。",
+      "source_doc_id": "doc_humans_appear",
+      "card_title": "最古老的智人化石在摩洛哥？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 1902,
+     "gen_tokens": 1593,
+     "review": {
+      "verdict": "fail",
+      "reasons": [
+       "answer_correct：根據資料，敘述正確。",
+       "quote_found：引用逐字出現在資料中。",
+       "unambiguous：句子無歧義。",
+       "readable：通順易懂。",
+       "worthwhile：只是一個平淡的數字資料，缺乏挑戰性，故不值得作題目。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": false
+      }
+     },
+     "review_ms": 975,
+     "review_tokens": 1572
+    },
+    {
+     "gen": {
+      "statement": "最古老智人化石在摩洛哥，約31.5萬年。",
+      "answer": true,
+      "explanation": "此敘述屬實。資料顯示，摩洛哥伊羅島山出土的智人化石約31.5萬年前，且被認定為已知最古老的智人化石。",
+      "quote": "人類出現：摩洛哥伊羅島山出土的智人化石約 31.5 萬年前（誤差 ±3.4 萬年），是已知最古老的智人化石。",
+      "source_doc_id": "doc_humans_appear",
+      "card_title": "最古老的智人化石真的在摩洛哥嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 12800,
+     "gen_tokens": 2345,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct：敘述與資料一致，資料直接支持；quote_found：引用逐字出現在資料中；unambiguous：敘述只有一種理解；readable：語句通順且解釋與答案一致；worthwhile：此為一個具備科學意義且非平淡數字的真實敘述，值得作為題目。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 1275,
+     "review_tokens": 1795
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "fail",
+     "reasons": [
+      "answer_correct：根據資料，敘述正確。",
+      "quote_found：引用逐字出現在資料中。",
+      "unambiguous：句子無歧義。",
+      "readable：通順易懂。",
+      "worthwhile：只是一個平淡的數字資料，缺乏挑戰性，故不值得作題目。"
+     ]
+    },
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct：敘述與資料一致，資料直接支持；quote_found：引用逐字出現在資料中；unambiguous：敘述只有一種理解；readable：語句通順且解釋與答案一致；worthwhile：此為一個具備科學意義且非平淡數字的真實敘述，值得作為題目。"
+     ]
+    }
+   ],
+   "source_excerpt": "人類出現：摩洛哥伊羅島山出土的智人化石約 31.5 萬年前（誤差 ±3.4 萬年），是已知最古老的智人化石。",
+   "human_edit": "敘述由「最古老智人化石在摩洛哥，約31.5萬年。」改為「最古老的智人化石在非洲被發現。」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c138"
+ },
+ {
+  "id": "q082",
+  "statement": "人類最早出現在亞洲",
+  "answer": false,
+  "difficulty": "入門",
+  "explanation": "已知最古老的智人化石出土於非洲摩洛哥的伊羅島山，約 31.5 萬年前，不是在亞洲。",
+  "source_label": "Richter 等人 (2017)、Hublin 等人 (2017)、Nature News",
+  "sources": [
+   {
+    "label": "Richter 等人 (2017)",
+    "title": "Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. Nature, 546, 293–296",
+    "url": "https://doi.org/10.1038/nature22335"
+   },
+   {
+    "label": "Hublin 等人 (2017)",
+    "title": "Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature, 546, 289–292",
+    "url": "https://doi.org/10.1038/nature22336"
+   },
+   {
+    "label": "Nature News",
+    "title": "Nature News (2017). Oldest Homo sapiens fossil claim rewrites our species' history",
+    "url": "https://www.nature.com/articles/nature.2017.22114"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_humans_appear",
+   "draft": {
+    "statement": "人類最早出現在亞洲，約31.5萬年前。",
+    "answer": false,
+    "explanation": "此說法不正確。資料指出最古老的智人化石是於摩洛哥伊羅島山（非洲）出土，約31.5萬年前。正確的說法應是人類最早出現在非洲的摩洛哥。",
+    "quote": "摩洛哥伊羅島山出土的智人化石約 31.5 萬年前（誤差 ±3.4 萬年），是已知最古老的智人化石。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "人類最早出現在亞洲，約31.5萬年前。",
+      "answer": false,
+      "explanation": "此說法不正確。資料指出最古老的智人化石是於摩洛哥伊羅島山（非洲）出土，約31.5萬年前。正確的說法應是人類最早出現在非洲的摩洛哥。",
+      "quote": "摩洛哥伊羅島山出土的智人化石約 31.5 萬年前（誤差 ±3.4 萬年），是已知最古老的智人化石。",
+      "source_doc_id": "doc_humans_appear",
+      "card_title": "人類最早出現在亞洲嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 14152,
+     "gen_tokens": 1786,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "answer_correct: 根據資料，最古老的智人化石出土於摩洛哥（非洲），因此說人類最早出現在亞洲是錯誤的，答案為 false 正確。",
+       "quote_found: 引用「摩洛哥伊羅島山出土的智人化石約 31.5 萬年前（誤差 ±3.4 萬年），是已知最古老的智人化石。」完整出現在資料中。",
+       "unambiguous: 該敘述語意明確，無多重解讀。",
+       "readable: 句子通順，解釋與答案一致。",
+       "worthwhile: 這是一個常見誤解，正確說明能增進知識，屬於有價值題目。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 828,
+     "review_tokens": 1238
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "answer_correct: 根據資料，最古老的智人化石出土於摩洛哥（非洲），因此說人類最早出現在亞洲是錯誤的，答案為 false 正確。",
+      "quote_found: 引用「摩洛哥伊羅島山出土的智人化石約 31.5 萬年前（誤差 ±3.4 萬年），是已知最古老的智人化石。」完整出現在資料中。",
+      "unambiguous: 該敘述語意明確，無多重解讀。",
+      "readable: 句子通順，解釋與答案一致。",
+      "worthwhile: 這是一個常見誤解，正確說明能增進知識，屬於有價值題目。"
+     ]
+    }
+   ],
+   "source_excerpt": "人類出現：摩洛哥伊羅島山出土的智人化石約 31.5 萬年前（誤差 ±3.4 萬年），是已知最古老的智人化石。",
+   "human_edit": "敘述由「人類最早出現在亞洲，約31.5萬年前。」改為「人類最早出現在亞洲」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c139"
+ },
+ {
+  "id": "q083",
+  "statement": "智人出現於３百萬年前",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "智人約在 31.5 萬年前出現，不是 300 萬年前。",
+  "source_label": "Richter 等人 (2017)",
+  "sources": [
+   {
+    "label": "Richter 等人 (2017)",
+    "title": "Richter, D., et al. (2017). The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age. Nature, 546, 293–296",
+    "url": "https://doi.org/10.1038/nature22335"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_humans_appear",
+   "draft": {
+    "statement": "人類出現於約 3.15 百萬年前。",
+    "answer": false,
+    "explanation": "這個說法是錯誤的。資料顯示人類出現在約 0.315 百萬年前，即約 31.5 萬年前。時間差異大，不能混淆。",
+    "quote": "年代：約 0.315 百萬年前。"
+   },
+   "attempts": [
+    {
+     "gen": {
+      "statement": "人類出現於約 3.15 百萬年前。",
+      "answer": false,
+      "explanation": "這個說法是錯誤的。資料顯示人類出現在約 0.315 百萬年前，即約 31.5 萬年前。時間差異大，不能混淆。",
+      "quote": "年代：約 0.315 百萬年前。",
+      "source_doc_id": "doc_humans_appear",
+      "card_title": "人類真的在三百萬年前出現嗎？",
+      "difficulty": "入門"
+     },
+     "gen_ms": 8597,
+     "gen_tokens": 1712,
+     "review": {
+      "verdict": "pass",
+      "reasons": [
+       "答案正確，資料明確支持答案為 false；引用文字完整出現在資料中；敘述無歧義；語句通順易懂；題目錯誤顯著，具備教育價值。"
+      ],
+      "checks": {
+       "answer_correct": true,
+       "quote_found": true,
+       "unambiguous": true,
+       "readable": true,
+       "worthwhile": true
+      }
+     },
+     "review_ms": 625,
+     "review_tokens": 1180
+    }
+   ],
+   "reviews": [
+    {
+     "verdict": "pass",
+     "reasons": [
+      "答案正確，資料明確支持答案為 false；引用文字完整出現在資料中；敘述無歧義；語句通順易懂；題目錯誤顯著，具備教育價值。"
+     ]
+    }
+   ],
+   "source_excerpt": "年代：約 0.315 百萬年前。",
+   "human_edit": "敘述由「人類出現於約 3.15 百萬年前。」改為「人類出現於３百萬年前」，解釋與標題依修改後的敘述重寫"
+  },
+  "candidate_id": "c140"
+ },
+ {
+  "id": "q084",
+  "statement": "劍龍的腦容量只有核桃大小",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "劍龍身長可達 9 公尺左右，腦卻只有核桃到李子大小，和身體比起來非常小，劍龍是很好的罵人用詞（？）。",
+  "source_label": "Natural History Museum、American Museum of Natural History",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Stegosaurus",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html"
+   },
+   {
+    "label": "American Museum of Natural History",
+    "title": "American Museum of Natural History, OLogy: Stegosaurus stenops",
+    "url": "https://www.amnh.org/explore/ology/ology-cards/017-stegosaurus-stenops"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_stegosaurus",
+   "source_excerpt": "劍龍的腦只有核桃到李子大小。",
+   "draft": null,
+   "attempts": [],
+   "reviews": [],
+   "human_edit": "人工新增"
+  },
+  "candidate_id": "n01"
+ },
+ {
+  "id": "q085",
+  "statement": "暴龍可能不會大吼",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "研究認為暴龍可能不會像電影裡那樣張大嘴吼叫，而是像鴕鳥、鱷魚一樣閉著嘴，從喉嚨發出低沉的聲音，一點都不帥。",
+  "source_label": "University of Texas at Austin、Carnegie Museum of Natural History",
+  "sources": [
+   {
+    "label": "University of Texas at Austin",
+    "title": "University of Texas at Austin (2016). Bird research suggests calling dinosaurs may have been tight-lipped",
+    "url": "https://www.jsg.utexas.edu/news/2016/07/bird-research-suggests-calling-dinosaurs-may-have-been-tight-lipped/"
+   },
+   {
+    "label": "Carnegie Museum of Natural History",
+    "title": "Carnegie Museum of Natural History: What did dinosaurs sound like? A brief foray into paleoacoustics in science and film",
+    "url": "https://carnegiemnh.org/what-did-dinosaurs-sound-like-paleoacoustics"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_tyrannosaurus",
+   "source_excerpt": "暴龍可能不會像電影裡那樣張大嘴吼叫，而是像鴕鳥、鱷魚一樣閉著嘴，從喉嚨發出低沉的聲音。",
+   "draft": null,
+   "attempts": [],
+   "reviews": [],
+   "human_edit": "人工新增"
+  },
+  "candidate_id": "n02"
+ },
+ {
+  "id": "q086",
+  "statement": "雷龍跟腕龍是同一種恐龍",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "雷龍和腕龍是不同的恐龍。發現腕龍的 Riggs 一開始以為挖到的是雷龍，1903 年才把牠命名為腕龍。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Brachiosaurus",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_brachiosaurus",
+   "source_excerpt": "Riggs 一開始以為挖到的是雷龍，1903 年才命名為腕龍。",
+   "draft": null,
+   "attempts": [],
+   "reviews": [],
+   "human_edit": "人工新增"
+  },
+  "candidate_id": "n03"
+ },
+ {
+  "id": "q087",
+  "statement": "暴龍的平均體溫跟人類差不多",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "2026 年科學家分析暴龍牙齒琺瑯質的同位素，測出暴龍的體溫約 36°C，和人類差不多；現代的冷血爬行動物約 28–30°C。",
+  "source_label": "UCLA Newsroom、PBS NewsHour / Associated Press",
+  "sources": [
+   {
+    "label": "UCLA Newsroom",
+    "title": "UCLA Newsroom (2026). Scientists finally know the body temperature of the Tyrannosaurus rex",
+    "url": "https://newsroom.ucla.edu/releases/scientists-finally-know-the-body-temperature-of-the-tyrannosaurus-rex"
+   },
+   {
+    "label": "PBS NewsHour / Associated Press",
+    "title": "PBS NewsHour / Associated Press (2026). T. rex had a body temperature similar to our own, study finds",
+    "url": "https://pbs.org/newshour/science/t-rex-had-a-body-temperature-similar-to-our-own-study-finds"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_tyrannosaurus",
+   "source_excerpt": "2026 年科學家分析暴龍牙齒琺瑯質的同位素，測出暴龍的體溫約 36°C，和人類差不多；現代的冷血爬行動物約 28–30°C。",
+   "draft": null,
+   "attempts": [],
+   "reviews": [],
+   "human_edit": "人工新增"
+  },
+  "candidate_id": "n04"
+ },
+ {
+  "id": "q088",
+  "statement": "三角龍可能跟矮暴龍打過架。",
+  "answer": true,
+  "difficulty": "專家",
+  "explanation": "2006 年在美國蒙大拿州出土的「決鬥恐龍」化石，一隻三角龍和一隻矮暴龍的骨架纏在一起，兩隻都有嚴重的傷，研究者認為可能是一次掠食者和獵物的交手。",
+  "source_label": "Scientific American、North Carolina State University News、Office of the Governor of North Carolina",
+  "sources": [
+   {
+    "label": "Scientific American",
+    "title": "Scientific American (2025). 'Dueling Dinosaurs' fossil solves the mystery of a 'mini T. rex'",
+    "url": "https://www.scientificamerican.com/article/nanotyrannus-isnt-a-juvenile-t-rex-its-a-separate-dinosaur/"
+   },
+   {
+    "label": "North Carolina State University News",
+    "title": "North Carolina State University News (2025). Nanotyrannus confirmed: Dueling Dinosaurs fossil rewrites the story of T. rex",
+    "url": "https://news.ncsu.edu/?p=1530950"
+   },
+   {
+    "label": "Office of the Governor of North Carolina",
+    "title": "Office of the Governor of North Carolina (2025). Governor Josh Stein, North Carolina Museum of Natural Sciences, and NC State University announce groundbreaking dinosaur discovery",
+    "url": "https://governor.nc.gov/news/press-releases/2025/10/30/governor-josh-stein-north-carolina-museum-natural-sciences-and-nc-state-university-announce"
+   }
+  ],
+  "generation_log": {
+   "source_doc_id": "doc_triceratops",
+   "source_excerpt": "「決鬥恐龍」化石在 2006 年於美國蒙大拿州出土：一隻三角龍和一隻矮暴龍的骨架纏在一起，兩隻都有嚴重的傷，研究者認為可能是一次掠食者和獵物的交手。",
+   "draft": null,
+   "attempts": [],
+   "reviews": [],
+   "human_edit": "人工新增"
+  },
+  "candidate_id": "n05"
+ },
+ {
+  "id": "q089",
+  "statement": "始祖鳥是幾乎所有現代鳥類的祖先",
+  "answer": false,
+  "difficulty": "專家",
+  "explanation": "始祖鳥是已知最原始的鳥類之一，但牠不被認為是現代鳥類的共同祖先。所有現生鳥類的共同祖先，大約生活在 1 億到 8500 萬年前的晚白堊世。",
+  "source_label": "Australian Museum、Natural History Museum",
+  "sources": [
+   {
+    "label": "Australian Museum",
+    "title": "Australian Museum: The living dinosaurs",
+    "url": "https://australian.museum/learn/dinosaurs/the-living-dinosaurs/"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: What were the first birds like?",
+    "url": "https://www.nhm.ac.uk/discover/what-were-the-first-birds-like.html"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  },
+  "candidate_id": null
+ },
+ {
+  "id": "q090",
+  "statement": "暴龍和劍龍曾經生活在同一個時代。",
+  "answer": false,
+  "difficulty": "進階",
+  "explanation": "劍龍生活在侏羅紀，暴龍生活在白堊紀末。牠們之間相隔的時間，比暴龍和人類之間還要久。",
+  "source_label": "U.S. Geological Survey",
+  "sources": [
+   {
+    "label": "U.S. Geological Survey",
+    "title": "U.S. Geological Survey: Did all the dinosaurs live together?",
+    "url": "https://pubs.usgs.gov/gip/dinosaurs/together.html"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  },
+  "candidate_id": null
+ },
+ {
+  "id": "q091",
+  "statement": "三角龍和暴龍生活在同一個時代、同一個地區。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "三角龍和暴龍都生活在約 6600–6800 萬年前的北美洲，兩者的化石都出自美國蒙大拿州和南、北達科他州一帶的地獄溪組地層，是真正的鄰居。",
+  "source_label": "Science Museum of Minnesota、Denver Museum of Nature & Science",
+  "sources": [
+   {
+    "label": "Science Museum of Minnesota",
+    "title": "Science Museum of Minnesota: Triceratops",
+    "url": "https://new.smm.org/dino-days/battle/triceratops"
+   },
+   {
+    "label": "Denver Museum of Nature & Science",
+    "title": "Denver Museum of Nature & Science (2026). When Triceratops dreams come true",
+    "url": "https://dmns.org/catalyst/spring-2026/when-triceratops-dreams-come-true/"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  },
+  "candidate_id": null
+ },
+ {
+  "id": "q092",
+  "statement": "鳥類是現在還活著的恐龍。",
+  "answer": true,
+  "difficulty": "入門",
+  "explanation": "鳥類是從恐龍演化來的，而且本身就是恐龍的一支，白堊紀末滅絕的只有非鳥類恐龍。",
+  "source_label": "Australian Museum、Natural History Museum",
+  "sources": [
+   {
+    "label": "Australian Museum",
+    "title": "Australian Museum: The living dinosaurs",
+    "url": "https://australian.museum/learn/dinosaurs/the-living-dinosaurs/"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Osterloff, E. Natural History Museum: How an asteroid ended the age of the dinosaurs",
+    "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  },
+  "candidate_id": null
+ },
+ {
+  "id": "q093",
+  "statement": "菊石在最後一次大滅絕中跟恐龍一起消失了。",
+  "answer": true,
+  "difficulty": "進階",
+  "explanation": "菊石從泥盆紀一路活到白堊紀末，在同一次大滅絕中和非鳥類恐龍一起幾乎全部消失。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: What is an ammonite?",
+    "url": "https://nhm.ac.uk/discover/what-is-an-ammonite.html"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  },
+  "candidate_id": null
+ },
+ {
+  "id": "q094",
+  "statement": "研究恐龍的其實不是考古學家。",
+  "answer": true,
+  "difficulty": "入門",
+  "explanation": "研究恐龍的是古生物學家，他們研究化石，了解人類以外的古代生物；考古學家研究的是古代人類留下的器物和建築。",
+  "source_label": "Earth@Home、National Park Service, Dinosaur National Monument",
+  "sources": [
+   {
+    "label": "Earth@Home",
+    "title": "Earth@Home: Paleontology vs archaeology: What is the difference?",
+    "url": "https://earthathome.org/quick-faqs/paleontology-vs-archaeology/"
+   },
+   {
+    "label": "National Park Service, Dinosaur National Monument",
+    "title": "National Park Service, Dinosaur National Monument: Paleontology",
+    "url": "https://www.nps.gov/dino/learn/nature/paleontology.htm"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  },
+  "candidate_id": null
+ }
+]
