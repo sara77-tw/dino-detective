@@ -25,8 +25,15 @@
    "states": [
     "New York"
    ],
-   "formations": [],
-   "keywords": []
+   "formations": [
+    "Rochester",
+    "Lockport"
+   ],
+   "keywords": [
+    "Middleport",
+    "Lockport",
+    "Rochester"
+   ]
   },
   {
    "cc": "US",
@@ -752,6 +759,279 @@
    "keywords": [
     "Vega"
    ]
+  }
+ ],
+ "anomalocaris": [
+  {
+   "cc": "CA",
+   "states": [
+    "British Columbia"
+   ],
+   "formations": [
+    "Burgess",
+    "Stephen"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "AU",
+   "states": [
+    "South Australia"
+   ],
+   "formations": [
+    "Emu Bay"
+   ],
+   "keywords": [
+    "Kangaroo"
+   ]
+  },
+  {
+   "cc": "CN",
+   "states": [
+    "Yunnan"
+   ],
+   "formations": [
+    "Yuanshan",
+    "Maotianshan",
+    "Chiungchussu",
+    "Qiongzhusi"
+   ],
+   "keywords": [
+    "Chengjiang"
+   ]
+  }
+ ],
+ "hallucigenia": [
+  {
+   "cc": "CA",
+   "states": [
+    "British Columbia"
+   ],
+   "formations": [
+    "Burgess",
+    "Stephen"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "CN",
+   "states": [
+    "Yunnan"
+   ],
+   "formations": [
+    "Yuanshan",
+    "Maotianshan",
+    "Qiongzhusi"
+   ],
+   "keywords": [
+    "Chengjiang"
+   ]
+  }
+ ],
+ "haikouichthys": [
+  {
+   "cc": "CN",
+   "states": [
+    "Yunnan"
+   ],
+   "formations": [
+    "Yuanshan",
+    "Qiongzhusi",
+    "Chiungchussu"
+   ],
+   "keywords": [
+    "Haikou",
+    "Ercai"
+   ]
+  }
+ ],
+ "mesosaurus": [
+  {
+   "cc": "ZA",
+   "states": [],
+   "formations": [
+    "Whitehill"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "BR",
+   "states": [],
+   "formations": [
+    "Irati"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "UY",
+   "states": [],
+   "formations": [
+    "Mangrullo"
+   ],
+   "keywords": []
+  }
+ ],
+ "glossopteris": [
+  {
+   "cc": "IN",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "ZA",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "AU",
+   "states": [
+    "New South Wales"
+   ],
+   "formations": [
+    "Illawarra"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "AA,AQ",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  }
+ ],
+ "dunkleosteus": [
+  {
+   "cc": "US",
+   "states": [
+    "Ohio"
+   ],
+   "formations": [
+    "Cleveland",
+    "Ohio Shale"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Tennessee"
+   ],
+   "formations": [
+    "Chattanooga"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "MA",
+   "states": [],
+   "formations": [],
+   "keywords": []
+  }
+ ],
+ "lystrosaurus": [
+  {
+   "cc": "ZA",
+   "states": [],
+   "formations": [
+    "Balfour",
+    "Katberg"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "IN",
+   "states": [],
+   "formations": [
+    "Panchet"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "CN",
+   "states": [
+    "Xinjiang"
+   ],
+   "formations": [
+    "Jiucaiyuan"
+   ],
+   "keywords": []
+  },
+  {
+   "cc": "AA,AQ",
+   "states": [],
+   "formations": [
+    "Fremouw"
+   ],
+   "keywords": []
+  }
+ ],
+ "coelophysis": [
+  {
+   "cc": "US",
+   "states": [
+    "New Mexico"
+   ],
+   "formations": [
+    "Chinle"
+   ],
+   "keywords": [
+    "Ghost Ranch",
+    "Whitaker"
+   ]
+  }
+ ],
+ "pakicetus": [
+  {
+   "cc": "PK",
+   "states": [],
+   "formations": [
+    "Kuldana"
+   ],
+   "keywords": []
+  }
+ ],
+ "darwinius": [
+  {
+   "cc": "DE",
+   "states": [],
+   "formations": [
+    "Messel"
+   ],
+   "keywords": [
+    "Messel"
+   ]
+  }
+ ],
+ "basilosaurus": [
+  {
+   "cc": "EG",
+   "states": [],
+   "formations": [
+    "Gehannam",
+    "Birket Qarun"
+   ],
+   "keywords": [
+    "Hitan",
+    "Wadi"
+   ]
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Alabama"
+   ],
+   "formations": [],
+   "keywords": []
+  },
+  {
+   "cc": "US",
+   "states": [
+    "Louisiana"
+   ],
+   "formations": [],
+   "keywords": []
   }
  ]
 }

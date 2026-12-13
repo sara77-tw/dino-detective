@@ -1,0 +1,51 @@
+{
+  "cambrian": [
+    {"name": "岡瓦納大陸", "anchor": [5, 20]},
+    {"name": "勞倫大陸", "anchor": [45, -100]},
+    {"name": "波羅的大陸", "anchor": [62, 25]},
+    {"name": "西伯利亞大陸", "anchor": [65, 105], "alternates": [[70, 110], [60, 120], [62, 130]]}
+  ],
+  "paleozoic": [
+    {"name": "岡瓦納大陸", "anchor": [5, 20]},
+    {"name": "勞俄大陸", "anchor": [45, -100]},
+    {"name": "西伯利亞", "anchor": [65, 105]},
+    {"name": "華北", "anchor": [38, 112]},
+    {"name": "華南", "anchor": [27, 110]}
+  ],
+  "triassic": [
+    {"name": "盤古大陸", "anchor": [5, 20]}
+  ],
+  "jurassic": [
+    {"name": "勞亞大陸", "anchor": [55, 60]},
+    {"name": "岡瓦納大陸", "anchor": [5, 20]}
+  ],
+  "cretaceous": [
+    {"name": "北美洲", "anchor": [45, -100]},
+    {"name": "南美洲", "anchor": [-12, -58]},
+    {"name": "非洲", "anchor": [5, 20]},
+    {"name": "歐洲", "anchor": [50, 15]},
+    {"name": "亞洲", "anchor": [50, 95]},
+    {"name": "印度", "anchor": [22, 78]},
+    {"name": "澳洲", "anchor": [-25, 134]},
+    {"name": "南極洲", "anchor": [-80, 30]}
+  ],
+  "cenozoic": [
+    {"name": "北美洲", "anchor": [45, -100]},
+    {"name": "南美洲", "anchor": [-12, -58]},
+    {"name": "非洲", "anchor": [5, 20]},
+    {"name": "歐洲", "anchor": [50, 15]},
+    {"name": "亞洲", "anchor": [50, 95]},
+    {"name": "印度", "anchor": [22, 78]},
+    {"name": "澳洲", "anchor": [-25, 134]},
+    {"name": "南極洲", "anchor": [-80, 30]}
+  ],
+  "present": [
+    {"name": "北美洲", "anchor": [45, -100]},
+    {"name": "南美洲", "anchor": [-12, -58]},
+    {"name": "非洲", "anchor": [5, 20]},
+    {"name": "歐洲", "anchor": [50, 15]},
+    {"name": "亞洲", "anchor": [50, 95]},
+    {"name": "大洋洲", "anchor": [-25, 134]},
+    {"name": "南極洲", "anchor": [-80, 30]}
+  ]
+}

@@ -1,9 +1,9 @@
 [
-  {"id": "cambrian",   "label": "寒武紀",   "map_mya": 520, "eras": ["cambrian"]},
-  {"id": "paleozoic",  "label": "古生代",   "map_mya": 300, "eras": ["ordovician", "silurian", "devonian", "carboniferous", "permian"]},
-  {"id": "triassic",   "label": "三疊紀",   "map_mya": 220, "eras": ["triassic"]},
-  {"id": "jurassic",   "label": "侏羅紀",   "map_mya": 150, "eras": ["jurassic"]},
-  {"id": "cretaceous", "label": "白堊紀",   "map_mya": 70,  "eras": ["cretaceous"]},
-  {"id": "cenozoic",   "label": "新生代",   "map_mya": 50,  "eras": ["paleogene", "neogene", "quaternary"]},
-  {"id": "present",    "label": "現代",     "map_mya": 0,   "eras": []}
+  {"id": "cambrian", "label": "寒武紀", "map_mya": 520, "eras": ["cambrian"], "continents": "主要陸塊：岡瓦納大陸、勞倫大陸、波羅的大陸、西伯利亞大陸，彼此分散在海洋中"},
+  {"id": "paleozoic", "label": "古生代", "map_mya": 300, "eras": ["ordovician", "silurian", "devonian", "carboniferous", "permian"], "continents": "主要陸塊：岡瓦納大陸和勞俄大陸相撞，盤古大陸正在形成；西伯利亞、華北、華南仍是分開的陸塊"},
+  {"id": "triassic", "label": "三疊紀", "map_mya": 220, "eras": ["triassic"], "continents": "主要陸塊：盤古大陸，幾乎所有陸地連成一片，四周是泛大洋，東側有特提斯洋"},
+  {"id": "jurassic", "label": "侏羅紀", "map_mya": 150, "eras": ["jurassic"], "continents": "主要陸塊：盤古大陸分裂成北方的勞亞大陸和南方的岡瓦納大陸，中間隔著特提斯洋"},
+  {"id": "cretaceous", "label": "白堊紀", "map_mya": 70, "eras": ["cretaceous"], "continents": "主要陸塊：岡瓦納大陸繼續分裂，南美洲和非洲之間的南大西洋已經打開，印度正往北漂移"},
+  {"id": "cenozoic", "label": "新生代", "map_mya": 50, "eras": ["paleogene", "neogene", "quaternary"], "continents": "主要陸塊：各大陸接近今天的樣子，印度開始和亞洲碰撞，澳洲正和南極洲分開"},
+  {"id": "present", "label": "現代", "map_mya": 0, "eras": [], "continents": "主要陸塊：亞洲、非洲、北美洲、南美洲、南極洲、歐洲、大洋洲"}
 ]

@@ -1,0 +1,1673 @@
+[
+ {
+  "species": "trilobite",
+  "index": 0,
+  "label": "加拿大 英屬哥倫比亞省 伯吉斯頁岩",
+  "collection_no": 84428,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "121959",
+   "84428",
+   "84426",
+   "122094",
+   "84424",
+   "84427",
+   "84425",
+   "84418"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 1,
+  "label": "加拿大 魁北克省安蒂科斯蒂島",
+  "collection_no": 184641,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "184641",
+   "184996",
+   "187769",
+   "186053",
+   "184999",
+   "186065",
+   "185534",
+   "186082"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 2,
+  "label": "美國 紐約州",
+  "collection_no": "24941",
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "541",
+   "12936",
+   "24941",
+   "26854",
+   "13052",
+   "12932",
+   "12934",
+   "13050"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 3,
+  "label": "美國 俄亥俄州",
+  "collection_no": 383,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "383",
+   "390",
+   "385",
+   "384",
+   "388",
+   "393",
+   "386",
+   "387"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 4,
+  "label": "美國 奧克拉荷馬州",
+  "collection_no": 3103,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "23892",
+   "26826",
+   "3104",
+   "3103",
+   "9618",
+   "221069",
+   "528",
+   "106613"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 5,
+  "label": "美國 猶他州",
+  "collection_no": 216,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "69261",
+   "230681",
+   "230679",
+   "74910",
+   "230682",
+   "63846",
+   "228309",
+   "216"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 6,
+  "label": "美國 加州",
+  "collection_no": 219695,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "202",
+   "104639",
+   "191414",
+   "219695",
+   "226840",
+   "10619",
+   "10613",
+   "201"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 7,
+  "label": "美國 新墨西哥州",
+  "collection_no": 64752,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "64752",
+   "64758",
+   "64753",
+   "64760",
+   "64759",
+   "203900",
+   "64755",
+   "203894"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 8,
+  "label": "玻利維亞 拉巴斯一帶",
+  "collection_no": 37055,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "37055",
+   "36133",
+   "37054",
+   "37052",
+   "37056",
+   "37051",
+   "281569"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 9,
+  "label": "英國 達德利",
+  "collection_no": 79893,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "79893",
+   "165514",
+   "132472",
+   "165728",
+   "208120",
+   "165043",
+   "208121",
+   "181539"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 10,
+  "label": "葡萄牙 瓦隆戈組",
+  "collection_no": 20957,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "20958",
+   "20957",
+   "20874",
+   "20932",
+   "20956",
+   "21012",
+   "193320",
+   "276231"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 11,
+  "label": "捷克 伊恩采組",
+  "collection_no": 73529,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "67708",
+   "67775",
+   "73529",
+   "67738",
+   "67709",
+   "73537",
+   "76452",
+   "76453"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 12,
+  "label": "俄羅斯 沃爾霍夫河",
+  "collection_no": 235818,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "235818",
+   "66936",
+   "169213",
+   "37830",
+   "279093",
+   "279096",
+   "57022",
+   "206163"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 13,
+  "label": "俄羅斯 西伯利亞（勒拿河、阿納巴爾河）",
+  "collection_no": 232892,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "9222",
+   "179712",
+   "232892",
+   "9224",
+   "56855",
+   "9226",
+   "9228",
+   "10100"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 14,
+  "label": "比利時",
+  "collection_no": 223279,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "223279",
+   "205311",
+   "37127",
+   "280749",
+   "192762",
+   "280750",
+   "229333",
+   "37122"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 15,
+  "label": "中國 澄江生物群",
+  "collection_no": 86933,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "86930",
+   "86933",
+   "127676",
+   "86846",
+   "68083",
+   "128439",
+   "86845",
+   "132328"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 16,
+  "label": "哈薩克",
+  "collection_no": 118054,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "118054",
+   "9963",
+   "9970",
+   "118305",
+   "118333",
+   "118348",
+   "9973",
+   "118235"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 17,
+  "label": "摩洛哥",
+  "collection_no": 208204,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "27062",
+   "142430",
+   "136452",
+   "27061",
+   "27114",
+   "208204",
+   "27068",
+   "27042"
+  ]
+ },
+ {
+  "species": "trilobite",
+  "index": 18,
+  "label": "澳洲 袋鼠島 鴯鶓灣頁岩",
+  "collection_no": 233954,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "233954",
+   "187498",
+   "239219",
+   "67981",
+   "281989",
+   "67983",
+   "225165",
+   "233877"
+  ]
+ },
+ {
+  "species": "dimetrodon",
+  "index": 0,
+  "label": "美國 德州 二疊紀紅層",
+  "collection_no": 28267,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "28256",
+   "28267",
+   "28275",
+   "108766",
+   "28142",
+   "11165",
+   "12976",
+   "13080"
+  ]
+ },
+ {
+  "species": "dimetrodon",
+  "index": 1,
+  "label": "德國 布羅馬克採石場",
+  "collection_no": 80112,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "80112"
+  ]
+ },
+ {
+  "species": "eoraptor",
+  "index": 0,
+  "label": "阿根廷",
+  "collection_no": 24877,
+  "type_locality": true,
+  "type_locality_src": [
+   "s15"
+  ],
+  "candidates": [
+   "24877"
+  ]
+ },
+ {
+  "species": "plateosaurus",
+  "index": 0,
+  "label": "德國 巴登-符騰堡（特羅辛根）",
+  "collection_no": 22683,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "22683",
+   "22682",
+   "105831",
+   "47785",
+   "47800",
+   "48687",
+   "48689",
+   "48690"
+  ]
+ },
+ {
+  "species": "plateosaurus",
+  "index": 1,
+  "label": "瑞士",
+  "collection_no": 22680,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "22680",
+   "47806",
+   "227790"
+  ]
+ },
+ {
+  "species": "plateosaurus",
+  "index": 2,
+  "label": "法國",
+  "collection_no": 25836,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "25836",
+   "36106",
+   "48639",
+   "48643",
+   "139922",
+   "140023"
+  ]
+ },
+ {
+  "species": "plesiosaurus",
+  "index": 0,
+  "label": "英國 多塞特郡萊姆里吉斯一帶",
+  "collection_no": 139854,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "118938",
+   "97907",
+   "118472",
+   "118478",
+   "138246",
+   "138247",
+   "139854",
+   "139861"
+  ]
+ },
+ {
+  "species": "dilophosaurus",
+  "index": 0,
+  "label": "美國 亞利桑那州北部（納瓦荷族保留區） 凱恩塔組",
+  "collection_no": "137287",
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "13409",
+   "13410",
+   "35250",
+   "51896",
+   "98597",
+   "137287",
+   "214347",
+   "214348"
+  ]
+ },
+ {
+  "species": "allosaurus",
+  "index": 0,
+  "label": "美國 科羅拉多州（加登公園） 莫里遜組",
+  "collection_no": 28366,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "28366",
+   "39377",
+   "48160",
+   "48171",
+   "48172",
+   "11611",
+   "13341",
+   "25141"
+  ]
+ },
+ {
+  "species": "allosaurus",
+  "index": 1,
+  "label": "美國 猶他州（克利夫蘭-洛伊德恐龍採石場、恐龍國家紀念區） 莫里遜組",
+  "collection_no": 46439,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "21852",
+   "46439",
+   "22711",
+   "47196",
+   "49595",
+   "49614",
+   "49626",
+   "57913"
+  ]
+ },
+ {
+  "species": "allosaurus",
+  "index": 2,
+  "label": "美國 奧克拉荷馬州（肯頓） 莫里遜組",
+  "collection_no": 49338,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "49338",
+   "49596"
+  ]
+ },
+ {
+  "species": "allosaurus",
+  "index": 3,
+  "label": "美國 懷俄明州（豪牧場） 莫里遜組",
+  "collection_no": 46460,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "46460",
+   "46462",
+   "46465",
+   "46469",
+   "13214",
+   "22648",
+   "39337",
+   "39370"
+  ]
+ },
+ {
+  "species": "allosaurus",
+  "index": 4,
+  "label": "葡萄牙 阿爾科巴薩組",
+  "collection_no": 24563,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "24563",
+   "38680",
+   "138442"
+  ]
+ },
+ {
+  "species": "allosaurus",
+  "index": 5,
+  "label": "葡萄牙 洛里尼揚組",
+  "collection_no": 38680,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "38680",
+   "138442",
+   "24563"
+  ]
+ },
+ {
+  "species": "allosaurus",
+  "index": 6,
+  "label": "葡萄牙 邦巴拉爾組",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "24563",
+   "38680",
+   "138442"
+  ]
+ },
+ {
+  "species": "stegosaurus",
+  "index": 0,
+  "label": "美國 懷俄明州（紅峽谷牧場）",
+  "collection_no": 62561,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "62561",
+   "39253",
+   "13214",
+   "13352",
+   "22648",
+   "22678",
+   "39340",
+   "39342"
+  ]
+ },
+ {
+  "species": "stegosaurus",
+  "index": 1,
+  "label": "美國 科羅拉多州",
+  "collection_no": "28366",
+  "type_locality": true,
+  "type_locality_src": [
+   "s18"
+  ],
+  "candidates": [
+   "28366",
+   "231620",
+   "25141",
+   "28382",
+   "38883",
+   "45975",
+   "48129",
+   "48160"
+  ]
+ },
+ {
+  "species": "stegosaurus",
+  "index": 2,
+  "label": "美國 猶他州（克利夫蘭-洛伊德恐龍採石場）",
+  "collection_no": 46439,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "46439",
+   "21852",
+   "22711",
+   "49626",
+   "57913",
+   "58514",
+   "58515",
+   "58516"
+  ]
+ },
+ {
+  "species": "stegosaurus",
+  "index": 3,
+  "label": "葡萄牙 巴塔利亞附近",
+  "collection_no": 73610,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "73610",
+   "91397"
+  ]
+ },
+ {
+  "species": "brachiosaurus",
+  "index": 0,
+  "label": "美國 科羅拉多州（大章克申附近的 Riggs Hill） 莫里遜組",
+  "collection_no": 56683,
+  "type_locality": true,
+  "type_locality_src": [
+   "s2"
+  ],
+  "candidates": [
+   "56683",
+   "28366",
+   "45975",
+   "49623",
+   "56684",
+   "71476",
+   "231620"
+  ]
+ },
+ {
+  "species": "archaeopteryx",
+  "index": 0,
+  "label": "德國 巴伐利亞（索倫霍芬附近）",
+  "collection_no": 53036,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "119238",
+   "53034",
+   "53036",
+   "53037",
+   "53038",
+   "53039",
+   "55995",
+   "132062"
+  ]
+ },
+ {
+  "species": "archaeopteryx",
+  "index": 1,
+  "label": "德國 巴伐利亞（艾希施泰特）",
+  "collection_no": 53034,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "53034",
+   "53039",
+   "53036",
+   "53037",
+   "53038",
+   "55995",
+   "119238",
+   "132062"
+  ]
+ },
+ {
+  "species": "archaeopteryx",
+  "index": 2,
+  "label": "德國 巴伐利亞（沙姆豪普滕） 潘滕組",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "53034",
+   "53036",
+   "53037",
+   "53038",
+   "53039",
+   "55995",
+   "119238",
+   "132062"
+  ]
+ },
+ {
+  "species": "sinosauropteryx",
+  "index": 0,
+  "label": "中國 遼寧北票 義縣組",
+  "collection_no": 50469,
+  "type_locality": true,
+  "type_locality_src": [
+   "s12"
+  ],
+  "candidates": [
+   "13937",
+   "50469",
+   "50470",
+   "278643"
+  ]
+ },
+ {
+  "species": "sinosauropteryx",
+  "index": 1,
+  "label": "中國 遼寧凌源大王杖子 義縣組",
+  "collection_no": 278643,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "13937",
+   "278643",
+   "50469",
+   "50470"
+  ]
+ },
+ {
+  "species": "spinosaurus",
+  "index": 0,
+  "label": "埃及 拜哈里耶綠洲",
+  "collection_no": 25127,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "51751",
+   "25127",
+   "49330",
+   "51748",
+   "54083",
+   "97761"
+  ]
+ },
+ {
+  "species": "spinosaurus",
+  "index": 1,
+  "label": "摩洛哥 Kem Kem 層",
+  "collection_no": 205828,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "123828",
+   "25325",
+   "229406",
+   "115155",
+   "205828",
+   "52887",
+   "58519",
+   "60002"
+  ]
+ },
+ {
+  "species": "spinosaurus",
+  "index": 2,
+  "label": "尼日 Jenguebi",
+  "collection_no": 278624,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "278624",
+   "278625",
+   "58577",
+   "228906"
+  ]
+ },
+ {
+  "species": "pteranodon",
+  "index": 0,
+  "label": "美國 堪薩斯州 Smoky Hill 白堊層",
+  "collection_no": 93217,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "93217",
+   "93220",
+   "93225",
+   "93387",
+   "84697",
+   "84698",
+   "85284",
+   "93218"
+  ]
+ },
+ {
+  "species": "pteranodon",
+  "index": 1,
+  "label": "美國 堪薩斯州、南達科他州、懷俄明州 Pierre 頁岩",
+  "collection_no": 94635,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "94635",
+   "94636",
+   "94637",
+   "94638",
+   "94639",
+   "94641",
+   "94643",
+   "94644"
+  ]
+ },
+ {
+  "species": "velociraptor",
+  "index": 0,
+  "label": "蒙古 戈壁沙漠",
+  "collection_no": 46152,
+  "type_locality": true,
+  "type_locality_src": [
+   "s15"
+  ],
+  "candidates": [
+   "37184",
+   "51033",
+   "22685",
+   "46152",
+   "55256",
+   "62927",
+   "62928",
+   "68524"
+  ]
+ },
+ {
+  "species": "velociraptor",
+  "index": 1,
+  "label": "中國",
+  "collection_no": 83719,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "83719",
+   "50729",
+   "71840"
+  ]
+ },
+ {
+  "species": "mosasaurus",
+  "index": 0,
+  "label": "荷蘭 馬斯垂克（聖彼得山）",
+  "collection_no": 138726,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "138726",
+   "48876",
+   "32159",
+   "67133"
+  ]
+ },
+ {
+  "species": "mosasaurus",
+  "index": 1,
+  "label": "比利時",
+  "collection_no": 82892,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "32147",
+   "51518",
+   "51521",
+   "82892"
+  ]
+ },
+ {
+  "species": "mosasaurus",
+  "index": 2,
+  "label": "美國 阿拉巴馬州 Demopolis 白堊層、Ripley 組、Prairie Bluff 白堊層",
+  "collection_no": 207338,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "207338"
+  ]
+ },
+ {
+  "species": "mosasaurus",
+  "index": 3,
+  "label": "美國 南達科他州、密蘇里州、紐澤西州",
+  "collection_no": 26818,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "26819",
+   "48570",
+   "26818",
+   "57916",
+   "78124",
+   "88034",
+   "221052",
+   "32181"
+  ]
+ },
+ {
+  "species": "mosasaurus",
+  "index": 4,
+  "label": "義大利 北部 Argille Varicolori 組",
+  "collection_no": 155565,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "155565",
+   "156035",
+   "156037"
+  ]
+ },
+ {
+  "species": "mosasaurus",
+  "index": 5,
+  "label": "摩洛哥",
+  "collection_no": 123268,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "123268",
+   "99159",
+   "99627"
+  ]
+ },
+ {
+  "species": "mosasaurus",
+  "index": 6,
+  "label": "南極洲 西摩島",
+  "collection_no": 215568,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "215568",
+   "214539"
+  ]
+ },
+ {
+  "species": "pachycephalosaurus",
+  "index": 0,
+  "label": "美國 蒙大拿州 地獄溪組",
+  "collection_no": 48845,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "12977",
+   "14550",
+   "14616",
+   "47626",
+   "47627",
+   "48844",
+   "48845",
+   "48846"
+  ]
+ },
+ {
+  "species": "pachycephalosaurus",
+  "index": 1,
+  "label": "美國 南達科他州 地獄溪組",
+  "collection_no": 58813,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "224484",
+   "58813",
+   "47628"
+  ]
+ },
+ {
+  "species": "pachycephalosaurus",
+  "index": 2,
+  "label": "美國 懷俄明州 蘭斯組",
+  "collection_no": 64644,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "14585",
+   "26760",
+   "52106",
+   "64644",
+   "64645",
+   "72145",
+   "14542",
+   "14544"
+  ]
+ },
+ {
+  "species": "pachycephalosaurus",
+  "index": 3,
+  "label": "加拿大 亞伯達省 斯科勒德組",
+  "collection_no": 168404,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "168404",
+   "59222"
+  ]
+ },
+ {
+  "species": "triceratops",
+  "index": 0,
+  "label": "美國 蒙大拿州 地獄溪組",
+  "collection_no": 38544,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "13142",
+   "14516",
+   "14550",
+   "14615",
+   "14616",
+   "14649",
+   "14674",
+   "38544"
+  ]
+ },
+ {
+  "species": "triceratops",
+  "index": 1,
+  "label": "美國 北達科他州 地獄溪組",
+  "collection_no": 24851,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "24851",
+   "45123",
+   "57919",
+   "137710",
+   "137728",
+   "191374",
+   "224667"
+  ]
+ },
+ {
+  "species": "triceratops",
+  "index": 2,
+  "label": "美國 南達科他州 地獄溪組",
+  "collection_no": 224486,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "14537",
+   "74175",
+   "97798",
+   "124934",
+   "192251",
+   "216603",
+   "224484",
+   "224486"
+  ]
+ },
+ {
+  "species": "triceratops",
+  "index": 3,
+  "label": "美國 懷俄明州",
+  "collection_no": 52684,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "52684",
+   "52685",
+   "52686",
+   "14505",
+   "14527",
+   "14538",
+   "14557",
+   "14579"
+  ]
+ },
+ {
+  "species": "triceratops",
+  "index": 4,
+  "label": "加拿大",
+  "collection_no": 47127,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "45675",
+   "54105",
+   "14555",
+   "14558",
+   "47127",
+   "47128",
+   "128461",
+   "152399"
+  ]
+ },
+ {
+  "species": "tyrannosaurus",
+  "index": 0,
+  "label": "美國 蒙大拿州 地獄溪組",
+  "collection_no": 48848,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "38544",
+   "60766",
+   "14674",
+   "48847",
+   "48848",
+   "55353",
+   "88990",
+   "157187"
+  ]
+ },
+ {
+  "species": "tyrannosaurus",
+  "index": 1,
+  "label": "美國 南達科他州",
+  "collection_no": 157189,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "14537",
+   "45388",
+   "45389",
+   "45390",
+   "47034",
+   "48193",
+   "74175",
+   "157189"
+  ]
+ },
+ {
+  "species": "tyrannosaurus",
+  "index": 2,
+  "label": "美國 北達科他州 地獄溪組",
+  "collection_no": 14610,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "14610",
+   "45098",
+   "45099",
+   "45102",
+   "45109",
+   "45111",
+   "45112",
+   "45114"
+  ]
+ },
+ {
+  "species": "tyrannosaurus",
+  "index": 3,
+  "label": "美國 懷俄明州",
+  "collection_no": 45878,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "14526",
+   "14538",
+   "14585",
+   "26760",
+   "45878",
+   "52871",
+   "57166",
+   "60172"
+  ]
+ },
+ {
+  "species": "tyrannosaurus",
+  "index": 4,
+  "label": "加拿大 薩斯喀徹溫省",
+  "collection_no": 54105,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "54105",
+   "225845"
+  ]
+ },
+ {
+  "species": "ammonite",
+  "index": 0,
+  "label": "英國 約克郡惠特比、薩默塞特郡凱恩舍姆",
+  "collection_no": 147873,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "147873",
+   "147880",
+   "147871",
+   "147878",
+   "147879",
+   "147881",
+   "147868",
+   "147876"
+  ]
+ },
+ {
+  "species": "ammonite",
+  "index": 1,
+  "label": "德國 西發利亞（塞彭拉德）",
+  "collection_no": 165369,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "165369",
+   "38646",
+   "38647",
+   "13414",
+   "167935",
+   "62252",
+   "13412",
+   "220483"
+  ]
+ },
+ {
+  "species": "ammonite",
+  "index": 2,
+  "label": "摩洛哥 塔菲拉勒特",
+  "collection_no": 38776,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "38798",
+   "66287",
+   "38770",
+   "38797",
+   "38788",
+   "38765",
+   "38776",
+   "38783"
+  ]
+ },
+ {
+  "species": "ammonite",
+  "index": 3,
+  "label": "馬達加斯加",
+  "collection_no": 86497,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "86497",
+   "98215",
+   "98213",
+   "98264",
+   "234238",
+   "98091",
+   "86503",
+   "98212"
+  ]
+ },
+ {
+  "species": "modern_bird",
+  "index": 0,
+  "label": "南極洲 維加島",
+  "collection_no": 233507,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "233507",
+   "13106",
+   "45325",
+   "131860",
+   "204405",
+   "100410",
+   "100411",
+   "53666"
+  ]
+ },
+ {
+  "species": "anomalocaris",
+  "index": 0,
+  "label": "加拿大 英屬哥倫比亞省 伯吉斯頁岩",
+  "collection_no": 121962,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "215",
+   "121959",
+   "121962",
+   "121963",
+   "121964"
+  ]
+ },
+ {
+  "species": "anomalocaris",
+  "index": 1,
+  "label": "澳洲 袋鼠島 鴯鶓灣頁岩",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "187498"
+  ]
+ },
+ {
+  "species": "anomalocaris",
+  "index": 2,
+  "label": "中國 雲南 澄江生物群",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "86930",
+   "86932",
+   "86933"
+  ]
+ },
+ {
+  "species": "hallucigenia",
+  "index": 0,
+  "label": "加拿大 英屬哥倫比亞省 伯吉斯頁岩",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "84423",
+   "84424",
+   "84425",
+   "84421",
+   "84426",
+   "84427",
+   "84428",
+   "84429"
+  ]
+ },
+ {
+  "species": "hallucigenia",
+  "index": 1,
+  "label": "中國 雲南 澄江生物群",
+  "collection_no": 86929,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "86930",
+   "86933",
+   "68083",
+   "86929",
+   "132330",
+   "194155",
+   "234720",
+   "185938"
+  ]
+ },
+ {
+  "species": "haikouichthys",
+  "index": 0,
+  "label": "中國 雲南昆明海口 筇竹寺組玉案山段（澄江生物群）",
+  "collection_no": 68083,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "68083"
+  ]
+ },
+ {
+  "species": "mesosaurus",
+  "index": 0,
+  "label": "南非 Whitehill 組",
+  "collection_no": 90257,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "89799",
+   "90257",
+   "90311",
+   "90312",
+   "90345"
+  ]
+ },
+ {
+  "species": "mesosaurus",
+  "index": 1,
+  "label": "巴西 Irati 組",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "90190",
+   "90193",
+   "90323",
+   "89839",
+   "90191",
+   "90215",
+   "90339",
+   "90341"
+  ]
+ },
+ {
+  "species": "mesosaurus",
+  "index": 2,
+  "label": "烏拉圭 Mangrullo 組",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "90863",
+   "90865"
+  ]
+ },
+ {
+  "species": "glossopteris",
+  "index": 0,
+  "label": "印度",
+  "collection_no": 30166,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "30166",
+   "30159",
+   "30172",
+   "30145",
+   "30177",
+   "225416",
+   "30170",
+   "224650"
+  ]
+ },
+ {
+  "species": "glossopteris",
+  "index": 1,
+  "label": "南非",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "30892",
+   "30890",
+   "14245",
+   "14336",
+   "14358",
+   "14361",
+   "30891",
+   "119437"
+  ]
+ },
+ {
+  "species": "glossopteris",
+  "index": 2,
+  "label": "澳洲 新南威爾斯州 Illawarra 煤系",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "29427",
+   "29433",
+   "29437",
+   "29443",
+   "29439",
+   "29417",
+   "29450",
+   "29449"
+  ]
+ },
+ {
+  "species": "glossopteris",
+  "index": 3,
+  "label": "南極洲",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "29360",
+   "29352",
+   "29355",
+   "29361",
+   "29351",
+   "29354",
+   "29353",
+   "29359"
+  ]
+ },
+ {
+  "species": "dunkleosteus",
+  "index": 0,
+  "label": "美國 俄亥俄州 Cleveland 頁岩",
+  "collection_no": 181412,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "181412"
+  ]
+ },
+ {
+  "species": "dunkleosteus",
+  "index": 1,
+  "label": "美國 田納西州 Chattanooga 頁岩",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": []
+ },
+ {
+  "species": "dunkleosteus",
+  "index": 2,
+  "label": "摩洛哥 亞特拉斯山脈",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": []
+ },
+ {
+  "species": "lystrosaurus",
+  "index": 0,
+  "label": "南非 卡魯盆地 Balfour 組、Katberg 組",
+  "collection_no": 144320,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "144320",
+   "117183",
+   "80140",
+   "176503",
+   "85948",
+   "98602",
+   "195278",
+   "105718"
+  ]
+ },
+ {
+  "species": "lystrosaurus",
+  "index": 1,
+  "label": "印度 達莫達爾河谷 Panchet 組",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "136563",
+   "136560",
+   "98624",
+   "117187",
+   "117188",
+   "136552",
+   "136553",
+   "136555"
+  ]
+ },
+ {
+  "species": "lystrosaurus",
+  "index": 2,
+  "label": "中國 新疆 韭菜園組",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "143474",
+   "112284",
+   "196534",
+   "224361",
+   "178201",
+   "143481",
+   "143485"
+  ]
+ },
+ {
+  "species": "lystrosaurus",
+  "index": 3,
+  "label": "南極洲 橫貫南極山脈 Fremouw 組",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "27265",
+   "27266",
+   "87414",
+   "87420"
+  ]
+ },
+ {
+  "species": "coelophysis",
+  "index": 0,
+  "label": "美國 新墨西哥州幽靈牧場 Chinle 組（Whitaker 採石場）",
+  "collection_no": 48422,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "48422",
+   "58106",
+   "52498",
+   "54168",
+   "54167",
+   "62311",
+   "54006",
+   "54008"
+  ]
+ },
+ {
+  "species": "pakicetus",
+  "index": 0,
+  "label": "巴基斯坦 伊斯蘭瑪巴德以西 Kuldana 組",
+  "collection_no": 45586,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "45586",
+   "93595",
+   "28978",
+   "45529",
+   "49002"
+  ]
+ },
+ {
+  "species": "darwinius",
+  "index": 0,
+  "label": "德國 黑森邦 梅瑟爾坑",
+  "collection_no": 22701,
+  "type_locality": true,
+  "type_locality_src": [
+   "s3"
+  ],
+  "candidates": [
+   "22701"
+  ]
+ },
+ {
+  "species": "basilosaurus",
+  "index": 0,
+  "label": "埃及 法尤姆 鯨魚谷",
+  "collection_no": 13103,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "13103",
+   "13402",
+   "175726",
+   "13102",
+   "13403",
+   "65974",
+   "74738",
+   "79677"
+  ]
+ },
+ {
+  "species": "basilosaurus",
+  "index": 1,
+  "label": "美國 阿拉巴馬州",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "28983",
+   "28986",
+   "45637",
+   "45638",
+   "76685",
+   "84754",
+   "86948",
+   "86949"
+  ]
+ },
+ {
+  "species": "basilosaurus",
+  "index": 2,
+  "label": "美國 路易斯安那州",
+  "collection_no": null,
+  "type_locality": false,
+  "type_locality_src": [],
+  "candidates": [
+   "32925",
+   "75638"
+  ]
+ }
+]

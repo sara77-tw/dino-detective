@@ -48,8 +48,9 @@ def get_json(url, params=None, retries=3, timeout=300):
 
 
 def map_species():
-    """回傳時間線上以卡片呈現的物種（恐龍地圖標示的對象）。"""
-    return [r for r in load(DB / "species_db.json") if r["usage"]["timeline"]]
+    """回傳恐龍地圖標示的物種：時間線上以卡片呈現的物種，加上地圖限定物種（usage 全部為 false）。"""
+    return [r for r in load(DB / "species_db.json")
+            if r["usage"]["timeline"] or not any(r["usage"].values())]
 
 
 def query_name(rec):
@@ -73,7 +74,7 @@ def map_for_age(age_max, age_min, maps, ranges):
             s, t = ranges[e]
             if s >= mid >= t:
                 own = m["id"]
-            if s >= age_min and age_max >= t:
+            if s > age_min and age_max > t:      # 只在邊界相接的不算橫跨
                 touched.add(m["id"])
     return own, sorted(touched)
 
@@ -116,6 +117,8 @@ def load_dem(age):
             lon = np.linspace(b.left, b.right, w, endpoint=False) + (b.right - b.left) / w / 2
     if lat[0] < lat[-1]:
         z, lat = z[::-1], lat[::-1]
+    if lon[-1] - lon[0] >= 360 - 1e-6:      # 經度 -180 與 180 重複的格線，去掉最後一欄
+        z, lon = z[:, :-1], lon[:-1]
     lon = ((lon + 180) % 360) - 180
     order = np.argsort(lon)
     return z[:, order], lat, lon[order]

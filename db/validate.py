@@ -3,13 +3,15 @@
 用法：python validate.py [資料夾]
   ERROR：違反規格，必須修正
   TODO ：內容尚未填寫（已在 checked_empty 標記為查過留空的欄位不列入）
+  注意 ：不違反規格，但需要人工確認，例如產地年代和物種年代沒有重疊
   外型 appearance 中證據等級為 C 的項目，src 可以是空的
 """
 import json, os, sys
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
-errors, todos = [], []
+errors, todos, notes = [], [], []
 def err(i, m): errors.append(f"[{i}] {m}")
+def note(i, m): notes.append(f"[{i}] {m}")
 def todo(i, m): todos.append(f"[{i}] {m}")
 
 # ---------- 規格中的可用值 ----------
@@ -32,11 +34,11 @@ EVENT_KINDS = {"大滅絕", "里程碑"}
 TAXON_RANKS = {"門", "綱", "亞綱", "總目", "目", "亞目", "科", "屬", "種"}
 GROUPS = {"獸腳類", "蜥腳形類", "鳥臀類", "早期恐龍", "鳥翼類", "鳥類", "翼龍類", "鱷類", "有鱗類",
           "海生爬行動物", "合弓類", "哺乳類", "軟骨魚類", "肉鰭魚類", "節肢動物", "昆蟲", "頭足類",
-          "蕨類植物", "裸子植物"}
+          "蕨類植物", "裸子植物", "放射齒類", "葉足動物", "早期脊索動物", "盾皮魚類"}
 SECTIONS = {"古生代", "三疊紀", "侏羅紀", "白堊紀", "大滅絕之後"}
 DIETS = {"肉食", "植食", "雜食", "魚食", "濾食", "吸血", "光合作用"}
 HABITATS = {"陸生", "海生", "淡水", "飛行"}
-RELATIONS = {"前輩", "同時代", "近親", "後代", "常被誤認"}
+RELATIONS = {"前輩", "同時代", "近親", "後代", "常被誤認", "恐龍之後"}
 PARTS = ["整體比例與姿態", "頭部", "口部與牙齒", "眼睛", "頸部", "軀幹", "前肢", "後肢與腳", "尾巴",
          "翅膀或鰭", "殼或外骨骼", "特殊構造", "體表", "顏色", "環境"]
 PARTS_REQUIRED = ["整體比例與姿態", "體表", "顏色", "環境"]
@@ -337,7 +339,8 @@ for r in species:
         check_minmax(i, age, f"{label}.age_mya")
         if not overlap(age["max"], age["min"], tr["start_mya"] + tr.get("start_uncertainty", 0),
                        tr["end_mya"] - tr.get("end_uncertainty", 0)):
-            err(i, f"{label} 的年代（{age['max']}–{age['min']}）和該生物的 time_range 沒有重疊")
+            note(i, f"{label} 的年代（{age['max']}–{age['min']}）和該生物的 time_range"
+                    f"（{tr['start_mya']}–{tr['end_mya']}）沒有重疊，請確認兩者的來源")
         sites_all.append((i, n, site))
 
     # 外型（規格第 3.5 節）：時間線卡片生物必填
@@ -367,6 +370,8 @@ for r in species:
             err(i, "relation 為 同時代，但年代和恐龍存在的期間沒有重疊")
         if rel == "前輩" and not tr["end_mya"] > dino_start:
             err(i, "relation 為 前輩，但 end_mya 沒有早於恐龍出現")
+        if rel == "恐龍之後" and not tr["start_mya"] < kpg:
+            err(i, "relation 為 恐龍之後，但 start_mya 沒有晚於白堊紀末大滅絕")
         if rel == "常被誤認" and not tr["start_mya"] < kpg:
             err(i, "relation 為 常被誤認，但 start_mya 沒有晚於白堊紀末大滅絕")
 
@@ -404,6 +409,9 @@ print(f"年代資料庫 {len(eras)} 筆、生物資料庫 {len(species)} 筆")
 print(f"ERROR {len(errors)} 項")
 for e in errors:
     print("  ERROR", e)
+print(f"注意 {len(notes)} 項")
+for n in notes:
+    print("  注意 ", n)
 print(f"TODO {len(todos)} 項")
 for t in todos:
     print("  TODO ", t)

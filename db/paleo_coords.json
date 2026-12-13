@@ -1,0 +1,4216 @@
+{
+  "model": "PALEOMAP",
+  "service": "GPlates Web Service（https://gws.gplates.org）",
+  "dem": "Scotese & Wright (2018) PALEOMAP PaleoDEMs，DOI 10.5281/zenodo.5460860",
+  "generated": "2026-12-13",
+  "maps": {
+    "cambrian": 520,
+    "paleozoic": 300,
+    "triassic": 220,
+    "jurassic": 150,
+    "cretaceous": 70,
+    "cenozoic": 50,
+    "present": 0
+  },
+  "sites": [
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 0,
+      "pbdb_collection": 84428,
+      "lat": 51.438499,
+      "lng": -116.472198,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -1.799,
+          -82.8619
+        ],
+        "paleozoic": [
+          19.0246,
+          -33.9935
+        ],
+        "triassic": [
+          27.3956,
+          -53.2254
+        ],
+        "jurassic": [
+          48.8831,
+          -65.5387
+        ],
+        "cretaceous": [
+          60.1915,
+          -88.7402
+        ],
+        "cenozoic": [
+          56.5107,
+          -99.661
+        ],
+        "present": [
+          51.4385,
+          -116.4722
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": -160,
+        "triassic": 0,
+        "jurassic": 680,
+        "cretaceous": 400,
+        "cenozoic": 1400,
+        "present": 2000
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 1,
+      "pbdb_collection": 184641,
+      "lat": 49.376667,
+      "lng": -63.513889,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -38.051,
+          -79.4948
+        ],
+        "paleozoic": [
+          0.0702,
+          -2.3313
+        ],
+        "triassic": [
+          24.2886,
+          -12.7721
+        ],
+        "jurassic": [
+          41.04,
+          -14.2932
+        ],
+        "cretaceous": [
+          46.8331,
+          -34.7848
+        ],
+        "cenozoic": [
+          47.7097,
+          -46.1983
+        ],
+        "present": [
+          49.3767,
+          -63.5139
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 40,
+        "paleozoic": 480,
+        "triassic": 360,
+        "jurassic": 200,
+        "cretaceous": 240,
+        "cenozoic": 280,
+        "present": 0
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 2,
+      "pbdb_collection": 24941,
+      "lat": 43.0,
+      "lng": -79.0,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -30.3893,
+          -91.3737
+        ],
+        "paleozoic": [
+          -3.4637,
+          -14.2649
+        ],
+        "triassic": [
+          16.6284,
+          -23.2453
+        ],
+        "jurassic": [
+          35.9055,
+          -28.7939
+        ],
+        "cretaceous": [
+          44.1969,
+          -52.1736
+        ],
+        "cenozoic": [
+          43.5063,
+          -62.9797
+        ],
+        "present": [
+          43.0,
+          -79.0
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -120,
+        "paleozoic": 40,
+        "triassic": 600,
+        "jurassic": 360,
+        "cretaceous": 360,
+        "cenozoic": 360,
+        "present": 200
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 3,
+      "pbdb_collection": 383,
+      "lat": 39.0,
+      "lng": -84.0,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -27.3418,
+          -96.5992
+        ],
+        "paleozoic": [
+          -5.7776,
+          -19.2678
+        ],
+        "triassic": [
+          12.4782,
+          -26.9704
+        ],
+        "jurassic": [
+          32.4428,
+          -33.9566
+        ],
+        "cretaceous": [
+          41.4964,
+          -58.7078
+        ],
+        "cenozoic": [
+          40.2418,
+          -68.9232
+        ],
+        "present": [
+          39.0,
+          -84.0
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -280,
+        "paleozoic": 0,
+        "triassic": 600,
+        "jurassic": 320,
+        "cretaceous": 280,
+        "cenozoic": 280,
+        "present": 280
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 4,
+      "pbdb_collection": 3103,
+      "lat": 34.5,
+      "lng": -96.5,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -17.4907,
+          -101.824
+        ],
+        "paleozoic": [
+          -5.0525,
+          -30.2604
+        ],
+        "triassic": [
+          8.276,
+          -37.2722
+        ],
+        "jurassic": [
+          29.4617,
+          -46.2728
+        ],
+        "cretaceous": [
+          39.8927,
+          -73.0349
+        ],
+        "cenozoic": [
+          37.4386,
+          -82.5528
+        ],
+        "present": [
+          34.5,
+          -96.5
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 200,
+        "paleozoic": -80,
+        "triassic": 280,
+        "jurassic": 200,
+        "cretaceous": 160,
+        "cenozoic": 200,
+        "present": 240
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 5,
+      "pbdb_collection": 216,
+      "lat": 39.359722,
+      "lng": -111.585556,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -2.2959,
+          -95.4096
+        ],
+        "paleozoic": [
+          8.0388,
+          -40.2443
+        ],
+        "triassic": [
+          14.8568,
+          -52.6709
+        ],
+        "jurassic": [
+          36.3786,
+          -64.0871
+        ],
+        "cretaceous": [
+          47.6433,
+          -88.4306
+        ],
+        "cenozoic": [
+          44.0471,
+          -97.3431
+        ],
+        "present": [
+          39.3597,
+          -111.5856
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": -160,
+        "triassic": 960,
+        "jurassic": 2080,
+        "cretaceous": 1480,
+        "cenozoic": 1720,
+        "present": 1800
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 6,
+      "pbdb_collection": 219695,
+      "lat": 34.536133,
+      "lng": -115.476593,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -2.0298,
+          -99.6134
+        ],
+        "paleozoic": [
+          4.5374,
+          -42.5952
+        ],
+        "triassic": [
+          10.6544,
+          -52.9181
+        ],
+        "jurassic": [
+          32.1701,
+          -64.1992
+        ],
+        "cretaceous": [
+          43.5921,
+          -93.4234
+        ],
+        "cenozoic": [
+          39.6856,
+          -102.3539
+        ],
+        "present": [
+          34.5361,
+          -115.4766
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 0,
+        "triassic": 1240,
+        "jurassic": 360,
+        "cretaceous": 360,
+        "cenozoic": 480,
+        "present": 280
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 7,
+      "pbdb_collection": 64752,
+      "lat": 32.900002,
+      "lng": -105.816666,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -9.6263,
+          -102.7095
+        ],
+        "paleozoic": [
+          -1.9156,
+          -37.5376
+        ],
+        "triassic": [
+          7.5663,
+          -45.2277
+        ],
+        "jurassic": [
+          29.1441,
+          -55.3399
+        ],
+        "cretaceous": [
+          40.23,
+          -83.3681
+        ],
+        "cenozoic": [
+          36.9943,
+          -92.4761
+        ],
+        "present": [
+          32.9,
+          -105.8167
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 200,
+        "paleozoic": 1280,
+        "triassic": 400,
+        "jurassic": 720,
+        "cretaceous": 760,
+        "cenozoic": 2560,
+        "present": 2840
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 8,
+      "pbdb_collection": 37055,
+      "lat": -15.5,
+      "lng": -68.0,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -60.1021,
+          -121.4206
+        ],
+        "paleozoic": [
+          -33.0367,
+          -48.2772
+        ],
+        "triassic": [
+          -26.5506,
+          -34.8246
+        ],
+        "jurassic": [
+          -14.7471,
+          -33.9241
+        ],
+        "cretaceous": [
+          -17.7931,
+          -53.4881
+        ],
+        "cenozoic": [
+          -17.9659,
+          -57.6049
+        ],
+        "present": [
+          -15.5,
+          -68.0
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -120,
+        "paleozoic": -160,
+        "triassic": 240,
+        "jurassic": 240,
+        "cretaceous": 240,
+        "cenozoic": 680,
+        "present": 600
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 9,
+      "pbdb_collection": 79893,
+      "lat": 52.5,
+      "lng": -2.083333,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -86.3017,
+          42.803
+        ],
+        "paleozoic": [
+          3.7294,
+          11.3932
+        ],
+        "triassic": [
+          31.6963,
+          0.9652
+        ],
+        "jurassic": [
+          44.0355,
+          7.2273
+        ],
+        "cretaceous": [
+          45.0093,
+          -1.5385
+        ],
+        "cenozoic": [
+          48.2776,
+          -4.3883
+        ],
+        "present": [
+          52.5,
+          -2.0833
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -280,
+        "paleozoic": 480,
+        "triassic": 120,
+        "jurassic": 120,
+        "cretaceous": -120,
+        "cenozoic": 160,
+        "present": 160
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 10,
+      "pbdb_collection": 20957,
+      "lat": 41.0,
+      "lng": -8.0,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -53.0699,
+          106.5414
+        ],
+        "paleozoic": [
+          -4.6301,
+          8.7233
+        ],
+        "triassic": [
+          22.9445,
+          0.249
+        ],
+        "jurassic": [
+          35.3093,
+          2.4763
+        ],
+        "cretaceous": [
+          33.6918,
+          -7.0379
+        ],
+        "cenozoic": [
+          36.8796,
+          -9.2144
+        ],
+        "present": [
+          41.0,
+          -8.0
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 2840,
+        "triassic": 160,
+        "jurassic": 680,
+        "cretaceous": 520,
+        "cenozoic": 1120,
+        "present": 1120
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 11,
+      "pbdb_collection": 73529,
+      "lat": 49.783333,
+      "lng": 13.983333,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -37.7663,
+          109.4451
+        ],
+        "paleozoic": [
+          3.5481,
+          21.828
+        ],
+        "triassic": [
+          33.4117,
+          13.1609
+        ],
+        "jurassic": [
+          41.9405,
+          21.1936
+        ],
+        "cretaceous": [
+          41.7907,
+          12.1167
+        ],
+        "cenozoic": [
+          45.6881,
+          10.427
+        ],
+        "present": [
+          49.7833,
+          13.9833
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 2440,
+        "triassic": 400,
+        "jurassic": 560,
+        "cretaceous": 360,
+        "cenozoic": 560,
+        "present": 560
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 12,
+      "pbdb_collection": 235818,
+      "lat": 59.823002,
+      "lng": 32.201,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -50.9625,
+          -22.8876
+        ],
+        "paleozoic": [
+          17.1594,
+          26.7355
+        ],
+        "triassic": [
+          47.484,
+          17.438
+        ],
+        "jurassic": [
+          53.2058,
+          34.6963
+        ],
+        "cretaceous": [
+          51.8985,
+          27.3005
+        ],
+        "cenozoic": [
+          56.2085,
+          26.2768
+        ],
+        "present": [
+          59.823,
+          32.201
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -280,
+        "paleozoic": -40,
+        "triassic": 80,
+        "jurassic": 40,
+        "cretaceous": 80,
+        "cenozoic": -40,
+        "present": 40
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 13,
+      "pbdb_collection": 232892,
+      "lat": 71.033333,
+      "lng": 127.48333,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -20.9602,
+          -15.8234
+        ],
+        "paleozoic": [
+          52.8635,
+          21.0113
+        ],
+        "triassic": [
+          82.7182,
+          -16.1479
+        ],
+        "jurassic": [
+          76.3414,
+          114.7801
+        ],
+        "cretaceous": [
+          71.6624,
+          100.6757
+        ],
+        "cenozoic": [
+          73.3265,
+          113.9869
+        ],
+        "present": [
+          71.0333,
+          127.4833
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -280,
+        "paleozoic": 0,
+        "triassic": 0,
+        "jurassic": 40,
+        "cretaceous": 440,
+        "cenozoic": -40,
+        "present": 40
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 14,
+      "pbdb_collection": 223279,
+      "lat": 50.156944,
+      "lng": 5.264444,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -84.7776,
+          110.9432
+        ],
+        "paleozoic": [
+          2.2904,
+          16.3463
+        ],
+        "triassic": [
+          31.3128,
+          6.991
+        ],
+        "jurassic": [
+          41.9077,
+          13.6417
+        ],
+        "cretaceous": [
+          42.3745,
+          4.5867
+        ],
+        "cenozoic": [
+          45.955,
+          2.3725
+        ],
+        "present": [
+          50.1569,
+          5.2644
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 160,
+        "paleozoic": 1280,
+        "triassic": 200,
+        "jurassic": 280,
+        "cretaceous": 240,
+        "cenozoic": 280,
+        "present": 280
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 15,
+      "pbdb_collection": 86933,
+      "lat": 24.799999,
+      "lng": 102.583336,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          35.507,
+          162.0953
+        ],
+        "paleozoic": [
+          -15.1919,
+          96.8792
+        ],
+        "triassic": [
+          28.603,
+          92.3358
+        ],
+        "jurassic": [
+          22.4906,
+          107.8698
+        ],
+        "cretaceous": [
+          19.8013,
+          98.1969
+        ],
+        "cenozoic": [
+          22.0258,
+          99.9527
+        ],
+        "present": [
+          24.8,
+          102.5833
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": -240,
+        "triassic": 40,
+        "jurassic": 1680,
+        "cretaceous": 1680,
+        "cenozoic": 1640,
+        "present": 2000
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 16,
+      "pbdb_collection": 118054,
+      "lat": 43.533333,
+      "lng": 69.949997,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": null,
+        "paleozoic": [
+          26.8217,
+          60.1023
+        ],
+        "triassic": [
+          49.8805,
+          60.1586
+        ],
+        "jurassic": [
+          41.6963,
+          73.0082
+        ],
+        "cretaceous": [
+          37.9666,
+          62.0996
+        ],
+        "cenozoic": [
+          42.0104,
+          63.8849
+        ],
+        "present": [
+          43.5333,
+          69.95
+        ]
+      },
+      "elevation_m": {
+        "cambrian": null,
+        "paleozoic": 720,
+        "triassic": 280,
+        "jurassic": 320,
+        "cretaceous": 400,
+        "cenozoic": 560,
+        "present": 640
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 17,
+      "pbdb_collection": 208204,
+      "lat": 31.366667,
+      "lng": -4.05,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -59.3295,
+          118.1445
+        ],
+        "paleozoic": [
+          -12.0488,
+          3.8739
+        ],
+        "triassic": [
+          15.8275,
+          -3.962
+        ],
+        "jurassic": [
+          25.2593,
+          0.0292
+        ],
+        "cretaceous": [
+          22.5318,
+          -4.9528
+        ],
+        "cenozoic": [
+          25.4745,
+          -6.1725
+        ],
+        "present": [
+          31.3667,
+          -4.05
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 680,
+        "triassic": 400,
+        "jurassic": 360,
+        "cretaceous": -400,
+        "cenozoic": 840,
+        "present": 840
+      }
+    },
+    {
+      "species": "trilobite",
+      "name_zh": "三葉蟲",
+      "location_index": 18,
+      "pbdb_collection": 233954,
+      "lat": -35.570831,
+      "lng": 137.575562,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          12.3512,
+          -159.4469
+        ],
+        "paleozoic": [
+          -67.4548,
+          149.897
+        ],
+        "triassic": [
+          -55.4663,
+          74.7743
+        ],
+        "jurassic": [
+          -67.5098,
+          63.9573
+        ],
+        "cretaceous": [
+          -61.3075,
+          139.1251
+        ],
+        "cenozoic": [
+          -59.4825,
+          136.0088
+        ],
+        "present": [
+          -35.5708,
+          137.5756
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -200,
+        "paleozoic": 360,
+        "triassic": 600,
+        "jurassic": 560,
+        "cretaceous": 0,
+        "cenozoic": -120,
+        "present": 0
+      }
+    },
+    {
+      "species": "dimetrodon",
+      "name_zh": "異齒龍",
+      "location_index": 0,
+      "pbdb_collection": 28267,
+      "lat": 33.700001,
+      "lng": -99.26667,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -15.1545,
+          -102.5073
+        ],
+        "paleozoic": [
+          -4.4743,
+          -32.6252
+        ],
+        "triassic": [
+          7.6817,
+          -39.6479
+        ],
+        "jurassic": [
+          29.0334,
+          -49.0103
+        ],
+        "cretaceous": [
+          39.6954,
+          -76.1827
+        ],
+        "cenozoic": [
+          36.995,
+          -85.5486
+        ],
+        "present": [
+          33.7,
+          -99.2667
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 240,
+        "paleozoic": -120,
+        "triassic": 320,
+        "jurassic": 320,
+        "cretaceous": 320,
+        "cenozoic": 360,
+        "present": 400
+      }
+    },
+    {
+      "species": "dimetrodon",
+      "name_zh": "異齒龍",
+      "location_index": 1,
+      "pbdb_collection": 80112,
+      "lat": 50.809723,
+      "lng": 10.618889,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -39.4199,
+          107.2523
+        ],
+        "paleozoic": [
+          3.8303,
+          19.4584
+        ],
+        "triassic": [
+          33.3544,
+          10.3096
+        ],
+        "jurassic": [
+          42.7882,
+          18.1814
+        ],
+        "cretaceous": [
+          42.879,
+          9.2509
+        ],
+        "cenozoic": [
+          46.6626,
+          7.2885
+        ],
+        "present": [
+          50.8097,
+          10.6189
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -520,
+        "paleozoic": 1800,
+        "triassic": 480,
+        "jurassic": 600,
+        "cretaceous": 320,
+        "cenozoic": 680,
+        "present": 640
+      }
+    },
+    {
+      "species": "eoraptor",
+      "name_zh": "始盜龍",
+      "location_index": 0,
+      "pbdb_collection": 24877,
+      "lat": -31.10111,
+      "lng": -68.904999,
+      "own_map": "triassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -45.8195,
+          -125.5346
+        ],
+        "paleozoic": [
+          -44.6706,
+          -59.4306
+        ],
+        "triassic": [
+          -40.9247,
+          -32.6214
+        ],
+        "jurassic": [
+          -29.1609,
+          -32.3288
+        ],
+        "cretaceous": [
+          -33.275,
+          -55.8225
+        ],
+        "cenozoic": [
+          -33.5528,
+          -58.7898
+        ],
+        "present": [
+          -31.1011,
+          -68.905
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 160,
+        "triassic": 640,
+        "jurassic": 880,
+        "cretaceous": 880,
+        "cenozoic": 960,
+        "present": 2200
+      }
+    },
+    {
+      "species": "plateosaurus",
+      "name_zh": "板龍",
+      "location_index": 0,
+      "pbdb_collection": 22683,
+      "lat": 48.066669,
+      "lng": 8.65,
+      "own_map": "triassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -41.6479,
+          109.9487
+        ],
+        "paleozoic": [
+          0.8349,
+          19.0229
+        ],
+        "triassic": [
+          30.3277,
+          10.3473
+        ],
+        "jurassic": [
+          39.9604,
+          16.7424
+        ],
+        "cretaceous": [
+          40.1855,
+          7.4056
+        ],
+        "cenozoic": [
+          43.8959,
+          5.5432
+        ],
+        "present": [
+          48.0667,
+          8.65
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 1680,
+        "triassic": 160,
+        "jurassic": 160,
+        "cretaceous": 0,
+        "cenozoic": 880,
+        "present": 680
+      }
+    },
+    {
+      "species": "plateosaurus",
+      "name_zh": "板龍",
+      "location_index": 1,
+      "pbdb_collection": 22680,
+      "lat": 47.5,
+      "lng": 8.016667,
+      "own_map": "triassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -42.2567,
+          110.4364
+        ],
+        "paleozoic": [
+          0.1738,
+          18.7676
+        ],
+        "triassic": [
+          29.6351,
+          10.174
+        ],
+        "jurassic": [
+          39.3669,
+          16.2393
+        ],
+        "cretaceous": [
+          39.6365,
+          6.8214
+        ],
+        "cenozoic": [
+          43.3224,
+          4.9681
+        ],
+        "present": [
+          47.5,
+          8.0167
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 1440,
+        "triassic": 120,
+        "jurassic": 200,
+        "cretaceous": -40,
+        "cenozoic": 360,
+        "present": 520
+      }
+    },
+    {
+      "species": "plateosaurus",
+      "name_zh": "板龍",
+      "location_index": 2,
+      "pbdb_collection": 25836,
+      "lat": 46.842579,
+      "lng": 5.659798,
+      "own_map": "triassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -43.9882,
+          110.3972
+        ],
+        "paleozoic": [
+          -0.8682,
+          17.3843
+        ],
+        "triassic": [
+          28.3838,
+          8.8051
+        ],
+        "jurassic": [
+          38.6138,
+          14.2329
+        ],
+        "cretaceous": [
+          39.0512,
+          4.7138
+        ],
+        "cenozoic": [
+          42.6437,
+          2.7901
+        ],
+        "present": [
+          46.8426,
+          5.6598
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -360,
+        "paleozoic": 2600,
+        "triassic": -40,
+        "jurassic": 240,
+        "cretaceous": -40,
+        "cenozoic": 560,
+        "present": 560
+      }
+    },
+    {
+      "species": "plesiosaurus",
+      "name_zh": "蛇頸龍",
+      "location_index": 0,
+      "pbdb_collection": 139854,
+      "lat": 50.716667,
+      "lng": -2.933333,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -88.0751,
+          30.7412
+        ],
+        "paleozoic": [
+          1.8914,
+          11.1095
+        ],
+        "triassic": [
+          29.8425,
+          1.1378
+        ],
+        "jurassic": [
+          42.2361,
+          6.5829
+        ],
+        "cretaceous": [
+          43.2727,
+          -2.466
+        ],
+        "cenozoic": [
+          46.496,
+          -5.1767
+        ],
+        "present": [
+          50.7167,
+          -2.9333
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 240,
+        "paleozoic": 1040,
+        "triassic": 120,
+        "jurassic": 0,
+        "cretaceous": -160,
+        "cenozoic": -40,
+        "present": 0
+      }
+    },
+    {
+      "species": "dilophosaurus",
+      "name_zh": "雙冠龍",
+      "location_index": 0,
+      "pbdb_collection": 137287,
+      "lat": 36.066666,
+      "lng": -111.26667,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -1.8538,
+          -98.6847
+        ],
+        "paleozoic": [
+          5.4297,
+          -42.2836
+        ],
+        "triassic": [
+          11.5813,
+          -53.1049
+        ],
+        "jurassic": [
+          33.0893,
+          -64.449
+        ],
+        "cretaceous": [
+          44.3786,
+          -89.1497
+        ],
+        "cenozoic": [
+          40.7512,
+          -97.6298
+        ],
+        "present": [
+          36.0667,
+          -111.2667
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": -120,
+        "triassic": 1280,
+        "jurassic": 1000,
+        "cretaceous": 1360,
+        "cenozoic": 1200,
+        "present": 1400
+      }
+    },
+    {
+      "species": "allosaurus",
+      "name_zh": "異特龍",
+      "location_index": 0,
+      "pbdb_collection": 28366,
+      "lat": 38.539501,
+      "lng": -105.224701,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -10.8311,
+          -97.0899
+        ],
+        "paleozoic": [
+          2.2601,
+          -33.716
+        ],
+        "triassic": [
+          13.0733,
+          -43.899
+        ],
+        "jurassic": [
+          34.6151,
+          -53.631
+        ],
+        "cretaceous": [
+          45.5863,
+          -80.8679
+        ],
+        "cenozoic": [
+          42.504,
+          -90.7893
+        ],
+        "present": [
+          38.5395,
+          -105.2247
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -200,
+        "paleozoic": 1720,
+        "triassic": 360,
+        "jurassic": 360,
+        "cretaceous": 400,
+        "cenozoic": 520,
+        "present": 1720
+      }
+    },
+    {
+      "species": "allosaurus",
+      "name_zh": "異特龍",
+      "location_index": 1,
+      "pbdb_collection": 46439,
+      "lat": 39.32399,
+      "lng": -110.687622,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -2.9682,
+          -95.5871
+        ],
+        "paleozoic": [
+          7.5461,
+          -39.7491
+        ],
+        "triassic": [
+          14.6812,
+          -51.9751
+        ],
+        "jurassic": [
+          36.2262,
+          -63.2453
+        ],
+        "cretaceous": [
+          47.4463,
+          -87.4426
+        ],
+        "cenozoic": [
+          43.9115,
+          -96.3953
+        ],
+        "present": [
+          39.324,
+          -110.6876
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": -160,
+        "triassic": 640,
+        "jurassic": 2080,
+        "cretaceous": 1000,
+        "cenozoic": 1200,
+        "present": 1840
+      }
+    },
+    {
+      "species": "allosaurus",
+      "name_zh": "異特龍",
+      "location_index": 2,
+      "pbdb_collection": 49338,
+      "lat": 36.898899,
+      "lng": -102.826103,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -12.5407,
+          -98.964
+        ],
+        "paleozoic": [
+          -0.1891,
+          -33.1755
+        ],
+        "triassic": [
+          11.1883,
+          -42.2066
+        ],
+        "jurassic": [
+          32.6684,
+          -51.7312
+        ],
+        "cretaceous": [
+          43.5191,
+          -78.8744
+        ],
+        "cenozoic": [
+          40.5943,
+          -88.6162
+        ],
+        "present": [
+          36.8989,
+          -102.8261
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 160,
+        "paleozoic": 1240,
+        "triassic": 320,
+        "jurassic": 400,
+        "cretaceous": 440,
+        "cenozoic": 880,
+        "present": 1320
+      }
+    },
+    {
+      "species": "allosaurus",
+      "name_zh": "異特龍",
+      "location_index": 3,
+      "pbdb_collection": 46460,
+      "lat": 44.535557,
+      "lng": -107.779167,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -9.6644,
+          -90.8059
+        ],
+        "paleozoic": [
+          8.1476,
+          -31.4842
+        ],
+        "triassic": [
+          19.2961,
+          -44.873
+        ],
+        "jurassic": [
+          40.8627,
+          -54.583
+        ],
+        "cretaceous": [
+          51.8739,
+          -81.251
+        ],
+        "cenozoic": [
+          48.7264,
+          -92.1315
+        ],
+        "present": [
+          44.5356,
+          -107.7792
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -240,
+        "paleozoic": 0,
+        "triassic": 280,
+        "jurassic": 240,
+        "cretaceous": 240,
+        "cenozoic": 880,
+        "present": 1480
+      }
+    },
+    {
+      "species": "allosaurus",
+      "name_zh": "異特龍",
+      "location_index": 4,
+      "pbdb_collection": 24563,
+      "lat": 39.700001,
+      "lng": -8.8,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -54.4924,
+          106.2111
+        ],
+        "paleozoic": [
+          -5.4058,
+          7.5104
+        ],
+        "triassic": [
+          21.8996,
+          -0.8164
+        ],
+        "jurassic": [
+          34.4863,
+          1.0417
+        ],
+        "cretaceous": [
+          32.5234,
+          -8.0343
+        ],
+        "cenozoic": [
+          35.6054,
+          -10.0352
+        ],
+        "present": [
+          39.7,
+          -8.8
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 3900,
+        "triassic": 40,
+        "jurassic": 240,
+        "cretaceous": 200,
+        "cenozoic": 280,
+        "present": 280
+      }
+    },
+    {
+      "species": "allosaurus",
+      "name_zh": "異特龍",
+      "location_index": 5,
+      "pbdb_collection": 38680,
+      "lat": 39.849998,
+      "lng": -8.617,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -54.3078,
+          106.3666
+        ],
+        "paleozoic": [
+          -5.3546,
+          7.7104
+        ],
+        "triassic": [
+          21.9981,
+          -0.6218
+        ],
+        "jurassic": [
+          34.5467,
+          1.2803
+        ],
+        "cretaceous": [
+          32.6456,
+          -7.8379
+        ],
+        "cenozoic": [
+          35.7495,
+          -9.8546
+        ],
+        "present": [
+          39.85,
+          -8.617
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 3900,
+        "triassic": 40,
+        "jurassic": 200,
+        "cretaceous": 160,
+        "cenozoic": 280,
+        "present": 280
+      }
+    },
+    {
+      "species": "stegosaurus",
+      "name_zh": "劍龍",
+      "location_index": 0,
+      "pbdb_collection": 62561,
+      "lat": 44.632221,
+      "lng": -107.814163,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -9.652,
+          -90.7054
+        ],
+        "paleozoic": [
+          8.2381,
+          -31.4417
+        ],
+        "triassic": [
+          19.3956,
+          -44.8815
+        ],
+        "jurassic": [
+          40.9624,
+          -54.59
+        ],
+        "cretaceous": [
+          51.9737,
+          -81.2464
+        ],
+        "cenozoic": [
+          48.8259,
+          -92.1447
+        ],
+        "present": [
+          44.6322,
+          -107.8142
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -200,
+        "paleozoic": 0,
+        "triassic": 320,
+        "jurassic": 200,
+        "cretaceous": 240,
+        "cenozoic": 680,
+        "present": 1520
+      }
+    },
+    {
+      "species": "stegosaurus",
+      "name_zh": "劍龍",
+      "location_index": 1,
+      "pbdb_collection": 28366,
+      "lat": 38.539501,
+      "lng": -105.224701,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -10.8311,
+          -97.0899
+        ],
+        "paleozoic": [
+          2.2601,
+          -33.716
+        ],
+        "triassic": [
+          13.0733,
+          -43.899
+        ],
+        "jurassic": [
+          34.6151,
+          -53.631
+        ],
+        "cretaceous": [
+          45.5863,
+          -80.8679
+        ],
+        "cenozoic": [
+          42.504,
+          -90.7893
+        ],
+        "present": [
+          38.5395,
+          -105.2247
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -200,
+        "paleozoic": 1720,
+        "triassic": 360,
+        "jurassic": 360,
+        "cretaceous": 400,
+        "cenozoic": 520,
+        "present": 1720
+      }
+    },
+    {
+      "species": "stegosaurus",
+      "name_zh": "劍龍",
+      "location_index": 2,
+      "pbdb_collection": 46439,
+      "lat": 39.32399,
+      "lng": -110.687622,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -2.9682,
+          -95.5871
+        ],
+        "paleozoic": [
+          7.5461,
+          -39.7491
+        ],
+        "triassic": [
+          14.6812,
+          -51.9751
+        ],
+        "jurassic": [
+          36.2262,
+          -63.2453
+        ],
+        "cretaceous": [
+          47.4463,
+          -87.4426
+        ],
+        "cenozoic": [
+          43.9115,
+          -96.3953
+        ],
+        "present": [
+          39.324,
+          -110.6876
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": -160,
+        "triassic": 640,
+        "jurassic": 2080,
+        "cretaceous": 1000,
+        "cenozoic": 1200,
+        "present": 1840
+      }
+    },
+    {
+      "species": "stegosaurus",
+      "name_zh": "劍龍",
+      "location_index": 3,
+      "pbdb_collection": 73610,
+      "lat": 39.662338,
+      "lng": -8.812128,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -54.5312,
+          106.2146
+        ],
+        "paleozoic": [
+          -5.4326,
+          7.4821
+        ],
+        "triassic": [
+          21.8667,
+          -0.8386
+        ],
+        "jurassic": [
+          34.4583,
+          1.0092
+        ],
+        "cretaceous": [
+          32.4881,
+          -8.0532
+        ],
+        "cenozoic": [
+          35.5681,
+          -10.0485
+        ],
+        "present": [
+          39.6623,
+          -8.8121
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 3900,
+        "triassic": 40,
+        "jurassic": 240,
+        "cretaceous": 80,
+        "cenozoic": 280,
+        "present": 280
+      }
+    },
+    {
+      "species": "brachiosaurus",
+      "name_zh": "腕龍",
+      "location_index": 0,
+      "pbdb_collection": 56683,
+      "lat": 39.068802,
+      "lng": -108.650299,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -4.4702,
+          -96.1379
+        ],
+        "paleozoic": [
+          6.3116,
+          -38.7247
+        ],
+        "triassic": [
+          14.1285,
+          -50.4256
+        ],
+        "jurassic": [
+          35.7117,
+          -61.3741
+        ],
+        "cretaceous": [
+          46.8231,
+          -85.2773
+        ],
+        "cenozoic": [
+          43.4278,
+          -94.2877
+        ],
+        "present": [
+          39.0688,
+          -108.6503
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": -80,
+        "triassic": 400,
+        "jurassic": 1960,
+        "cretaceous": 520,
+        "cenozoic": 1120,
+        "present": 1560
+      }
+    },
+    {
+      "species": "archaeopteryx",
+      "name_zh": "始祖鳥",
+      "location_index": 0,
+      "pbdb_collection": 53036,
+      "lat": 48.893055,
+      "lng": 10.961667,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -39.9195,
+          109.6734
+        ],
+        "paleozoic": [
+          2.0703,
+          20.2499
+        ],
+        "triassic": [
+          31.7319,
+          11.5482
+        ],
+        "jurassic": [
+          40.8939,
+          18.6728
+        ],
+        "cretaceous": [
+          40.956,
+          9.4609
+        ],
+        "cenozoic": [
+          44.751,
+          7.6629
+        ],
+        "present": [
+          48.8931,
+          10.9617
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 2040,
+        "triassic": 240,
+        "jurassic": 160,
+        "cretaceous": 240,
+        "cenozoic": 480,
+        "present": 440
+      }
+    },
+    {
+      "species": "archaeopteryx",
+      "name_zh": "始祖鳥",
+      "location_index": 1,
+      "pbdb_collection": 53034,
+      "lat": 48.993889,
+      "lng": 11.203056,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -39.7357,
+          109.6231
+        ],
+        "paleozoic": [
+          2.2148,
+          20.3701
+        ],
+        "triassic": [
+          31.8922,
+          11.6637
+        ],
+        "jurassic": [
+          41.0065,
+          18.872
+        ],
+        "cretaceous": [
+          41.0516,
+          9.6751
+        ],
+        "cenozoic": [
+          44.8552,
+          7.8833
+        ],
+        "present": [
+          48.9939,
+          11.2031
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 2040,
+        "triassic": 240,
+        "jurassic": 160,
+        "cretaceous": 240,
+        "cenozoic": 560,
+        "present": 520
+      }
+    },
+    {
+      "species": "sinosauropteryx",
+      "name_zh": "中華龍鳥",
+      "location_index": 0,
+      "pbdb_collection": 50469,
+      "lat": 41.601398,
+      "lng": 120.8722,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          7.172,
+          146.6248
+        ],
+        "paleozoic": [
+          18.2765,
+          92.7892
+        ],
+        "triassic": [
+          49.0517,
+          115.5037
+        ],
+        "jurassic": [
+          42.3116,
+          123.3833
+        ],
+        "cretaceous": [
+          41.5782,
+          109.1287
+        ],
+        "cenozoic": [
+          42.9534,
+          113.2419
+        ],
+        "present": [
+          41.6014,
+          120.8722
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 400,
+        "paleozoic": 80,
+        "triassic": 240,
+        "jurassic": 440,
+        "cretaceous": 280,
+        "cenozoic": 240,
+        "present": 160
+      }
+    },
+    {
+      "species": "sinosauropteryx",
+      "name_zh": "中華龍鳥",
+      "location_index": 1,
+      "pbdb_collection": 278643,
+      "lat": 41.160557,
+      "lng": 119.285553,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          5.9478,
+          146.2867
+        ],
+        "paleozoic": [
+          18.3379,
+          91.4536
+        ],
+        "triassic": [
+          49.028,
+          113.5674
+        ],
+        "jurassic": [
+          41.8718,
+          121.7785
+        ],
+        "cretaceous": [
+          40.9091,
+          107.6939
+        ],
+        "cenozoic": [
+          42.3931,
+          111.6925
+        ],
+        "present": [
+          41.1606,
+          119.2856
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 200,
+        "paleozoic": 200,
+        "triassic": 560,
+        "jurassic": 600,
+        "cretaceous": 680,
+        "cenozoic": 760,
+        "present": 560
+      }
+    },
+    {
+      "species": "spinosaurus",
+      "name_zh": "棘龍",
+      "location_index": 0,
+      "pbdb_collection": 25127,
+      "lat": 28.43112,
+      "lng": 28.914782,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -35.9351,
+          142.6226
+        ],
+        "paleozoic": [
+          -30.9237,
+          26.6744
+        ],
+        "triassic": [
+          3.2068,
+          21.7577
+        ],
+        "jurassic": [
+          8.7339,
+          24.1456
+        ],
+        "cretaceous": [
+          14.575,
+          24.1118
+        ],
+        "cenozoic": [
+          19.1322,
+          24.0697
+        ],
+        "present": [
+          28.4311,
+          28.9148
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 80,
+        "paleozoic": 40,
+        "triassic": 240,
+        "jurassic": 160,
+        "cretaceous": 240,
+        "cenozoic": 200,
+        "present": 160
+      }
+    },
+    {
+      "species": "spinosaurus",
+      "name_zh": "棘龍",
+      "location_index": 1,
+      "pbdb_collection": 205828,
+      "lat": 31.616667,
+      "lng": -4.266667,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -59.2896,
+          117.5405
+        ],
+        "paleozoic": [
+          -11.7406,
+          3.9152
+        ],
+        "triassic": [
+          16.1289,
+          -4.0409
+        ],
+        "jurassic": [
+          25.5682,
+          -0.0095
+        ],
+        "cretaceous": [
+          22.8186,
+          -5.0828
+        ],
+        "cenozoic": [
+          25.7511,
+          -6.3298
+        ],
+        "present": [
+          31.6167,
+          -4.2667
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 640,
+        "triassic": 360,
+        "jurassic": 400,
+        "cretaceous": -240,
+        "cenozoic": 920,
+        "present": 880
+      }
+    },
+    {
+      "species": "spinosaurus",
+      "name_zh": "棘龍",
+      "location_index": 2,
+      "pbdb_collection": 278624,
+      "lat": 16.97349,
+      "lng": 8.06629,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -55.7588,
+          151.63
+        ],
+        "paleozoic": [
+          -30.125,
+          2.5545
+        ],
+        "triassic": [
+          -1.4585,
+          1.5288
+        ],
+        "jurassic": [
+          7.4008,
+          3.2266
+        ],
+        "cretaceous": [
+          6.1482,
+          3.0637
+        ],
+        "cenozoic": [
+          9.6664,
+          3.1519
+        ],
+        "present": [
+          16.9735,
+          8.0663
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 840,
+        "paleozoic": 1040,
+        "triassic": 640,
+        "jurassic": 600,
+        "cretaceous": 560,
+        "cenozoic": 560,
+        "present": 600
+      }
+    },
+    {
+      "species": "pteranodon",
+      "name_zh": "無齒翼龍",
+      "location_index": 0,
+      "pbdb_collection": 93217,
+      "lat": 38.913891,
+      "lng": -101.273613,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -13.9349,
+          -97.0104
+        ],
+        "paleozoic": [
+          0.7396,
+          -31.008
+        ],
+        "triassic": [
+          13.039,
+          -40.712
+        ],
+        "jurassic": [
+          34.4431,
+          -49.8679
+        ],
+        "cretaceous": [
+          45.1492,
+          -76.492
+        ],
+        "cenozoic": [
+          42.3952,
+          -86.5837
+        ],
+        "present": [
+          38.9139,
+          -101.2736
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 200,
+        "paleozoic": 360,
+        "triassic": 320,
+        "jurassic": 360,
+        "cretaceous": 320,
+        "cenozoic": 760,
+        "present": 960
+      }
+    },
+    {
+      "species": "pteranodon",
+      "name_zh": "無齒翼龍",
+      "location_index": 1,
+      "pbdb_collection": 94635,
+      "lat": 43.883331,
+      "lng": -102.25,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -13.5465,
+          -91.8547
+        ],
+        "paleozoic": [
+          5.2143,
+          -28.7224
+        ],
+        "triassic": [
+          18.0605,
+          -40.8394
+        ],
+        "jurassic": [
+          39.4633,
+          -49.6565
+        ],
+        "cretaceous": [
+          50.1278,
+          -75.5019
+        ],
+        "cenozoic": [
+          47.4173,
+          -86.4481
+        ],
+        "present": [
+          43.8833,
+          -102.25
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 120,
+        "paleozoic": -40,
+        "triassic": 240,
+        "jurassic": 200,
+        "cretaceous": 240,
+        "cenozoic": 560,
+        "present": 840
+      }
+    },
+    {
+      "species": "velociraptor",
+      "name_zh": "迅猛龍",
+      "location_index": 0,
+      "pbdb_collection": 46152,
+      "lat": 44.0,
+      "lng": 104.0,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -0.0864,
+          20.8744
+        ],
+        "paleozoic": [
+          38.3149,
+          80.1359
+        ],
+        "triassic": [
+          55.4986,
+          98.1699
+        ],
+        "jurassic": [
+          45.0718,
+          106.685
+        ],
+        "cretaceous": [
+          41.89,
+          92.5434
+        ],
+        "cenozoic": [
+          44.4194,
+          96.2368
+        ],
+        "present": [
+          44.0,
+          104.0
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -2040,
+        "paleozoic": -40,
+        "triassic": 1240,
+        "jurassic": 1200,
+        "cretaceous": 1360,
+        "cenozoic": 1480,
+        "present": 1360
+      }
+    },
+    {
+      "species": "velociraptor",
+      "name_zh": "迅猛龍",
+      "location_index": 1,
+      "pbdb_collection": 83719,
+      "lat": 41.788055,
+      "lng": 106.723892,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -0.8404,
+          139.7388
+        ],
+        "paleozoic": [
+          23.0351,
+          82.7157
+        ],
+        "triassic": [
+          52.5235,
+          99.6947
+        ],
+        "jurassic": [
+          42.4882,
+          109.076
+        ],
+        "cretaceous": [
+          39.6827,
+          95.4321
+        ],
+        "cenozoic": [
+          42.0316,
+          98.9657
+        ],
+        "present": [
+          41.7881,
+          106.7239
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 40,
+        "paleozoic": 280,
+        "triassic": 1200,
+        "jurassic": 160,
+        "cretaceous": 1120,
+        "cenozoic": 960,
+        "present": 1240
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "name_zh": "滄龍",
+      "location_index": 0,
+      "pbdb_collection": 138726,
+      "lat": 50.816666,
+      "lng": 5.683333,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -84.351,
+          104.9241
+        ],
+        "paleozoic": [
+          2.9944,
+          16.4492
+        ],
+        "triassic": [
+          32.0238,
+          6.9589
+        ],
+        "jurassic": [
+          42.582,
+          13.9486
+        ],
+        "cretaceous": [
+          43.0197,
+          4.995
+        ],
+        "cenozoic": [
+          46.6177,
+          2.7471
+        ],
+        "present": [
+          50.8167,
+          5.6833
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 40,
+        "paleozoic": 840,
+        "triassic": 240,
+        "jurassic": 120,
+        "cretaceous": 80,
+        "cenozoic": 80,
+        "present": 80
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "name_zh": "滄龍",
+      "location_index": 1,
+      "pbdb_collection": 82892,
+      "lat": 50.416668,
+      "lng": 3.933333,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -85.5307,
+          105.3261
+        ],
+        "paleozoic": [
+          2.3515,
+          15.4584
+        ],
+        "triassic": [
+          31.2074,
+          5.958
+        ],
+        "jurassic": [
+          42.1196,
+          12.4793
+        ],
+        "cretaceous": [
+          42.6798,
+          3.4534
+        ],
+        "cenozoic": [
+          46.2063,
+          1.1427
+        ],
+        "present": [
+          50.4167,
+          3.9333
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 160,
+        "paleozoic": 960,
+        "triassic": 0,
+        "jurassic": 120,
+        "cretaceous": 40,
+        "cenozoic": 120,
+        "present": 120
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "name_zh": "滄龍",
+      "location_index": 2,
+      "pbdb_collection": 207338,
+      "lat": 32.666943,
+      "lng": -88.105553,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -24.4591,
+          -103.878
+        ],
+        "paleozoic": [
+          -10.0897,
+          -25.0307
+        ],
+        "triassic": [
+          6.1321,
+          -30.3151
+        ],
+        "jurassic": [
+          26.6233,
+          -38.7398
+        ],
+        "cretaceous": [
+          36.3139,
+          -65.0497
+        ],
+        "cenozoic": [
+          34.5406,
+          -74.3659
+        ],
+        "present": [
+          32.6669,
+          -88.1056
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -200,
+        "paleozoic": 2880,
+        "triassic": 960,
+        "jurassic": 80,
+        "cretaceous": 40,
+        "cenozoic": 0,
+        "present": 40
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "name_zh": "滄龍",
+      "location_index": 3,
+      "pbdb_collection": 26818,
+      "lat": 39.763,
+      "lng": -75.127998,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -75.0083,
+          102.4106
+        ],
+        "paleozoic": [
+          -7.4515,
+          -11.8492
+        ],
+        "triassic": [
+          13.6236,
+          -19.9886
+        ],
+        "jurassic": [
+          32.3387,
+          -25.7879
+        ],
+        "cretaceous": [
+          40.2404,
+          -49.7355
+        ],
+        "cenozoic": [
+          39.8009,
+          -59.9316
+        ],
+        "present": [
+          39.763,
+          -75.128
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -640,
+        "paleozoic": 2720,
+        "triassic": 400,
+        "jurassic": 80,
+        "cretaceous": 80,
+        "cenozoic": -80,
+        "present": 40
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "name_zh": "滄龍",
+      "location_index": 4,
+      "pbdb_collection": 155565,
+      "lat": 43.969166,
+      "lng": 12.35,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -42.2418,
+          118.6705
+        ],
+        "paleozoic": [
+          -11.9267,
+          21.4355
+        ],
+        "triassic": [
+          22.1964,
+          14.2378
+        ],
+        "jurassic": [
+          31.4245,
+          18.8812
+        ],
+        "cretaceous": [
+          32.0542,
+          12.2388
+        ],
+        "cenozoic": [
+          35.9656,
+          10.9482
+        ],
+        "present": [
+          43.9692,
+          12.35
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 320,
+        "triassic": -40,
+        "jurassic": -4960,
+        "cretaceous": 40,
+        "cenozoic": 0,
+        "present": 160
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "name_zh": "滄龍",
+      "location_index": 5,
+      "pbdb_collection": 123268,
+      "lat": 32.883331,
+      "lng": -6.633333,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -62.0122,
+          110.8939
+        ],
+        "paleozoic": [
+          -8.6211,
+          0.9941
+        ],
+        "triassic": [
+          17.9142,
+          -8.0656
+        ],
+        "jurassic": [
+          27.7203,
+          -2.1146
+        ],
+        "cretaceous": [
+          24.5336,
+          -6.8667
+        ],
+        "cenozoic": [
+          27.3319,
+          -8.3015
+        ],
+        "present": [
+          32.8833,
+          -6.6333
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 1040,
+        "triassic": -40,
+        "jurassic": 360,
+        "cretaceous": -400,
+        "cenozoic": 840,
+        "present": 840
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "name_zh": "滄龍",
+      "location_index": 6,
+      "pbdb_collection": 215568,
+      "lat": -64.281387,
+      "lng": -56.80611,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": null,
+        "paleozoic": null,
+        "triassic": [
+          -66.3533,
+          -28.7389
+        ],
+        "jurassic": [
+          -54.2913,
+          -33.3012
+        ],
+        "cretaceous": [
+          -62.3492,
+          -67.6683
+        ],
+        "cenozoic": [
+          -63.4153,
+          -63.4006
+        ],
+        "present": [
+          -64.2814,
+          -56.8061
+        ]
+      },
+      "elevation_m": {
+        "cambrian": null,
+        "paleozoic": null,
+        "triassic": -40,
+        "jurassic": -80,
+        "cretaceous": -80,
+        "cenozoic": -160,
+        "present": -80
+      }
+    },
+    {
+      "species": "pachycephalosaurus",
+      "name_zh": "厚頭龍",
+      "location_index": 0,
+      "pbdb_collection": 48845,
+      "lat": 47.533298,
+      "lng": -106.916702,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -10.6111,
+          -87.8531
+        ],
+        "paleozoic": [
+          10.0916,
+          -29.0948
+        ],
+        "triassic": [
+          22.1491,
+          -43.6992
+        ],
+        "jurassic": [
+          43.6787,
+          -52.9752
+        ],
+        "cretaceous": [
+          54.5723,
+          -78.8505
+        ],
+        "cenozoic": [
+          51.5781,
+          -90.4121
+        ],
+        "present": [
+          47.5333,
+          -106.9167
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -120,
+        "paleozoic": -160,
+        "triassic": 200,
+        "jurassic": 160,
+        "cretaceous": 160,
+        "cenozoic": 280,
+        "present": 880
+      }
+    },
+    {
+      "species": "pachycephalosaurus",
+      "name_zh": "厚頭龍",
+      "location_index": 1,
+      "pbdb_collection": 58813,
+      "lat": 45.096218,
+      "lng": -102.090607,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -13.7333,
+          -90.616
+        ],
+        "paleozoic": [
+          6.1317,
+          -27.9169
+        ],
+        "triassic": [
+          19.2492,
+          -40.5581
+        ],
+        "jurassic": [
+          40.6334,
+          -49.2141
+        ],
+        "cretaceous": [
+          51.255,
+          -74.7724
+        ],
+        "cenozoic": [
+          48.5922,
+          -85.9667
+        ],
+        "present": [
+          45.0962,
+          -102.0906
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 120,
+        "paleozoic": -160,
+        "triassic": 240,
+        "jurassic": 200,
+        "cretaceous": 240,
+        "cenozoic": 480,
+        "present": 800
+      }
+    },
+    {
+      "species": "pachycephalosaurus",
+      "name_zh": "厚頭龍",
+      "location_index": 2,
+      "pbdb_collection": 64644,
+      "lat": 43.441799,
+      "lng": -104.411598,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -11.9533,
+          -92.1817
+        ],
+        "paleozoic": [
+          5.789,
+          -30.2492
+        ],
+        "triassic": [
+          17.8347,
+          -42.5308
+        ],
+        "jurassic": [
+          39.3221,
+          -51.7511
+        ],
+        "cretaceous": [
+          50.1482,
+          -78.0369
+        ],
+        "cenozoic": [
+          47.2463,
+          -88.8323
+        ],
+        "present": [
+          43.4418,
+          -104.4116
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -40,
+        "paleozoic": 240,
+        "triassic": 200,
+        "jurassic": 200,
+        "cretaceous": 200,
+        "cenozoic": 800,
+        "present": 1200
+      }
+    },
+    {
+      "species": "pachycephalosaurus",
+      "name_zh": "厚頭龍",
+      "location_index": 3,
+      "pbdb_collection": 168404,
+      "lat": 51.953251,
+      "lng": -112.935257,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -7.379,
+          -82.875
+        ],
+        "paleozoic": [
+          15.9751,
+          -29.0928
+        ],
+        "triassic": [
+          27.2403,
+          -46.9466
+        ],
+        "jurassic": [
+          48.8413,
+          -57.0631
+        ],
+        "cretaceous": [
+          59.9711,
+          -83.19
+        ],
+        "cenozoic": [
+          56.6261,
+          -95.5788
+        ],
+        "present": [
+          51.9533,
+          -112.9353
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -280,
+        "paleozoic": 0,
+        "triassic": 360,
+        "jurassic": 240,
+        "cretaceous": 240,
+        "cenozoic": 560,
+        "present": 840
+      }
+    },
+    {
+      "species": "triceratops",
+      "name_zh": "三角龍",
+      "location_index": 0,
+      "pbdb_collection": 38544,
+      "lat": 47.536201,
+      "lng": -107.083,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -10.4998,
+          -87.8378
+        ],
+        "paleozoic": [
+          10.1648,
+          -29.1813
+        ],
+        "triassic": [
+          22.1709,
+          -43.8181
+        ],
+        "jurassic": [
+          43.7046,
+          -53.1263
+        ],
+        "cretaceous": [
+          54.6087,
+          -79.0339
+        ],
+        "cenozoic": [
+          51.6008,
+          -90.5891
+        ],
+        "present": [
+          47.5362,
+          -107.083
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -120,
+        "paleozoic": -160,
+        "triassic": 240,
+        "jurassic": 120,
+        "cretaceous": 160,
+        "cenozoic": 360,
+        "present": 920
+      }
+    },
+    {
+      "species": "triceratops",
+      "name_zh": "三角龍",
+      "location_index": 1,
+      "pbdb_collection": 24851,
+      "lat": 46.466389,
+      "lng": -104.021111,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -12.4803,
+          -89.1212
+        ],
+        "paleozoic": [
+          8.0336,
+          -28.188
+        ],
+        "triassic": [
+          20.7884,
+          -41.7812
+        ],
+        "jurassic": [
+          42.2371,
+          -50.6245
+        ],
+        "cretaceous": [
+          52.9634,
+          -76.2024
+        ],
+        "cenozoic": [
+          50.1783,
+          -87.6312
+        ],
+        "present": [
+          46.4664,
+          -104.0211
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 0,
+        "paleozoic": -160,
+        "triassic": 200,
+        "jurassic": 240,
+        "cretaceous": 320,
+        "cenozoic": 440,
+        "present": 840
+      }
+    },
+    {
+      "species": "triceratops",
+      "name_zh": "三角龍",
+      "location_index": 2,
+      "pbdb_collection": 224486,
+      "lat": 45.002998,
+      "lng": -103.144997,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -12.984,
+          -90.663
+        ],
+        "paleozoic": [
+          6.4954,
+          -28.5777
+        ],
+        "triassic": [
+          19.2542,
+          -41.3533
+        ],
+        "jurassic": [
+          40.6831,
+          -50.2015
+        ],
+        "cretaceous": [
+          51.3846,
+          -75.9556
+        ],
+        "cenozoic": [
+          48.6304,
+          -87.1007
+        ],
+        "present": [
+          45.003,
+          -103.145
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 40,
+        "paleozoic": -120,
+        "triassic": 200,
+        "jurassic": 200,
+        "cretaceous": 200,
+        "cenozoic": 560,
+        "present": 920
+      }
+    },
+    {
+      "species": "triceratops",
+      "name_zh": "三角龍",
+      "location_index": 3,
+      "pbdb_collection": 52684,
+      "lat": 43.219185,
+      "lng": -104.547592,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -11.8343,
+          -92.3988
+        ],
+        "paleozoic": [
+          5.6714,
+          -30.4636
+        ],
+        "triassic": [
+          17.6287,
+          -42.6673
+        ],
+        "jurassic": [
+          39.1221,
+          -51.9306
+        ],
+        "cretaceous": [
+          49.9621,
+          -78.2816
+        ],
+        "cenozoic": [
+          47.0432,
+          -89.0301
+        ],
+        "present": [
+          43.2192,
+          -104.5476
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -120,
+        "paleozoic": 320,
+        "triassic": 200,
+        "jurassic": 200,
+        "cretaceous": 200,
+        "cenozoic": 920,
+        "present": 1280
+      }
+    },
+    {
+      "species": "triceratops",
+      "name_zh": "三角龍",
+      "location_index": 4,
+      "pbdb_collection": 47127,
+      "lat": 51.891899,
+      "lng": -113.005402,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -7.3258,
+          -82.9283
+        ],
+        "paleozoic": [
+          15.9606,
+          -29.1694
+        ],
+        "triassic": [
+          27.1902,
+          -47.0094
+        ],
+        "jurassic": [
+          48.7917,
+          -57.1487
+        ],
+        "cretaceous": [
+          59.9264,
+          -83.3105
+        ],
+        "cenozoic": [
+          56.5737,
+          -95.6765
+        ],
+        "present": [
+          51.8919,
+          -113.0054
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -240,
+        "paleozoic": 0,
+        "triassic": 360,
+        "jurassic": 240,
+        "cretaceous": 240,
+        "cenozoic": 560,
+        "present": 880
+      }
+    },
+    {
+      "species": "tyrannosaurus",
+      "name_zh": "暴龍",
+      "location_index": 0,
+      "pbdb_collection": 48848,
+      "lat": 47.96389,
+      "lng": -106.455559,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -10.9643,
+          -87.45
+        ],
+        "paleozoic": [
+          10.2314,
+          -28.5747
+        ],
+        "triassic": [
+          22.5222,
+          -43.2913
+        ],
+        "jurassic": [
+          44.0364,
+          -52.4316
+        ],
+        "cretaceous": [
+          54.8895,
+          -78.1138
+        ],
+        "cenozoic": [
+          51.9467,
+          -89.7953
+        ],
+        "present": [
+          47.9639,
+          -106.4556
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -40,
+        "paleozoic": -120,
+        "triassic": 240,
+        "jurassic": 120,
+        "cretaceous": 160,
+        "cenozoic": 280,
+        "present": 720
+      }
+    },
+    {
+      "species": "tyrannosaurus",
+      "name_zh": "暴龍",
+      "location_index": 1,
+      "pbdb_collection": 157189,
+      "lat": 45.053665,
+      "lng": -101.96788,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -13.8175,
+          -90.6648
+        ],
+        "paleozoic": [
+          6.0465,
+          -27.8711
+        ],
+        "triassic": [
+          19.1961,
+          -40.4728
+        ],
+        "jurassic": [
+          40.5753,
+          -49.1125
+        ],
+        "cretaceous": [
+          51.1888,
+          -74.6602
+        ],
+        "cenozoic": [
+          48.5351,
+          -85.849
+        ],
+        "present": [
+          45.0537,
+          -101.9679
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 120,
+        "paleozoic": -160,
+        "triassic": 240,
+        "jurassic": 240,
+        "cretaceous": 240,
+        "cenozoic": 480,
+        "present": 760
+      }
+    },
+    {
+      "species": "tyrannosaurus",
+      "name_zh": "暴龍",
+      "location_index": 2,
+      "pbdb_collection": 14610,
+      "lat": 46.099998,
+      "lng": -103.300003,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -12.9512,
+          -89.5323
+        ],
+        "paleozoic": [
+          7.4414,
+          -28.0076
+        ],
+        "triassic": [
+          20.3557,
+          -41.309
+        ],
+        "jurassic": [
+          41.7805,
+          -50.0629
+        ],
+        "cretaceous": [
+          52.4647,
+          -75.5983
+        ],
+        "cenozoic": [
+          49.7294,
+          -86.9699
+        ],
+        "present": [
+          46.1,
+          -103.3
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 40,
+        "paleozoic": -160,
+        "triassic": 240,
+        "jurassic": 280,
+        "cretaceous": 200,
+        "cenozoic": 560,
+        "present": 920
+      }
+    },
+    {
+      "species": "tyrannosaurus",
+      "name_zh": "暴龍",
+      "location_index": 3,
+      "pbdb_collection": 45878,
+      "lat": 43.441799,
+      "lng": -104.411598,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -11.9533,
+          -92.1817
+        ],
+        "paleozoic": [
+          5.789,
+          -30.2492
+        ],
+        "triassic": [
+          17.8347,
+          -42.5308
+        ],
+        "jurassic": [
+          39.3221,
+          -51.7511
+        ],
+        "cretaceous": [
+          50.1482,
+          -78.0369
+        ],
+        "cenozoic": [
+          47.2463,
+          -88.8323
+        ],
+        "present": [
+          43.4418,
+          -104.4116
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -40,
+        "paleozoic": 240,
+        "triassic": 200,
+        "jurassic": 200,
+        "cretaceous": 200,
+        "cenozoic": 800,
+        "present": 1200
+      }
+    },
+    {
+      "species": "tyrannosaurus",
+      "name_zh": "暴龍",
+      "location_index": 4,
+      "pbdb_collection": 54105,
+      "lat": 49.516666,
+      "lng": -108.816666,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -9.5924,
+          -85.7035
+        ],
+        "paleozoic": [
+          12.4205,
+          -28.7845
+        ],
+        "triassic": [
+          24.3234,
+          -44.6659
+        ],
+        "jurassic": [
+          45.8824,
+          -54.1202
+        ],
+        "cretaceous": [
+          56.844,
+          -79.9098
+        ],
+        "cenozoic": [
+          53.7547,
+          -91.868
+        ],
+        "present": [
+          49.5167,
+          -108.8167
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -120,
+        "paleozoic": -120,
+        "triassic": 360,
+        "jurassic": 160,
+        "cretaceous": 200,
+        "cenozoic": 680,
+        "present": 960
+      }
+    },
+    {
+      "species": "ammonite",
+      "name_zh": "菊石",
+      "location_index": 0,
+      "pbdb_collection": 147873,
+      "lat": 54.488998,
+      "lng": -0.6,
+      "own_map": "jurassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -84.2011,
+          49.8294
+        ],
+        "paleozoic": [
+          5.8281,
+          11.9694
+        ],
+        "triassic": [
+          33.871,
+          1.0515
+        ],
+        "jurassic": [
+          46.0561,
+          8.3698
+        ],
+        "cretaceous": [
+          46.9245,
+          -0.0526
+        ],
+        "cenozoic": [
+          50.2656,
+          -3.0324
+        ],
+        "present": [
+          54.489,
+          -0.6
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -880,
+        "paleozoic": 360,
+        "triassic": -40,
+        "jurassic": 80,
+        "cretaceous": -120,
+        "cenozoic": 0,
+        "present": 80
+      }
+    },
+    {
+      "species": "ammonite",
+      "name_zh": "菊石",
+      "location_index": 1,
+      "pbdb_collection": 165369,
+      "lat": 51.772999,
+      "lng": 7.384,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -83.0288,
+          99.936
+        ],
+        "paleozoic": [
+          4.1864,
+          17.2412
+        ],
+        "triassic": [
+          33.3385,
+          7.6277
+        ],
+        "jurassic": [
+          43.6038,
+          15.3189
+        ],
+        "cretaceous": [
+          43.9232,
+          6.5226
+        ],
+        "cenozoic": [
+          47.5886,
+          4.2899
+        ],
+        "present": [
+          51.773,
+          7.384
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -480,
+        "paleozoic": 520,
+        "triassic": 240,
+        "jurassic": 80,
+        "cretaceous": 80,
+        "cenozoic": -80,
+        "present": 80
+      }
+    },
+    {
+      "species": "ammonite",
+      "name_zh": "菊石",
+      "location_index": 2,
+      "pbdb_collection": 38776,
+      "lat": 31.376944,
+      "lng": -4.057778,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -59.3273,
+          118.121
+        ],
+        "paleozoic": [
+          -12.0368,
+          3.8763
+        ],
+        "triassic": [
+          15.8395,
+          -3.9644
+        ],
+        "jurassic": [
+          25.2715,
+          0.0285
+        ],
+        "cretaceous": [
+          22.5434,
+          -4.9571
+        ],
+        "cenozoic": [
+          25.4857,
+          -6.1779
+        ],
+        "present": [
+          31.3769,
+          -4.0578
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 680,
+        "triassic": 400,
+        "jurassic": 360,
+        "cretaceous": -400,
+        "cenozoic": 840,
+        "present": 840
+      }
+    },
+    {
+      "species": "ammonite",
+      "name_zh": "菊石",
+      "location_index": 3,
+      "pbdb_collection": 86497,
+      "lat": -16.5,
+      "lng": 46.0,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -24.1815,
+          175.1991
+        ],
+        "paleozoic": [
+          -61.2028,
+          30.137
+        ],
+        "triassic": [
+          -26.453,
+          28.4843
+        ],
+        "jurassic": [
+          -28.226,
+          23.9826
+        ],
+        "cretaceous": [
+          -30.9389,
+          37.6671
+        ],
+        "cenozoic": [
+          -26.0178,
+          38.7303
+        ],
+        "present": [
+          -16.5,
+          46.0
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 280,
+        "paleozoic": 240,
+        "triassic": 80,
+        "jurassic": 160,
+        "cretaceous": 160,
+        "cenozoic": 160,
+        "present": 160
+      }
+    },
+    {
+      "species": "modern_bird",
+      "name_zh": "現代鳥類",
+      "location_index": 0,
+      "pbdb_collection": 233507,
+      "lat": -63.858891,
+      "lng": -57.570278,
+      "own_map": "cretaceous",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": null,
+        "paleozoic": null,
+        "triassic": [
+          -66.528,
+          -30.0137
+        ],
+        "jurassic": [
+          -54.3006,
+          -34.224
+        ],
+        "cretaceous": [
+          -61.9038,
+          -68.3162
+        ],
+        "cenozoic": [
+          -62.9834,
+          -64.1145
+        ],
+        "present": [
+          -63.8589,
+          -57.5703
+        ]
+      },
+      "elevation_m": {
+        "cambrian": null,
+        "paleozoic": null,
+        "triassic": -40,
+        "jurassic": 280,
+        "cretaceous": 640,
+        "cenozoic": 440,
+        "present": 440
+      }
+    },
+    {
+      "species": "anomalocaris",
+      "name_zh": "奇蝦",
+      "location_index": 0,
+      "pbdb_collection": 121962,
+      "lat": 51.433334,
+      "lng": -116.466667,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -1.8009,
+          -82.8678
+        ],
+        "paleozoic": [
+          19.0186,
+          -33.9951
+        ],
+        "triassic": [
+          27.3898,
+          -53.2231
+        ],
+        "jurassic": [
+          48.8773,
+          -65.5352
+        ],
+        "cretaceous": [
+          60.1855,
+          -88.7365
+        ],
+        "cenozoic": [
+          56.505,
+          -99.6565
+        ],
+        "present": [
+          51.4333,
+          -116.4667
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": -160,
+        "triassic": 0,
+        "jurassic": 680,
+        "cretaceous": 400,
+        "cenozoic": 1400,
+        "present": 2000
+      }
+    },
+    {
+      "species": "hallucigenia",
+      "name_zh": "怪誕蟲",
+      "location_index": 1,
+      "pbdb_collection": 86929,
+      "lat": 24.84,
+      "lng": 102.410278,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          35.5761,
+          162.2755
+        ],
+        "paleozoic": [
+          -15.3078,
+          96.7617
+        ],
+        "triassic": [
+          28.6323,
+          92.1542
+        ],
+        "jurassic": [
+          22.4844,
+          107.6945
+        ],
+        "cretaceous": [
+          19.7704,
+          98.0278
+        ],
+        "cenozoic": [
+          22.0063,
+          99.7791
+        ],
+        "present": [
+          24.84,
+          102.4103
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": -240,
+        "triassic": 40,
+        "jurassic": 1760,
+        "cretaceous": 1560,
+        "cenozoic": 1640,
+        "present": 2120
+      }
+    },
+    {
+      "species": "haikouichthys",
+      "name_zh": "海口魚",
+      "location_index": 0,
+      "pbdb_collection": 68083,
+      "lat": 24.806944,
+      "lng": 102.584999,
+      "own_map": "cambrian",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          35.5007,
+          162.0993
+        ],
+        "paleozoic": [
+          -15.1871,
+          96.8737
+        ],
+        "triassic": [
+          28.6101,
+          92.337
+        ],
+        "jurassic": [
+          22.4976,
+          107.8693
+        ],
+        "cretaceous": [
+          19.8083,
+          98.1952
+        ],
+        "cenozoic": [
+          22.0328,
+          99.9515
+        ],
+        "present": [
+          24.8069,
+          102.585
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": -240,
+        "triassic": 40,
+        "jurassic": 1680,
+        "cretaceous": 1680,
+        "cenozoic": 1640,
+        "present": 2000
+      }
+    },
+    {
+      "species": "mesosaurus",
+      "name_zh": "中龍",
+      "location_index": 0,
+      "pbdb_collection": 90257,
+      "lat": -28.737499,
+      "lng": 24.766666,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -31.932,
+          -147.4245
+        ],
+        "paleozoic": [
+          -65.9999,
+          -50.663
+        ],
+        "triassic": [
+          -49.2442,
+          -3.7401
+        ],
+        "jurassic": [
+          -39.29,
+          -8.7792
+        ],
+        "cretaceous": [
+          -41.6323,
+          12.0235
+        ],
+        "cenozoic": [
+          -37.5302,
+          14.973
+        ],
+        "present": [
+          -28.7375,
+          24.7667
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 200,
+        "paleozoic": -160,
+        "triassic": 480,
+        "jurassic": 520,
+        "cretaceous": 480,
+        "cenozoic": 520,
+        "present": 1240
+      }
+    },
+    {
+      "species": "glossopteris",
+      "name_zh": "舌羊齒",
+      "location_index": 0,
+      "pbdb_collection": 30166,
+      "lat": 23.9,
+      "lng": 87.0,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -7.0949,
+          -178.0134
+        ],
+        "paleozoic": [
+          -70.3348,
+          70.0722
+        ],
+        "triassic": [
+          -36.8473,
+          46.2254
+        ],
+        "jurassic": [
+          -42.5813,
+          40.5329
+        ],
+        "cretaceous": [
+          -27.5903,
+          69.8061
+        ],
+        "cenozoic": [
+          -3.687,
+          76.8262
+        ],
+        "present": [
+          23.9,
+          87.0
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 240,
+        "paleozoic": 240,
+        "triassic": 200,
+        "jurassic": 280,
+        "cretaceous": 320,
+        "cenozoic": 280,
+        "present": 160
+      }
+    },
+    {
+      "species": "dunkleosteus",
+      "name_zh": "鄧氏魚",
+      "location_index": 0,
+      "pbdb_collection": 181412,
+      "lat": 41.405235,
+      "lng": -82.595367,
+      "own_map": "paleozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -28.0728,
+          -93.7414
+        ],
+        "paleozoic": [
+          -3.9853,
+          -17.3312
+        ],
+        "triassic": [
+          14.9109,
+          -25.932
+        ],
+        "jurassic": [
+          34.6794,
+          -32.2878
+        ],
+        "cretaceous": [
+          43.4825,
+          -56.3619
+        ],
+        "cenozoic": [
+          42.4214,
+          -66.9543
+        ],
+        "present": [
+          41.4052,
+          -82.5954
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -80,
+        "paleozoic": 40,
+        "triassic": 360,
+        "jurassic": 200,
+        "cretaceous": 240,
+        "cenozoic": 240,
+        "present": 200
+      }
+    },
+    {
+      "species": "lystrosaurus",
+      "name_zh": "水龍獸",
+      "location_index": 0,
+      "pbdb_collection": 144320,
+      "lat": -31.866667,
+      "lng": 24.549999,
+      "own_map": "triassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -30.6038,
+          -144.1022
+        ],
+        "paleozoic": [
+          -65.6384,
+          -58.2697
+        ],
+        "triassic": [
+          -51.8893,
+          -6.3901
+        ],
+        "jurassic": [
+          -41.6434,
+          -11.5017
+        ],
+        "cretaceous": [
+          -44.683,
+          11.0346
+        ],
+        "cenozoic": [
+          -40.6223,
+          14.309
+        ],
+        "present": [
+          -31.8667,
+          24.55
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 160,
+        "paleozoic": -840,
+        "triassic": 1680,
+        "jurassic": 1200,
+        "cretaceous": 1120,
+        "cenozoic": 1480,
+        "present": 1400
+      }
+    },
+    {
+      "species": "coelophysis",
+      "name_zh": "腔骨龍",
+      "location_index": 0,
+      "pbdb_collection": 48422,
+      "lat": 36.331699,
+      "lng": -106.473099,
+      "own_map": "triassic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -5.7041,
+          -99.1389
+        ],
+        "paleozoic": [
+          3.1083,
+          -39.1696
+        ],
+        "triassic": [
+          11.1329,
+          -49.1771
+        ],
+        "jurassic": [
+          32.7334,
+          -59.85
+        ],
+        "cretaceous": [
+          43.7552,
+          -83.8232
+        ],
+        "cenozoic": [
+          40.4679,
+          -92.5358
+        ],
+        "present": [
+          36.3317,
+          -106.4731
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -200,
+        "paleozoic": 440,
+        "triassic": 360,
+        "jurassic": 1200,
+        "cretaceous": 520,
+        "cenozoic": 1200,
+        "present": 1920
+      }
+    },
+    {
+      "species": "pakicetus",
+      "name_zh": "巴基鯨",
+      "location_index": 0,
+      "pbdb_collection": 45586,
+      "lat": 33.633331,
+      "lng": 72.188889,
+      "own_map": "cenozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -9.0684,
+          165.7481
+        ],
+        "paleozoic": [
+          -54.6155,
+          61.2847
+        ],
+        "triassic": [
+          -20.6553,
+          46.638
+        ],
+        "jurassic": [
+          -26.7833,
+          44.9063
+        ],
+        "cretaceous": [
+          -13.5893,
+          61.0772
+        ],
+        "cenozoic": [
+          9.5037,
+          67.3954
+        ],
+        "present": [
+          33.6333,
+          72.1889
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -160,
+        "paleozoic": 200,
+        "triassic": -40,
+        "jurassic": 240,
+        "cretaceous": -200,
+        "cenozoic": 160,
+        "present": 440
+      }
+    },
+    {
+      "species": "darwinius",
+      "name_zh": "達爾文猴",
+      "location_index": 0,
+      "pbdb_collection": 22701,
+      "lat": 49.9333,
+      "lng": 8.7333,
+      "own_map": "cenozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -40.8697,
+          107.6904
+        ],
+        "paleozoic": [
+          2.6438,
+          18.559
+        ],
+        "triassic": [
+          32.0409,
+          9.4786
+        ],
+        "jurassic": [
+          41.8264,
+          16.646
+        ],
+        "cretaceous": [
+          42.0484,
+          7.5771
+        ],
+        "cenozoic": [
+          45.7631,
+          5.5753
+        ],
+        "present": [
+          49.9333,
+          8.7333
+        ]
+      },
+      "elevation_m": {
+        "cambrian": -680,
+        "paleozoic": 2240,
+        "triassic": 400,
+        "jurassic": 200,
+        "cretaceous": 120,
+        "cenozoic": 160,
+        "present": 200
+      }
+    },
+    {
+      "species": "basilosaurus",
+      "name_zh": "龍王鯨",
+      "location_index": 0,
+      "pbdb_collection": 13103,
+      "lat": 29.29627,
+      "lng": 30.04631,
+      "own_map": "cenozoic",
+      "spans_maps": [],
+      "paleo": {
+        "cambrian": [
+          -34.7737,
+          141.8651
+        ],
+        "paleozoic": [
+          -30.5122,
+          28.1277
+        ],
+        "triassic": [
+          3.7937,
+          22.9372
+        ],
+        "jurassic": [
+          9.0941,
+          25.4263
+        ],
+        "cretaceous": [
+          15.3268,
+          25.2291
+        ],
+        "cenozoic": [
+          19.9232,
+          25.185
+        ],
+        "present": [
+          29.2963,
+          30.0463
+        ]
+      },
+      "elevation_m": {
+        "cambrian": 40,
+        "paleozoic": -80,
+        "triassic": 280,
+        "jurassic": 160,
+        "cretaceous": -80,
+        "cenozoic": 80,
+        "present": 160
+      }
+    }
+  ]
+}

@@ -128,6 +128,14 @@
     ]
   },
   {
+    "name": "AMNH: Shelf Life 10: The Dinosaurs of Ghost Ranch",
+    "url": "https://www.amnh.org/explore/videos/shelf-life/ghost-ranch-fossil-site",
+    "license": "版權所有",
+    "used_by": [
+      "腔骨龍"
+    ]
+  },
+  {
     "name": "Australian Museum: Platypus（原文單位為毫米與公克）",
     "url": "https://australian.museum/learn/animals/mammals/platypus/",
     "license": "版權所有",
@@ -149,6 +157,14 @@
     "license": "版權所有",
     "used_by": [
       "蚊子"
+    ]
+  },
+  {
+    "name": "Bajpai & Gingerich (1998). A new Eocene archaeocete (Mammalia, Cetacea) from India and the time of origin of whales. PNAS 95",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC28065",
+    "license": "版權所有",
+    "used_by": [
+      "巴基鯨"
     ]
   },
   {
@@ -256,6 +272,14 @@
     ]
   },
   {
+    "name": "Bugos & McDavid (2024). Immature skulls of the theropod dinosaur Coelophysis bauri from Ghost Ranch, New Mexico. Acta Palaeontologica Polonica 69(4)",
+    "url": "https://www.app.pan.pl/archive/published/app69/app010852023.html",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "腔骨龍"
+    ]
+  },
+  {
     "name": "Bureau of Land Management (2020). Fossils from BLM lands help confirm a new species of Allosaur",
     "url": "https://www-26.blm.gov/blog/2020-04-30/fossils-blm-lands-help-confirm-new-species-allosaur",
     "license": "版權所有",
@@ -304,11 +328,27 @@
     ]
   },
   {
+    "name": "Carnegie Museum of Natural History: What did dinosaurs sound like? A brief foray into paleoacoustics in science and film",
+    "url": "https://carnegiemnh.org/what-did-dinosaurs-sound-like-paleoacoustics",
+    "license": "版權所有",
+    "used_by": [
+      "暴龍"
+    ]
+  },
+  {
     "name": "Carney, R. M., et al. (2020). Evidence corroborates identity of isolated fossil feather as a wing covert of Archaeopteryx. Scientific Reports, 10, 15593",
     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7528088/",
     "license": "CC BY 4.0",
     "used_by": [
       "始祖鳥"
+    ]
+  },
+  {
+    "name": "CBC News: Mammal ancestor hibernation",
+    "url": "https://www.cbc.ca/news/technology/mammal-ancestor-hibernation-1.5703316",
+    "license": "版權所有",
+    "used_by": [
+      "水龍獸"
     ]
   },
   {
@@ -365,6 +405,14 @@
     "license": "CC BY 4.0",
     "used_by": [
       "腔棘魚"
+    ]
+  },
+  {
+    "name": "Cleveland Museum of Natural History（Google Arts & Culture）: Dunkleosteus terrelli",
+    "url": "https://artsandculture.google.com/asset/dunkleosteus-terrelli/OAF4V4PVU9Qo6w",
+    "license": "版權所有",
+    "used_by": [
+      "鄧氏魚"
     ]
   },
   {
@@ -795,11 +843,35 @@
     ]
   },
   {
+    "name": "Franzen et al. (2009). Complete Primate Skeleton from the Middle Eocene of Messel in Germany. PLoS ONE 4(5): e5723",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005723",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "達爾文猴"
+    ]
+  },
+  {
     "name": "Gaines, R. R. & Droser, M. L. (2003). Paleoecology of the familiar trilobite Elrathia kingii: an early exaerobic zone inhabitant. Geology, 31(11), 941–944",
     "url": "https://trilobyte.ucr.edu/sites/g/files/rcwecm4886/files/2020-07/gainesdroser_2003.pdf",
     "license": "版權所有",
     "used_by": [
       "三葉蟲"
+    ]
+  },
+  {
+    "name": "Galton, P. M. (2020). Dermal armor of plated ornithischian dinosaur Stegosaurus from Morrison Formation (Upper Jurassic) of Colorado and Wyoming. Revue de Paléobiologie, 39(2), 311–370",
+    "url": "https://zenodo.org/records/4460690/files/311-370_Galton.pdf",
+    "license": "版權所有",
+    "used_by": [
+      "劍龍"
+    ]
+  },
+  {
+    "name": "Geological Society: Fossil Evidence from the Southern Hemisphere",
+    "url": "https://www.geolsoc.org.uk/Plate-Tectonics/Chap1-Pioneers-of-Plate-Tectonics/Alfred-Wegener/Fossil-Evidence-from-the-Southern-Hemisphere",
+    "license": "版權所有",
+    "used_by": [
+      "中龍"
     ]
   },
   {
@@ -983,6 +1055,14 @@
     "license": "版權所有",
     "used_by": [
       "蛇頸龍"
+    ]
+  },
+  {
+    "name": "Ji, Q. & Ji, S. (1996). On the discovery of the earliest fossil bird in China (Sinosauropteryx gen. nov.) and the origin of birds. Chinese Geology, 233, 30–33（Smithsonian 英譯本）",
+    "url": "https://www.naturalhistory.si.edu/sites/default/files/media/translated_publications/Ji%26amp%3BJi_96.pdf",
+    "license": "版權所有",
+    "used_by": [
+      "中華龍鳥"
     ]
   },
   {
@@ -1302,6 +1382,14 @@
     ]
   },
   {
+    "name": "National Geographic Education: Who Was Ida?",
+    "url": "https://education.nationalgeographic.org/resource/who-was-ida/",
+    "license": "版權所有",
+    "used_by": [
+      "達爾文猴"
+    ]
+  },
+  {
     "name": "National Library Board Singapore, Infopedia: Red junglefowl",
     "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_541_2004-12-24.html",
     "license": "版權所有",
@@ -1540,6 +1628,14 @@
     ]
   },
   {
+    "name": "Natural History Museum: Prehistoric fish timeline",
+    "url": "https://www.nhm.ac.uk/discover/prehistoric-fish-timeline.html",
+    "license": "版權所有",
+    "used_by": [
+      "海口魚"
+    ]
+  },
+  {
     "name": "Natural History Museum: Snakestones: the myth, magic and science of ammonites",
     "url": "https://nhm.ac.uk/discover/snakestones-ammonites-myth-magic-science.html",
     "license": "版權所有",
@@ -1644,6 +1740,14 @@
     ]
   },
   {
+    "name": "North Carolina State University News (2025). Nanotyrannus confirmed: Dueling Dinosaurs fossil rewrites the story of T. rex",
+    "url": "https://news.ncsu.edu/?p=1530950",
+    "license": "版權所有",
+    "used_by": [
+      "三角龍"
+    ]
+  },
+  {
     "name": "North Dakota Geological Survey: Hell Creek Formation",
     "url": "https://www.dmr.nd.gov/ndfossil/Poster/hellcreek/pdf/Hell_Creek.pdf",
     "license": "版權所有",
@@ -1686,6 +1790,14 @@
     ]
   },
   {
+    "name": "Office of the Governor of North Carolina (2025). Governor Josh Stein, North Carolina Museum of Natural Sciences, and NC State University announce groundbreaking dinosaur discovery",
+    "url": "https://governor.nc.gov/news/press-releases/2025/10/30/governor-josh-stein-north-carolina-museum-natural-sciences-and-nc-state-university-announce",
+    "license": "版權所有",
+    "used_by": [
+      "三角龍"
+    ]
+  },
+  {
     "name": "Ohio State University Extension (2019). Performing a physical exam on a chicken",
     "url": "https://ohioline.osu.edu/factsheet/vme-20",
     "license": "版權所有",
@@ -1710,11 +1822,693 @@
     ]
   },
   {
+    "name": "Osborn, H. F. (1924). Three new Theropoda, Protoceratops zone, central Mongolia. American Museum Novitates, 144",
+    "url": "https://core.ac.uk/download/18225666.pdf",
+    "license": "版權所有",
+    "used_by": [
+      "迅猛龍"
+    ]
+  },
+  {
     "name": "Osterloff, E. Natural History Museum: How an asteroid ended the age of the dinosaurs",
     "url": "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
     "license": "版權所有",
     "used_by": [
       "白堊紀末大滅絕"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 118054：Kyrshabakty River, 1465-2",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=118054",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 121962：Walcott Quarry, Fossil Ridge, Greater Phyllopod Bed",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=121962",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "奇蝦"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 123268：Oulad Abdoun Basin (Couche III, general)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=123268",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "滄龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 13103：Wadi Hitan ZV-54NW",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=13103",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "龍王鯨"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 137287：UCMP V6899, Moenkopi Point, Pumpkin Patch",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=137287",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "雙冠龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 138726：ENCI-Maastricht B.V. quarry (Nekum)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=138726",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "滄龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 139854：Lyme Regis (Higgins/Anning collection)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=139854",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "蛇頸龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 144320：Rhenosterberg (Lystrosaurus Assemblage Zone)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=144320",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "水龍獸"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 14610：PTRM V92067",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=14610",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "暴龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 147873：Foreshore between Whitby and Saltwick Nab, bed 55",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=147873",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "菊石"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 155565：Monte Ceti Quarry",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=155565",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "滄龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 157189：\"Sue\" site (PROXY)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=157189",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "暴龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 165369：Lüdinghausen-Seppenrade",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=165369",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "菊石"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 168404：Theropod Knob",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=168404",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "厚頭龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 181412：Rye Beach Roac",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=181412",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "鄧氏魚"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 184641：AN12",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=184641",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 205828：Zrigat",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=205828",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "棘龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 207338：ASu-14",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=207338",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "滄龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 208204：Hamar Laghdad \"Red Cliff\", latest Emsian Trilobites ",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=208204",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 20957：Valongo Fm., Valongo, Portugal",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=20957",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 215568：Mosasaurs of the Lopez de Bertodano Formation",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=215568",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "滄龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 216：Elrathia kingii community, Wheeler Shale",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=216",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 219695：UCR loc. 10, Marble Mountains",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=219695",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 223279：Loc004, embankment south of the railway station, Jemelle",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=223279",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 224486：Triceratops Quarry, Licking Ranch",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=224486",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三角龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 22680：\"Gruhalde\" clay quarry, Frick (Bed 65)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22680",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "板龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 22683：Trossingen - Obere Mühle (lower)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22683",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "板龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 22701：Messel",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22701",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "達爾文猴"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 232892：Left bank of Lena River, below the mouth of the stream Biskaebit. Bed 5",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=232892",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 233507：Sandwich Bluff, Cape Lamb (SBM 8)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=233507",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "現代鳥類"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 233954：Big Gully",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=233954",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 235818：Volkhov river",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=235818",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 24563：Guimarota",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24563",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "異特龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 24851：Pretty Butte, Cannonball Creek",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24851",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三角龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 24877：northeast edge, Cancha de Bochas",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24877",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "始盜龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 24941：Trilobites of the Arctinurus boltoni Assoc., Lewiston Mbr. of the Rochester Sh.",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24941",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 25127：Gebel el Dist (7p)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=25127",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "棘龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 25836：Bois de Cassagne, Poligny",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=25836",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "板龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 26818：Inversand Company pit / Edelman Fossil Park, Sewell (Navesink)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=26818",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "滄龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 278624：Sirig Taghat",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=278624",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "棘龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 278643：Dawangzhangzi",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=278643",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "中華龍鳥"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 28267：Craddock Bonebed, Brush Creek, 38 (Arroyo Formation)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28267",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "異齒龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 28366：Felch Quarry 1, Garden Park",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28366",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "異特龍",
+      "劍龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 30166：Raniganj",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=30166",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "舌羊齒"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 3103：Haragan Formation, R. Carroll's Lower Quarry, Oklahoma",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=3103",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 37055：Upper Belen Fmn., Phacopina aspera bed, La Paz Province, Bolivia",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=37055",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 383：Fulton community, Fulton Shale, Cincinnati Arch, Cincinnati \"region\"",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=383",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 38544：LACM 7245, Engdahl Ranch",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38544",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三角龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 38680：Andrès (MNHN-UL)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38680",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "異特龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 38776：Eifelian 'red cliff' at Hamar Laghdad, N. Tafilalt",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38776",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "菊石"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 45586：H-GSP 62",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=45586",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "巴基鯨"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 45878：Seven Mile Creek (AMNH)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=45878",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "暴龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 46152：Shabarakh Usu (AMNH loc. 12049)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46152",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "迅猛龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 46439：Cleveland-Lloyd Dinosaur Quarry",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46439",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "異特龍",
+      "劍龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 46460：Howe Quarry",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46460",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "異特龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 47127：T. albertensis type, Knudsen's Coulee (NMC)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=47127",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三角龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 48422：Ghost Ranch Quarry",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48422",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "腔骨龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 48845：Jennifer's Domehead, UCMP V-83049",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48845",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "厚頭龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 48848：Big Dry Quarry",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48848",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "暴龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 49338：Stovall's Pit 1, Kenton (OMNH V92)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=49338",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "異特龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 50469：Sihetun, Yixian bed 6 (28)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=50469",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "中華龍鳥"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 52684：Lance Creek, southwest of Warren",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=52684",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三角龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 53034：Blumenberg quarry, Eichstätt",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=53034",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "始祖鳥"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 53036：Langenaltheim quarry",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=53036",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "始祖鳥"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 54105：Eastend \"Scotty\" site, RSM loc. 72F07-0022",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=54105",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "暴龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 56683：Riggs Quarry 13, Fruita (FMNH)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=56683",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "腕龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 58813：Dracorex type site",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=58813",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "厚頭龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 62561：Red Canyon Ranch Quarry",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=62561",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "劍龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 64644：Seven Mile Creek (USNM)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=64644",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "厚頭龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 64752：Indian Wells Canyon, Alamogordo, Caballero Formation, Otero",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=64752",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 68083：Haikou [Yuanshan Fm (formerly Qiongzhusi)]",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=68083",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "海口魚"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 73529：Pribram-Jince area, Eccaparadoxides pusillus zone",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=73529",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 73610：Casal Novo, Batalha",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=73610",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "劍龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 79893：Wren's Nest",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=79893",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 80112：Bromacker Quarry (upper level of Tambach sandstone)",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=80112",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "異齒龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 82892：Craie de Ciply, Mons Basin",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=82892",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "滄龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 83719：SBDE Quarry 99BM-III",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=83719",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "迅猛龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 84428：BA -210 [Great Phyllopod Bed, Walcott Quarry Mbr, Burgess Shale Fm]",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=84428",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 86497：Ambarimaninga",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86497",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "菊石"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 86929：Shankou, Anning [Maotianshan Shale Mbr, Yuanshan Fm]",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86929",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "怪誕蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 86933：Chengjiang - live count [Maotianshan Shale Mbr, Yuanshan Fm]",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86933",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "三葉蟲"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 90257：Kimberley",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=90257",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "中龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 93217：north side, Smoky Hill River, 5 mi W Russell Springs",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=93217",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "無齒翼龍"
+    ]
+  },
+  {
+    "name": "Paleobiology Database 採集點 94635：Brown Ranch, SDSM V614",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=94635",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "無齒翼龍"
     ]
   },
   {
@@ -1731,6 +2525,14 @@
     "license": "版權所有",
     "used_by": [
       "始盜龍"
+    ]
+  },
+  {
+    "name": "PBS NewsHour / Associated Press (2026). T. rex had a body temperature similar to our own, study finds",
+    "url": "https://pbs.org/newshour/science/t-rex-had-a-body-temperature-similar-to-our-own-study-finds",
+    "license": "版權所有",
+    "used_by": [
+      "暴龍"
     ]
   },
   {
@@ -1787,6 +2589,14 @@
     "license": "版權所有",
     "used_by": [
       "人類出現"
+    ]
+  },
+  {
+    "name": "Royal Ontario Museum: New Research from the Burgess Shale: Thorny worms that swarmed in the Cambrian seas",
+    "url": "https://www.rom.on.ca/blogs/new-research-burgess-shale-thorny-worms-swarmed-cambrian-seas",
+    "license": "版權所有",
+    "used_by": [
+      "怪誕蟲"
     ]
   },
   {
@@ -1911,8 +2721,32 @@
     ]
   },
   {
+    "name": "ScienceNews: See beautiful fossils from top Cambrian sites around the world",
+    "url": "https://www.sciencenews.org/article/iconic-fossils-some-worlds-top-cambrian-sites",
+    "license": "版權所有",
+    "used_by": [
+      "怪誕蟲"
+    ]
+  },
+  {
+    "name": "Scientific American (2025). 'Dueling Dinosaurs' fossil solves the mystery of a 'mini T. rex'（報導 Zanno, L. E. & Napoli, J. G. (2025). Nature, doi:10.1038/s41586-025-09801-6）",
+    "url": "https://www.scientificamerican.com/article/nanotyrannus-isnt-a-juvenile-t-rex-its-a-separate-dinosaur/",
+    "license": "版權所有",
+    "used_by": [
+      "三角龍"
+    ]
+  },
+  {
     "name": "Sereno, P. C., Forster, C. A., Rogers, R. R., & Monetta, A. M. (1993). Primitive dinosaur skeleton from Argentina and the early evolution of Dinosauria. Nature, 361, 64–66",
     "url": "https://doi.org/10.1038/361064a0",
+    "license": "版權所有",
+    "used_by": [
+      "始盜龍"
+    ]
+  },
+  {
+    "name": "Sereno, P. C., Martínez, R. N., & Alcober, O. A. (2012). Osteology of Eoraptor lunensis (Dinosauria, Sauropodomorpha). Journal of Vertebrate Paleontology, 32(sup1), 83–179",
+    "url": "https://doi.org/10.1080/02724634.2013.820113",
     "license": "版權所有",
     "used_by": [
       "始盜龍"
@@ -2140,6 +2974,22 @@
     ]
   },
   {
+    "name": "UCLA Newsroom (2026). Scientists finally know the body temperature of the Tyrannosaurus rex（報導 Science Advances 研究，doi:10.1126/sciadv.aeb7653）",
+    "url": "https://newsroom.ucla.edu/releases/scientists-finally-know-the-body-temperature-of-the-tyrannosaurus-rex",
+    "license": "版權所有",
+    "used_by": [
+      "暴龍"
+    ]
+  },
+  {
+    "name": "UCMP Berkeley: Introduction to the Glossopteridales",
+    "url": "https://ucmp.berkeley.edu/seedplants/pteridosperms/glossopterids.html",
+    "license": "版權所有",
+    "used_by": [
+      "舌羊齒"
+    ]
+  },
+  {
     "name": "UCMP Berkeley: Localities of the Jurassic: Solnhofen",
     "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/solnhofen.html",
     "license": "版權所有",
@@ -2276,6 +3126,14 @@
     ]
   },
   {
+    "name": "University of Texas at Austin (2016). Bird research suggests calling dinosaurs may have been tight-lipped（報導 Riede, T., et al. (2016). Evolution）",
+    "url": "https://www.jsg.utexas.edu/news/2016/07/bird-research-suggests-calling-dinosaurs-may-have-been-tight-lipped/",
+    "license": "版權所有",
+    "used_by": [
+      "暴龍"
+    ]
+  },
+  {
     "name": "University of Toronto News (2014). Dimetrodon had \"steak knife\" teeth, researchers say（報導 Brink, K. S. & Reisz, R. R. (2014). Nature Communications）",
     "url": "https://utoronto.ca/news/dimetrodon-had-steak-knife-teeth-researchers-say",
     "license": "版權所有",
@@ -2324,6 +3182,14 @@
     ]
   },
   {
+    "name": "Voss et al. (2019). Stomach contents of the archaeocete Basilosaurus isis. PLoS ONE",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326415",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "龍王鯨"
+    ]
+  },
+  {
     "name": "Western Australian Museum, Dinosaur Discovery: Spinosaurus",
     "url": "https://museum.wa.gov.au/explore/dinosaur-discovery/spinosaurus",
     "license": "版權所有",
@@ -2340,11 +3206,43 @@
     ]
   },
   {
+    "name": "Whitney & Sidor (2020). Evidence of torpor in the tusks of Lystrosaurus from the Early Triassic of Antarctica. Communications Biology, 3, 471",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7453012",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "水龍獸"
+    ]
+  },
+  {
+    "name": "Wikimedia Commons: Glossopteris fossil seed fern leaves (Illawarra Coal Measures, Upper Permian; Dunedoo area, New South Wales, Australia)",
+    "url": "https://commons.wikimedia.org/wiki/File:Glossopteris_fossil_seed_fern_leaves_in_claystone_(Illawarra_Coal_Measures,_Upper_Permian;_Dunedoo_area,_New_South_Wales,_Australia)_(15448560516).jpg",
+    "license": "CC BY 2.0",
+    "used_by": [
+      "舌羊齒"
+    ]
+  },
+  {
+    "name": "Wikipedia: Anomalocaris（引用 Wu et al. 2021；Lerosey-Aubril & Pates 2018；Paterson et al. 2011；Daley & Edgecombe 2014）",
+    "url": "https://en.wikipedia.org/wiki/Anomalocaris",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "奇蝦"
+    ]
+  },
+  {
     "name": "Wikipedia: Archean",
     "url": "https://en.wikipedia.org/wiki/Archean",
     "license": "CC BY-SA 4.0",
     "used_by": [
       "太古宙"
+    ]
+  },
+  {
+    "name": "Wikipedia: Basilosaurus（引用 Voss et al. 2019；Paul & Larramendi 2025；Gingerich et al. 1990）",
+    "url": "https://en.wikipedia.org/wiki/Basilosaurus",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "龍王鯨"
     ]
   },
   {
@@ -2382,11 +3280,27 @@
     ]
   },
   {
+    "name": "Wikipedia: Coelophysis（引用 Colbert 1989；Paul 1988；Rinehart et al. 2009）",
+    "url": "https://en.wikipedia.org/wiki/Coelophysis",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "腔骨龍"
+    ]
+  },
+  {
     "name": "Wikipedia: Cretaceous",
     "url": "https://en.wikipedia.org/wiki/Cretaceous",
     "license": "CC BY-SA 4.0",
     "used_by": [
       "白堊紀"
+    ]
+  },
+  {
+    "name": "Wikipedia: Darwinius（引用 Franzen et al. 2009, PLoS ONE；Mertz & Renne 2005）",
+    "url": "https://en.wikipedia.org/wiki/Darwinius",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "達爾文猴"
     ]
   },
   {
@@ -2414,6 +3328,14 @@
     ]
   },
   {
+    "name": "Wikipedia: Dunkleosteus（引用 Engelman 2023, Diversity；Anderson & Westneat 2009；Carr & Hlavin 2010；Lehman 1956）",
+    "url": "https://en.wikipedia.org/wiki/Dunkleosteus",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "鄧氏魚"
+    ]
+  },
+  {
     "name": "Wikipedia: Eoraptor",
     "url": "https://en.wikipedia.org/wiki/Eoraptor",
     "license": "CC BY-SA 4.0",
@@ -2422,11 +3344,35 @@
     ]
   },
   {
+    "name": "Wikipedia: Glossopteris（引用 McLoughlin 2011、2012；Coyne 2009）",
+    "url": "https://en.wikipedia.org/wiki/Glossopteris",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "舌羊齒"
+    ]
+  },
+  {
     "name": "Wikipedia: Hadean",
     "url": "https://en.wikipedia.org/wiki/Hadean",
     "license": "CC BY-SA 4.0",
     "used_by": [
       "冥古宙"
+    ]
+  },
+  {
+    "name": "Wikipedia: Haikouichthys（引用 Shu et al. 1999、2003, Nature；Zhang & Hou 2004；Lei et al. 2026, Nature）",
+    "url": "https://en.wikipedia.org/wiki/Haikouichthys",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "海口魚"
+    ]
+  },
+  {
+    "name": "Wikipedia: Hallucigenia（引用 Conway Morris 1977；Smith & Caron 2015；Smith & Ortega-Hernández 2014；Steiner et al. 2012）",
+    "url": "https://en.wikipedia.org/wiki/Hallucigenia",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "怪誕蟲"
     ]
   },
   {
@@ -2443,6 +3389,22 @@
     "license": "CC BY-SA 4.0",
     "used_by": [
       "奧陶紀"
+    ]
+  },
+  {
+    "name": "Wikipedia: Lystrosaurus（引用 Colbert 1970；Botha & Smith 2007 等）",
+    "url": "https://en.wikipedia.org/wiki/Lystrosaurus",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "水龍獸"
+    ]
+  },
+  {
+    "name": "Wikipedia: Mesosaurus（引用 Bastos et al. 2021；Piñeiro et al. 2012、2025；Gervais 1865；Gordon et al. 2025）",
+    "url": "https://en.wikipedia.org/wiki/Mesosaurus",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "中龍"
     ]
   },
   {
@@ -2467,6 +3429,14 @@
     "license": "CC BY-SA 4.0",
     "used_by": [
       "奧陶紀"
+    ]
+  },
+  {
+    "name": "Wikipedia: Pakicetus（引用 Gingerich & Russell 1981；Thewissen et al. 2001）",
+    "url": "https://en.wikipedia.org/wiki/Pakicetus",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "巴基鯨"
     ]
   },
   {

@@ -54,7 +54,8 @@ def convert_species(species, intros):
     out = []
     for r in species:
         u = r["usage"]
-        if not (u["timeline"] or u["timeline_marker"]):
+        map_only = not any(u.values())   # 地圖限定物種：只在恐龍地圖的資訊卡片使用
+        if not (u["timeline"] or u["timeline_marker"] or map_only):
             continue
         t = r["time_range"]
         base = {
@@ -88,10 +89,12 @@ def convert_species(species, intros):
             "fossil_location": "、".join(countries) or None,
             "intro": intros.get(r["id"], "內容整理中"),
             "fun_fact": r["fun_facts"][0]["text"] if r["fun_facts"] else None,
-            "image": f"assets/images/species_{r['id']}.webp",
+            "image": None if map_only else f"assets/images/species_{r['id']}.webp",
             "sources": src_list(r),
             "in_comparator": u["comparator"],
         })
+        if map_only:
+            base["display"] = "map"
         out.append(base)
     out.sort(key=lambda x: -x["start_mya"])
     return out
@@ -177,7 +180,7 @@ def make_doc(rec, lines):
 
 
 def convert_docs(species, eras):
-    return ([make_doc(r, doc_lines_species(r)) for r in species] +
+    return ([make_doc(r, doc_lines_species(r)) for r in species if any(r["usage"].values())] +
             [make_doc(e, doc_lines_era(e)) for e in eras])
 
 
@@ -190,6 +193,41 @@ def convert_overview(eras):
     return [{"mya": by_id[i]["time_range"]["start_mya"], "label": by_id[i]["name_zh"]} for i in OVERVIEW]
 
 
+def convert_globe(species):
+    """恐龍地圖：地圖設定與各產地的古座標（古座標由 tools/globe/paleo_coords.py 產生）。"""
+    pc_path = DB / "paleo_coords.json"
+    if not pc_path.exists():
+        return None
+    maps = load(CONTENT / "globe_maps.json")
+    by_id = {r["id"]: r for r in species}
+    sites = []
+    for s in load(pc_path)["sites"]:
+        rec = by_id[s["species"]]
+        loc = rec["fossil_locations"][s["location_index"]]
+        site = loc["site"]
+        src = next(x for x in rec["sources"] if x["id"] == site["src"][0])
+        sites.append({
+            "species": s["species"],
+            "location": " ".join(x for x in (loc["country"], loc["region"], loc["formation"]) if x),
+            "site_name": site["name"],
+            "interval": site["interval"],
+            "age_mya": site["age_mya"],
+            "type_locality": site["type_locality"],
+            "own_map": s["own_map"],
+            "paleo": s["paleo"],
+            "source": {"title": src["title"], "url": src["url"]},
+        })
+    lab_path = CONTENT / "continent_label_coords.json"
+    labels = load(lab_path)["maps"] if lab_path.exists() else {}
+    return {
+        "maps": [{"id": m["id"], "label": m["label"], "map_mya": m["map_mya"],
+                  "continents": m.get("continents"), "texture": f"assets/globe/{m['id']}",
+                  "labels": [{"name": x["name"], "p": x["paleo"]} for x in labels.get(m["id"], [])]}
+                 for m in maps],
+        "sites": sites,
+    }
+
+
 def main():
     species = load(DB / "species_db.json")
     eras = load(DB / "eras_db.json")
@@ -200,11 +238,15 @@ def main():
         "live_docs.json": convert_docs(species, eras),
         "overview.json": convert_overview(eras),
     }
+    globe = convert_globe(species)
+    if globe:
+        outputs["globe.json"] = globe
     if (CONTENT / "era_notes.json").exists():
         outputs["era_notes.json"] = load(CONTENT / "era_notes.json")
     for name, data in outputs.items():
         (OUT / name).write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"{name:18s} {len(data):4d} 筆")
+        n = len(data["sites"]) if name == "globe.json" else len(data)
+        print(f"{name:18s} {n:4d} 筆")
 
 
 if __name__ == "__main__":
