@@ -4,7 +4,7 @@ TAICA「生成式AI：文字與圖像生成的原理與實務」期末專題，�
 
 ## 網站架構
 - 靜態網站，部署到 GitHub Pages。以視覺模型 `恐龍偵探_視覺模型.html`（在 dina_data 的上一層資料夾）為基礎，把示範資料換成讀取 `web_data/` 的 JSON。
-- AI 即時出題由 Hugging Face Space 上的出題 API 提供：隨機選一篇 `live_docs.json` 的資料 → 出題 agent → 審題 agent，最多重試 2 次，仍不通過就改從題庫抽題。API 也負責每位玩家 5 題與全站每日額度。
+- AI 即時出題由 Render 上的出題 API 提供（原規劃用 Hugging Face Space，因免費方案需 PRO 而改用 Render，程式在 `api/`）：隨機選一篇 `live_docs.json` 的資料 → 出題 agent → 審題 agent，最多重試 2 次，仍不通過就改從題庫抽題。API 也負責每位玩家 5 題與全站每日額度。網址：https://dino-detective-api.onrender.com
 - 其他功能（一般模式、生圖對不對、恐龍歷史、比較器）都在瀏覽器內完成，不呼叫 AI。
 - 事先產出（出題、審題、時間線介紹、評估）在 Colab notebook 中執行。
 - LLM：AISuite + Groq。Embedding：EmbeddingGemma + FAISS，只用在 Colab 的評估（純 LLM 與 LLM 加 RAG 的比較）。
@@ -22,6 +22,7 @@ TAICA「生成式AI：文字與圖像生成的原理與實務」期末專題，�
 - `docs/`：資料庫格式規格、資料來源清單、全部來源。
 - `image_check/`：生圖對錯的查證紀錄。
 - `sources/papers/`：論文 PDF，不進 git。
+- `api/`：即時出題 FastAPI（`app.py`、`live_quiz.py`），部署在 Render。
 - `_其他作業/`：其他作業，與本專題無關，不進 git，不要修改。
 
 ## 指令
@@ -56,5 +57,5 @@ TAICA「生成式AI：文字與圖像生成的原理與實務」期末專題，�
 - 檔案裡只放給讀者看的文字。修改說明寫在對話裡，不寫進檔案。
 
 ## 安全
-- Groq key、Hugging Face token 等金鑰不能寫進任何檔案或 commit。Colab 用「密鑰」，Space 用 Secrets，本機用 `.env`（已在 .gitignore）。
+- Groq key 等金鑰不能寫進任何檔案或 commit。Colab 用「密鑰」，Render 用 Environment Variables（由 Sara 自己在 Render 後台輸入），本機用 `.env`（已在 .gitignore）。
 - 不刪除檔案；需要刪除時先問 Sara。
