@@ -231,5 +231,5 @@ def live_question(docs, bank, rng=random, llm=groq_llm, exclude_bank_ids=()):
 
     pool = [q for q in bank if q.get("id") not in set(exclude_bank_ids)] or bank
     q = rng.choice(pool)
-    return {"mode": "fallback", **{k: v for k, v in q.items() if k != "generation_log"},
-            "generation_log": log}
+    return {"mode": "fallback", "notice": "AI 出題時遇到一點小問題，這題改從題庫出。",
+            **{k: v for k, v in q.items() if k != "generation_log"}, "generation_log": log}
