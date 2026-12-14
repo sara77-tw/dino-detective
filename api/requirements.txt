@@ -1,0 +1,5 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+aisuite[groq]==0.2.0
+groq==0.37.1
+opencc-python-reimplemented==0.1.7
