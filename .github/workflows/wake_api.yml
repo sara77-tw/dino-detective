@@ -1,0 +1,13 @@
+name: 喚醒即時出題 API
+
+on:
+  schedule:
+    - cron: "0 1 * * *"   # 每天 UTC 01:00（台北時間早上 9 點）
+  workflow_dispatch: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 呼叫 /，讓 Render 服務保持清醒
+        run: curl -fsS https://dino-detective-api.onrender.com/ || true
