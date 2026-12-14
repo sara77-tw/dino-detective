@@ -1,0 +1,4255 @@
+{
+  "maps": [
+    {
+      "id": "cambrian",
+      "label": "寒武紀",
+      "map_mya": 520,
+      "continents": "主要陸塊：岡瓦納大陸、勞倫大陸、波羅的大陸、西伯利亞大陸，彼此分散在海洋中",
+      "texture": "assets/globe/cambrian",
+      "labels": [
+        {
+          "name": "岡瓦納大陸",
+          "p": [
+            -45.8885,
+            172.0196
+          ]
+        },
+        {
+          "name": "勞倫大陸",
+          "p": [
+            -15.2046,
+            -90.7829
+          ]
+        },
+        {
+          "name": "波羅的大陸",
+          "p": [
+            -46.9432,
+            -21.514
+          ]
+        },
+        {
+          "name": "西伯利亞大陸",
+          "p": [
+            -10.2952,
+            -11.5169
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paleozoic",
+      "label": "古生代",
+      "map_mya": 300,
+      "continents": "主要陸塊：岡瓦納大陸和勞俄大陸相撞，盤古大陸正在形成；西伯利亞、華北、華南仍是分開的陸塊",
+      "texture": "assets/globe/paleozoic",
+      "labels": [
+        {
+          "name": "岡瓦納大陸",
+          "p": [
+            -46.2497,
+            2.4921
+          ]
+        },
+        {
+          "name": "勞俄大陸",
+          "p": [
+            5.2039,
+            -26.758
+          ]
+        },
+        {
+          "name": "西伯利亞",
+          "p": [
+            49.1872,
+            36.2765
+          ]
+        },
+        {
+          "name": "華北",
+          "p": [
+            17.8145,
+            84.7009
+          ]
+        },
+        {
+          "name": "華南",
+          "p": [
+            -8.2754,
+            98.1282
+          ]
+        }
+      ]
+    },
+    {
+      "id": "triassic",
+      "label": "三疊紀",
+      "map_mya": 220,
+      "continents": "主要陸塊：盤古大陸，幾乎所有陸地連成一片，四周是泛大洋，東側有特提斯洋",
+      "texture": "assets/globe/triassic",
+      "labels": [
+        {
+          "name": "盤古大陸",
+          "p": [
+            -16.4556,
+            7.5447
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jurassic",
+      "label": "侏羅紀",
+      "map_mya": 150,
+      "continents": "主要陸塊：盤古大陸分裂成北方的勞亞大陸和南方的岡瓦納大陸，中間隔著特提斯洋",
+      "texture": "assets/globe/jurassic",
+      "labels": [
+        {
+          "name": "勞亞大陸",
+          "p": [
+            51.5381,
+            60.2326
+          ]
+        },
+        {
+          "name": "岡瓦納大陸",
+          "p": [
+            -8.2939,
+            6.9375
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cretaceous",
+      "label": "白堊紀",
+      "map_mya": 70,
+      "continents": "主要陸塊：岡瓦納大陸繼續分裂，南美洲和非洲之間的南大西洋已經打開，印度正往北漂移",
+      "texture": "assets/globe/cretaceous",
+      "labels": [
+        {
+          "name": "北美洲",
+          "p": [
+            50.7244,
+            -72.5771
+          ]
+        },
+        {
+          "name": "南美洲",
+          "p": [
+            -14.9998,
+            -43.1271
+          ]
+        },
+        {
+          "name": "非洲",
+          "p": [
+            -7.5889,
+            12.6438
+          ]
+        },
+        {
+          "name": "歐洲",
+          "p": [
+            41.9931,
+            13.0026
+          ]
+        },
+        {
+          "name": "亞洲",
+          "p": [
+            47.1833,
+            83.6001
+          ]
+        },
+        {
+          "name": "印度",
+          "p": [
+            -26.2839,
+            60.3815
+          ]
+        },
+        {
+          "name": "澳洲",
+          "p": [
+            -51.6365,
+            129.4999
+          ]
+        },
+        {
+          "name": "南極洲",
+          "p": [
+            -81.6012,
+            9.4132
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cenozoic",
+      "label": "新生代",
+      "map_mya": 50,
+      "continents": "主要陸塊：各大陸接近今天的樣子，印度開始和亞洲碰撞，澳洲正和南極洲分開",
+      "texture": "assets/globe/cenozoic",
+      "labels": [
+        {
+          "name": "北美洲",
+          "p": [
+            48.2366,
+            -83.8019
+          ]
+        },
+        {
+          "name": "南美洲",
+          "p": [
+            -14.5603,
+            -47.4514
+          ]
+        },
+        {
+          "name": "非洲",
+          "p": [
+            -3.5088,
+            13.507
+          ]
+        },
+        {
+          "name": "歐洲",
+          "p": [
+            45.9229,
+            11.3575
+          ]
+        },
+        {
+          "name": "亞洲",
+          "p": [
+            50.2385,
+            87.5315
+          ]
+        },
+        {
+          "name": "印度",
+          "p": [
+            -3.1738,
+            68.3257
+          ]
+        },
+        {
+          "name": "澳洲",
+          "p": [
+            -49.569,
+            127.6782
+          ]
+        },
+        {
+          "name": "南極洲",
+          "p": [
+            -80.6544,
+            19.4512
+          ]
+        }
+      ]
+    },
+    {
+      "id": "present",
+      "label": "現代",
+      "map_mya": 0,
+      "continents": "主要陸塊：亞洲、非洲、北美洲、南美洲、南極洲、歐洲、大洋洲",
+      "texture": "assets/globe/present",
+      "labels": [
+        {
+          "name": "北美洲",
+          "p": [
+            45,
+            -100
+          ]
+        },
+        {
+          "name": "南美洲",
+          "p": [
+            -12,
+            -58
+          ]
+        },
+        {
+          "name": "非洲",
+          "p": [
+            5,
+            20
+          ]
+        },
+        {
+          "name": "歐洲",
+          "p": [
+            50,
+            15
+          ]
+        },
+        {
+          "name": "亞洲",
+          "p": [
+            50,
+            95
+          ]
+        },
+        {
+          "name": "大洋洲",
+          "p": [
+            -25,
+            134
+          ]
+        },
+        {
+          "name": "南極洲",
+          "p": [
+            -80,
+            30
+          ]
+        }
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "species": "trilobite",
+      "location": "加拿大 英屬哥倫比亞省 伯吉斯頁岩",
+      "site_name": "BA -210 [Great Phyllopod Bed, Walcott Quarry Mbr, Burgess Shale Fm]",
+      "interval": "Delamaran",
+      "age_mya": {
+        "min": 505.3,
+        "max": 509.7
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": [
+          -1.799,
+          -82.8619
+        ],
+        "paleozoic": [
+          19.0246,
+          -33.9935
+        ],
+        "triassic": [
+          27.3956,
+          -53.2254
+        ],
+        "jurassic": [
+          48.8831,
+          -65.5387
+        ],
+        "cretaceous": [
+          60.1915,
+          -88.7402
+        ],
+        "cenozoic": [
+          56.5107,
+          -99.661
+        ],
+        "present": [
+          51.4385,
+          -116.4722
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 84428：BA -210 [Great Phyllopod Bed, Walcott Quarry Mbr, Burgess Shale Fm]",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=84428"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "加拿大 魁北克省安蒂科斯蒂島",
+      "site_name": "AN12",
+      "interval": "Telychian",
+      "age_mya": {
+        "min": 432.9,
+        "max": 438.6
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -38.051,
+          -79.4948
+        ],
+        "paleozoic": [
+          0.0702,
+          -2.3313
+        ],
+        "triassic": [
+          24.2886,
+          -12.7721
+        ],
+        "jurassic": [
+          41.04,
+          -14.2932
+        ],
+        "cretaceous": [
+          46.8331,
+          -34.7848
+        ],
+        "cenozoic": [
+          47.7097,
+          -46.1983
+        ],
+        "present": [
+          49.3767,
+          -63.5139
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 184641：AN12",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=184641"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "美國 紐約州",
+      "site_name": "Trilobites of the Arctinurus boltoni Assoc., Lewiston Mbr. of the Rochester Sh.",
+      "interval": "Wenlock",
+      "age_mya": {
+        "min": 426.7,
+        "max": 432.9
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -30.3893,
+          -91.3737
+        ],
+        "paleozoic": [
+          -3.4637,
+          -14.2649
+        ],
+        "triassic": [
+          16.6284,
+          -23.2453
+        ],
+        "jurassic": [
+          35.9055,
+          -28.7939
+        ],
+        "cretaceous": [
+          44.1969,
+          -52.1736
+        ],
+        "cenozoic": [
+          43.5063,
+          -62.9797
+        ],
+        "present": [
+          43.0,
+          -79.0
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 24941：Trilobites of the Arctinurus boltoni Assoc., Lewiston Mbr. of the Rochester Sh.",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24941"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "美國 俄亥俄州",
+      "site_name": "Fulton community, Fulton Shale, Cincinnati Arch, Cincinnati \"region\"",
+      "interval": "Edenian",
+      "age_mya": {
+        "min": 450.2,
+        "max": 451.0
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -27.3418,
+          -96.5992
+        ],
+        "paleozoic": [
+          -5.7776,
+          -19.2678
+        ],
+        "triassic": [
+          12.4782,
+          -26.9704
+        ],
+        "jurassic": [
+          32.4428,
+          -33.9566
+        ],
+        "cretaceous": [
+          41.4964,
+          -58.7078
+        ],
+        "cenozoic": [
+          40.2418,
+          -68.9232
+        ],
+        "present": [
+          39.0,
+          -84.0
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 383：Fulton community, Fulton Shale, Cincinnati Arch, Cincinnati \"region\"",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=383"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "美國 奧克拉荷馬州",
+      "site_name": "Haragan Formation, R. Carroll's Lower Quarry, Oklahoma",
+      "interval": "Lochkovian",
+      "age_mya": {
+        "min": 413.02,
+        "max": 419.62
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -17.4907,
+          -101.824
+        ],
+        "paleozoic": [
+          -5.0525,
+          -30.2604
+        ],
+        "triassic": [
+          8.276,
+          -37.2722
+        ],
+        "jurassic": [
+          29.4617,
+          -46.2728
+        ],
+        "cretaceous": [
+          39.8927,
+          -73.0349
+        ],
+        "cenozoic": [
+          37.4386,
+          -82.5528
+        ],
+        "present": [
+          34.5,
+          -96.5
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 3103：Haragan Formation, R. Carroll's Lower Quarry, Oklahoma",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=3103"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "美國 猶他州",
+      "site_name": "Elrathia kingii community, Wheeler Shale",
+      "interval": "St Davids",
+      "age_mya": {
+        "min": 497.0,
+        "max": 506.5
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": [
+          -2.2959,
+          -95.4096
+        ],
+        "paleozoic": [
+          8.0388,
+          -40.2443
+        ],
+        "triassic": [
+          14.8568,
+          -52.6709
+        ],
+        "jurassic": [
+          36.3786,
+          -64.0871
+        ],
+        "cretaceous": [
+          47.6433,
+          -88.4306
+        ],
+        "cenozoic": [
+          44.0471,
+          -97.3431
+        ],
+        "present": [
+          39.3597,
+          -111.5856
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 216：Elrathia kingii community, Wheeler Shale",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=216"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "美國 加州",
+      "site_name": "UCR loc. 10, Marble Mountains",
+      "interval": "Dyeran",
+      "age_mya": {
+        "min": 509.7,
+        "max": 515.3
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": [
+          -2.0298,
+          -99.6134
+        ],
+        "paleozoic": [
+          4.5374,
+          -42.5952
+        ],
+        "triassic": [
+          10.6544,
+          -52.9181
+        ],
+        "jurassic": [
+          32.1701,
+          -64.1992
+        ],
+        "cretaceous": [
+          43.5921,
+          -93.4234
+        ],
+        "cenozoic": [
+          39.6856,
+          -102.3539
+        ],
+        "present": [
+          34.5361,
+          -115.4766
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 219695：UCR loc. 10, Marble Mountains",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=219695"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "美國 新墨西哥州",
+      "site_name": "Indian Wells Canyon, Alamogordo, Caballero Formation, Otero",
+      "interval": "Kinderhookian",
+      "age_mya": {
+        "min": 351.9,
+        "max": 358.86
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -9.6263,
+          -102.7095
+        ],
+        "paleozoic": [
+          -1.9156,
+          -37.5376
+        ],
+        "triassic": [
+          7.5663,
+          -45.2277
+        ],
+        "jurassic": [
+          29.1441,
+          -55.3399
+        ],
+        "cretaceous": [
+          40.23,
+          -83.3681
+        ],
+        "cenozoic": [
+          36.9943,
+          -92.4761
+        ],
+        "present": [
+          32.9,
+          -105.8167
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 64752：Indian Wells Canyon, Alamogordo, Caballero Formation, Otero",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=64752"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "玻利維亞 拉巴斯一帶",
+      "site_name": "Upper Belen Fmn., Phacopina aspera bed, La Paz Province, Bolivia",
+      "interval": "Emsian",
+      "age_mya": {
+        "min": 393.47,
+        "max": 410.62
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -60.1021,
+          -121.4206
+        ],
+        "paleozoic": [
+          -33.0367,
+          -48.2772
+        ],
+        "triassic": [
+          -26.5506,
+          -34.8246
+        ],
+        "jurassic": [
+          -14.7471,
+          -33.9241
+        ],
+        "cretaceous": [
+          -17.7931,
+          -53.4881
+        ],
+        "cenozoic": [
+          -17.9659,
+          -57.6049
+        ],
+        "present": [
+          -15.5,
+          -68.0
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 37055：Upper Belen Fmn., Phacopina aspera bed, La Paz Province, Bolivia",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=37055"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "英國 達德利",
+      "site_name": "Wren's Nest",
+      "interval": "Wenlock",
+      "age_mya": {
+        "min": 426.7,
+        "max": 432.9
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -86.3017,
+          42.803
+        ],
+        "paleozoic": [
+          3.7294,
+          11.3932
+        ],
+        "triassic": [
+          31.6963,
+          0.9652
+        ],
+        "jurassic": [
+          44.0355,
+          7.2273
+        ],
+        "cretaceous": [
+          45.0093,
+          -1.5385
+        ],
+        "cenozoic": [
+          48.2776,
+          -4.3883
+        ],
+        "present": [
+          52.5,
+          -2.0833
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 79893：Wren's Nest",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=79893"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "葡萄牙 瓦隆戈組",
+      "site_name": "Valongo Fm., Valongo, Portugal",
+      "interval": "Dobrotivian",
+      "age_mya": {
+        "min": 459.7,
+        "max": 461.0
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -53.0699,
+          106.5414
+        ],
+        "paleozoic": [
+          -4.6301,
+          8.7233
+        ],
+        "triassic": [
+          22.9445,
+          0.249
+        ],
+        "jurassic": [
+          35.3093,
+          2.4763
+        ],
+        "cretaceous": [
+          33.6918,
+          -7.0379
+        ],
+        "cenozoic": [
+          36.8796,
+          -9.2144
+        ],
+        "present": [
+          41.0,
+          -8.0
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 20957：Valongo Fm., Valongo, Portugal",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=20957"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "捷克 伊恩采組",
+      "site_name": "Pribram-Jince area, Eccaparadoxides pusillus zone",
+      "interval": "Solvan – Menevian",
+      "age_mya": {
+        "min": 499.5,
+        "max": 508.2
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": [
+          -37.7663,
+          109.4451
+        ],
+        "paleozoic": [
+          3.5481,
+          21.828
+        ],
+        "triassic": [
+          33.4117,
+          13.1609
+        ],
+        "jurassic": [
+          41.9405,
+          21.1936
+        ],
+        "cretaceous": [
+          41.7907,
+          12.1167
+        ],
+        "cenozoic": [
+          45.6881,
+          10.427
+        ],
+        "present": [
+          49.7833,
+          13.9833
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 73529：Pribram-Jince area, Eccaparadoxides pusillus zone",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=73529"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "俄羅斯 沃爾霍夫河",
+      "site_name": "Volkhov river",
+      "interval": "Volkhov",
+      "age_mya": {
+        "min": 469.1,
+        "max": 471.3
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -50.9625,
+          -22.8876
+        ],
+        "paleozoic": [
+          17.1594,
+          26.7355
+        ],
+        "triassic": [
+          47.484,
+          17.438
+        ],
+        "jurassic": [
+          53.2058,
+          34.6963
+        ],
+        "cretaceous": [
+          51.8985,
+          27.3005
+        ],
+        "cenozoic": [
+          56.2085,
+          26.2768
+        ],
+        "present": [
+          59.823,
+          32.201
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 235818：Volkhov river",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=235818"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "俄羅斯 西伯利亞（勒拿河、阿納巴爾河）",
+      "site_name": "Left bank of Lena River, below the mouth of the stream Biskaebit. Bed 5",
+      "interval": "Atdabanian",
+      "age_mya": {
+        "min": 516.0,
+        "max": 521.0
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": [
+          -20.9602,
+          -15.8234
+        ],
+        "paleozoic": [
+          52.8635,
+          21.0113
+        ],
+        "triassic": [
+          82.7182,
+          -16.1479
+        ],
+        "jurassic": [
+          76.3414,
+          114.7801
+        ],
+        "cretaceous": [
+          71.6624,
+          100.6757
+        ],
+        "cenozoic": [
+          73.3265,
+          113.9869
+        ],
+        "present": [
+          71.0333,
+          127.4833
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 232892：Left bank of Lena River, below the mouth of the stream Biskaebit. Bed 5",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=232892"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "比利時",
+      "site_name": "Loc004, embankment south of the railway station, Jemelle",
+      "interval": "Eifelian",
+      "age_mya": {
+        "min": 387.95,
+        "max": 393.47
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -84.7776,
+          110.9432
+        ],
+        "paleozoic": [
+          2.2904,
+          16.3463
+        ],
+        "triassic": [
+          31.3128,
+          6.991
+        ],
+        "jurassic": [
+          41.9077,
+          13.6417
+        ],
+        "cretaceous": [
+          42.3745,
+          4.5867
+        ],
+        "cenozoic": [
+          45.955,
+          2.3725
+        ],
+        "present": [
+          50.1569,
+          5.2644
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 223279：Loc004, embankment south of the railway station, Jemelle",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=223279"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "中國 澄江生物群",
+      "site_name": "Chengjiang - live count [Maotianshan Shale Mbr, Yuanshan Fm]",
+      "interval": "Atdabanian",
+      "age_mya": {
+        "min": 516.0,
+        "max": 521.0
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": [
+          35.507,
+          162.0953
+        ],
+        "paleozoic": [
+          -15.1919,
+          96.8792
+        ],
+        "triassic": [
+          28.603,
+          92.3358
+        ],
+        "jurassic": [
+          22.4906,
+          107.8698
+        ],
+        "cretaceous": [
+          19.8013,
+          98.1969
+        ],
+        "cenozoic": [
+          22.0258,
+          99.9527
+        ],
+        "present": [
+          24.8,
+          102.5833
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 86933：Chengjiang - live count [Maotianshan Shale Mbr, Yuanshan Fm]",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86933"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "哈薩克",
+      "site_name": "Kyrshabakty River, 1465-2",
+      "interval": "Tuesaian",
+      "age_mya": {
+        "min": 503.0,
+        "max": 505.3
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": null,
+        "paleozoic": [
+          26.8217,
+          60.1023
+        ],
+        "triassic": [
+          49.8805,
+          60.1586
+        ],
+        "jurassic": [
+          41.6963,
+          73.0082
+        ],
+        "cretaceous": [
+          37.9666,
+          62.0996
+        ],
+        "cenozoic": [
+          42.0104,
+          63.8849
+        ],
+        "present": [
+          43.5333,
+          69.95
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 118054：Kyrshabakty River, 1465-2",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=118054"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "摩洛哥",
+      "site_name": "Hamar Laghdad \"Red Cliff\", latest Emsian Trilobites ",
+      "interval": "Late Emsian",
+      "age_mya": {
+        "min": 393.47,
+        "max": 399.5
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -59.3295,
+          118.1445
+        ],
+        "paleozoic": [
+          -12.0488,
+          3.8739
+        ],
+        "triassic": [
+          15.8275,
+          -3.962
+        ],
+        "jurassic": [
+          25.2593,
+          0.0292
+        ],
+        "cretaceous": [
+          22.5318,
+          -4.9528
+        ],
+        "cenozoic": [
+          25.4745,
+          -6.1725
+        ],
+        "present": [
+          31.3667,
+          -4.05
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 208204：Hamar Laghdad \"Red Cliff\", latest Emsian Trilobites ",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=208204"
+      }
+    },
+    {
+      "species": "trilobite",
+      "location": "澳洲 袋鼠島 鴯鶓灣頁岩",
+      "site_name": "Big Gully",
+      "interval": "Atdabanian",
+      "age_mya": {
+        "min": 516.0,
+        "max": 521.0
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": [
+          12.3512,
+          -159.4469
+        ],
+        "paleozoic": [
+          -67.4548,
+          149.897
+        ],
+        "triassic": [
+          -55.4663,
+          74.7743
+        ],
+        "jurassic": [
+          -67.5098,
+          63.9573
+        ],
+        "cretaceous": [
+          -61.3075,
+          139.1251
+        ],
+        "cenozoic": [
+          -59.4825,
+          136.0088
+        ],
+        "present": [
+          -35.5708,
+          137.5756
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 233954：Big Gully",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=233954"
+      }
+    },
+    {
+      "species": "dimetrodon",
+      "location": "美國 德州 二疊紀紅層",
+      "site_name": "Craddock Bonebed, Brush Creek, 38 (Arroyo Formation)",
+      "interval": "Kungurian",
+      "age_mya": {
+        "min": 274.4,
+        "max": 283.3
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -15.1545,
+          -102.5073
+        ],
+        "paleozoic": [
+          -4.4743,
+          -32.6252
+        ],
+        "triassic": [
+          7.6817,
+          -39.6479
+        ],
+        "jurassic": [
+          29.0334,
+          -49.0103
+        ],
+        "cretaceous": [
+          39.6954,
+          -76.1827
+        ],
+        "cenozoic": [
+          36.995,
+          -85.5486
+        ],
+        "present": [
+          33.7,
+          -99.2667
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 28267：Craddock Bonebed, Brush Creek, 38 (Arroyo Formation)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28267"
+      }
+    },
+    {
+      "species": "dimetrodon",
+      "location": "德國 布羅馬克採石場",
+      "site_name": "Bromacker Quarry (upper level of Tambach sandstone)",
+      "interval": "Asselian",
+      "age_mya": {
+        "min": 293.52,
+        "max": 298.9
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -39.4199,
+          107.2523
+        ],
+        "paleozoic": [
+          3.8303,
+          19.4584
+        ],
+        "triassic": [
+          33.3544,
+          10.3096
+        ],
+        "jurassic": [
+          42.7882,
+          18.1814
+        ],
+        "cretaceous": [
+          42.879,
+          9.2509
+        ],
+        "cenozoic": [
+          46.6626,
+          7.2885
+        ],
+        "present": [
+          50.8097,
+          10.6189
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 80112：Bromacker Quarry (upper level of Tambach sandstone)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=80112"
+      }
+    },
+    {
+      "species": "eoraptor",
+      "location": "阿根廷",
+      "site_name": "northeast edge, Cancha de Bochas",
+      "interval": "Tuvalian",
+      "age_mya": {
+        "min": 227.3,
+        "max": 233.6
+      },
+      "type_locality": true,
+      "own_map": "triassic",
+      "paleo": {
+        "cambrian": [
+          -45.8195,
+          -125.5346
+        ],
+        "paleozoic": [
+          -44.6706,
+          -59.4306
+        ],
+        "triassic": [
+          -40.9247,
+          -32.6214
+        ],
+        "jurassic": [
+          -29.1609,
+          -32.3288
+        ],
+        "cretaceous": [
+          -33.275,
+          -55.8225
+        ],
+        "cenozoic": [
+          -33.5528,
+          -58.7898
+        ],
+        "present": [
+          -31.1011,
+          -68.905
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 24877：northeast edge, Cancha de Bochas",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24877"
+      }
+    },
+    {
+      "species": "plateosaurus",
+      "location": "德國 巴登-符騰堡（特羅辛根）",
+      "site_name": "Trossingen - Obere Mühle (lower)",
+      "interval": "Norian",
+      "age_mya": {
+        "min": 205.7,
+        "max": 227.3
+      },
+      "type_locality": false,
+      "own_map": "triassic",
+      "paleo": {
+        "cambrian": [
+          -41.6479,
+          109.9487
+        ],
+        "paleozoic": [
+          0.8349,
+          19.0229
+        ],
+        "triassic": [
+          30.3277,
+          10.3473
+        ],
+        "jurassic": [
+          39.9604,
+          16.7424
+        ],
+        "cretaceous": [
+          40.1855,
+          7.4056
+        ],
+        "cenozoic": [
+          43.8959,
+          5.5432
+        ],
+        "present": [
+          48.0667,
+          8.65
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 22683：Trossingen - Obere Mühle (lower)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22683"
+      }
+    },
+    {
+      "species": "plateosaurus",
+      "location": "瑞士",
+      "site_name": "\"Gruhalde\" clay quarry, Frick (Bed 65)",
+      "interval": "Norian",
+      "age_mya": {
+        "min": 205.7,
+        "max": 227.3
+      },
+      "type_locality": false,
+      "own_map": "triassic",
+      "paleo": {
+        "cambrian": [
+          -42.2567,
+          110.4364
+        ],
+        "paleozoic": [
+          0.1738,
+          18.7676
+        ],
+        "triassic": [
+          29.6351,
+          10.174
+        ],
+        "jurassic": [
+          39.3669,
+          16.2393
+        ],
+        "cretaceous": [
+          39.6365,
+          6.8214
+        ],
+        "cenozoic": [
+          43.3224,
+          4.9681
+        ],
+        "present": [
+          47.5,
+          8.0167
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 22680：\"Gruhalde\" clay quarry, Frick (Bed 65)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22680"
+      }
+    },
+    {
+      "species": "plateosaurus",
+      "location": "法國",
+      "site_name": "Bois de Cassagne, Poligny",
+      "interval": "Norian",
+      "age_mya": {
+        "min": 205.7,
+        "max": 227.3
+      },
+      "type_locality": false,
+      "own_map": "triassic",
+      "paleo": {
+        "cambrian": [
+          -43.9882,
+          110.3972
+        ],
+        "paleozoic": [
+          -0.8682,
+          17.3843
+        ],
+        "triassic": [
+          28.3838,
+          8.8051
+        ],
+        "jurassic": [
+          38.6138,
+          14.2329
+        ],
+        "cretaceous": [
+          39.0512,
+          4.7138
+        ],
+        "cenozoic": [
+          42.6437,
+          2.7901
+        ],
+        "present": [
+          46.8426,
+          5.6598
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 25836：Bois de Cassagne, Poligny",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=25836"
+      }
+    },
+    {
+      "species": "plesiosaurus",
+      "location": "英國 多塞特郡萊姆里吉斯一帶",
+      "site_name": "Lyme Regis (Higgins/Anning collection)",
+      "interval": "Early Sinemurian",
+      "age_mya": {
+        "min": 192.9,
+        "max": 199.5
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -88.0751,
+          30.7412
+        ],
+        "paleozoic": [
+          1.8914,
+          11.1095
+        ],
+        "triassic": [
+          29.8425,
+          1.1378
+        ],
+        "jurassic": [
+          42.2361,
+          6.5829
+        ],
+        "cretaceous": [
+          43.2727,
+          -2.466
+        ],
+        "cenozoic": [
+          46.496,
+          -5.1767
+        ],
+        "present": [
+          50.7167,
+          -2.9333
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 139854：Lyme Regis (Higgins/Anning collection)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=139854"
+      }
+    },
+    {
+      "species": "dilophosaurus",
+      "location": "美國 亞利桑那州北部（納瓦荷族保留區） 凱恩塔組",
+      "site_name": "UCMP V6899, Moenkopi Point, Pumpkin Patch",
+      "interval": "Sinemurian – Pliensbachian",
+      "age_mya": {
+        "min": 184.2,
+        "max": 199.5
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -1.8538,
+          -98.6847
+        ],
+        "paleozoic": [
+          5.4297,
+          -42.2836
+        ],
+        "triassic": [
+          11.5813,
+          -53.1049
+        ],
+        "jurassic": [
+          33.0893,
+          -64.449
+        ],
+        "cretaceous": [
+          44.3786,
+          -89.1497
+        ],
+        "cenozoic": [
+          40.7512,
+          -97.6298
+        ],
+        "present": [
+          36.0667,
+          -111.2667
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 137287：UCMP V6899, Moenkopi Point, Pumpkin Patch",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=137287"
+      }
+    },
+    {
+      "species": "allosaurus",
+      "location": "美國 科羅拉多州（加登公園） 莫里遜組",
+      "site_name": "Felch Quarry 1, Garden Park",
+      "interval": "Late Kimmeridgian – Early Tithonian",
+      "age_mya": {
+        "min": 145.06,
+        "max": 152.21
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -10.8311,
+          -97.0899
+        ],
+        "paleozoic": [
+          2.2601,
+          -33.716
+        ],
+        "triassic": [
+          13.0733,
+          -43.899
+        ],
+        "jurassic": [
+          34.6151,
+          -53.631
+        ],
+        "cretaceous": [
+          45.5863,
+          -80.8679
+        ],
+        "cenozoic": [
+          42.504,
+          -90.7893
+        ],
+        "present": [
+          38.5395,
+          -105.2247
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 28366：Felch Quarry 1, Garden Park",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28366"
+      }
+    },
+    {
+      "species": "allosaurus",
+      "location": "美國 猶他州（克利夫蘭-洛伊德恐龍採石場、恐龍國家紀念區） 莫里遜組",
+      "site_name": "Cleveland-Lloyd Dinosaur Quarry",
+      "interval": "Tithonian",
+      "age_mya": {
+        "min": 143.1,
+        "max": 149.2
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -2.9682,
+          -95.5871
+        ],
+        "paleozoic": [
+          7.5461,
+          -39.7491
+        ],
+        "triassic": [
+          14.6812,
+          -51.9751
+        ],
+        "jurassic": [
+          36.2262,
+          -63.2453
+        ],
+        "cretaceous": [
+          47.4463,
+          -87.4426
+        ],
+        "cenozoic": [
+          43.9115,
+          -96.3953
+        ],
+        "present": [
+          39.324,
+          -110.6876
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 46439：Cleveland-Lloyd Dinosaur Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46439"
+      }
+    },
+    {
+      "species": "allosaurus",
+      "location": "美國 奧克拉荷馬州（肯頓） 莫里遜組",
+      "site_name": "Stovall's Pit 1, Kenton (OMNH V92)",
+      "interval": "Late Kimmeridgian – Tithonian",
+      "age_mya": {
+        "min": 143.1,
+        "max": 152.21
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -12.5407,
+          -98.964
+        ],
+        "paleozoic": [
+          -0.1891,
+          -33.1755
+        ],
+        "triassic": [
+          11.1883,
+          -42.2066
+        ],
+        "jurassic": [
+          32.6684,
+          -51.7312
+        ],
+        "cretaceous": [
+          43.5191,
+          -78.8744
+        ],
+        "cenozoic": [
+          40.5943,
+          -88.6162
+        ],
+        "present": [
+          36.8989,
+          -102.8261
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 49338：Stovall's Pit 1, Kenton (OMNH V92)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=49338"
+      }
+    },
+    {
+      "species": "allosaurus",
+      "location": "美國 懷俄明州（豪牧場） 莫里遜組",
+      "site_name": "Howe Quarry",
+      "interval": "Kimmeridgian",
+      "age_mya": {
+        "min": 149.2,
+        "max": 154.8
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -9.6644,
+          -90.8059
+        ],
+        "paleozoic": [
+          8.1476,
+          -31.4842
+        ],
+        "triassic": [
+          19.2961,
+          -44.873
+        ],
+        "jurassic": [
+          40.8627,
+          -54.583
+        ],
+        "cretaceous": [
+          51.8739,
+          -81.251
+        ],
+        "cenozoic": [
+          48.7264,
+          -92.1315
+        ],
+        "present": [
+          44.5356,
+          -107.7792
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 46460：Howe Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46460"
+      }
+    },
+    {
+      "species": "allosaurus",
+      "location": "葡萄牙 阿爾科巴薩組",
+      "site_name": "Guimarota",
+      "interval": "Kimmeridgian",
+      "age_mya": {
+        "min": 149.2,
+        "max": 154.8
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -54.4924,
+          106.2111
+        ],
+        "paleozoic": [
+          -5.4058,
+          7.5104
+        ],
+        "triassic": [
+          21.8996,
+          -0.8164
+        ],
+        "jurassic": [
+          34.4863,
+          1.0417
+        ],
+        "cretaceous": [
+          32.5234,
+          -8.0343
+        ],
+        "cenozoic": [
+          35.6054,
+          -10.0352
+        ],
+        "present": [
+          39.7,
+          -8.8
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 24563：Guimarota",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24563"
+      }
+    },
+    {
+      "species": "allosaurus",
+      "location": "葡萄牙 洛里尼揚組",
+      "site_name": "Andrès (MNHN-UL)",
+      "interval": "Late Kimmeridgian – Early Tithonian",
+      "age_mya": {
+        "min": 145.06,
+        "max": 152.21
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -54.3078,
+          106.3666
+        ],
+        "paleozoic": [
+          -5.3546,
+          7.7104
+        ],
+        "triassic": [
+          21.9981,
+          -0.6218
+        ],
+        "jurassic": [
+          34.5467,
+          1.2803
+        ],
+        "cretaceous": [
+          32.6456,
+          -7.8379
+        ],
+        "cenozoic": [
+          35.7495,
+          -9.8546
+        ],
+        "present": [
+          39.85,
+          -8.617
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 38680：Andrès (MNHN-UL)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38680"
+      }
+    },
+    {
+      "species": "stegosaurus",
+      "location": "美國 懷俄明州（紅峽谷牧場）",
+      "site_name": "Red Canyon Ranch Quarry",
+      "interval": "Late Jurassic",
+      "age_mya": {
+        "min": 143.1,
+        "max": 161.5
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -9.652,
+          -90.7054
+        ],
+        "paleozoic": [
+          8.2381,
+          -31.4417
+        ],
+        "triassic": [
+          19.3956,
+          -44.8815
+        ],
+        "jurassic": [
+          40.9624,
+          -54.59
+        ],
+        "cretaceous": [
+          51.9737,
+          -81.2464
+        ],
+        "cenozoic": [
+          48.8259,
+          -92.1447
+        ],
+        "present": [
+          44.6322,
+          -107.8142
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 62561：Red Canyon Ranch Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=62561"
+      }
+    },
+    {
+      "species": "stegosaurus",
+      "location": "美國 科羅拉多州",
+      "site_name": "Felch Quarry 1, Garden Park",
+      "interval": "Late Kimmeridgian – Early Tithonian",
+      "age_mya": {
+        "min": 145.06,
+        "max": 152.21
+      },
+      "type_locality": true,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -10.8311,
+          -97.0899
+        ],
+        "paleozoic": [
+          2.2601,
+          -33.716
+        ],
+        "triassic": [
+          13.0733,
+          -43.899
+        ],
+        "jurassic": [
+          34.6151,
+          -53.631
+        ],
+        "cretaceous": [
+          45.5863,
+          -80.8679
+        ],
+        "cenozoic": [
+          42.504,
+          -90.7893
+        ],
+        "present": [
+          38.5395,
+          -105.2247
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 28366：Felch Quarry 1, Garden Park",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28366"
+      }
+    },
+    {
+      "species": "stegosaurus",
+      "location": "美國 猶他州（克利夫蘭-洛伊德恐龍採石場）",
+      "site_name": "Cleveland-Lloyd Dinosaur Quarry",
+      "interval": "Tithonian",
+      "age_mya": {
+        "min": 143.1,
+        "max": 149.2
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -2.9682,
+          -95.5871
+        ],
+        "paleozoic": [
+          7.5461,
+          -39.7491
+        ],
+        "triassic": [
+          14.6812,
+          -51.9751
+        ],
+        "jurassic": [
+          36.2262,
+          -63.2453
+        ],
+        "cretaceous": [
+          47.4463,
+          -87.4426
+        ],
+        "cenozoic": [
+          43.9115,
+          -96.3953
+        ],
+        "present": [
+          39.324,
+          -110.6876
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 46439：Cleveland-Lloyd Dinosaur Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46439"
+      }
+    },
+    {
+      "species": "stegosaurus",
+      "location": "葡萄牙 巴塔利亞附近",
+      "site_name": "Casal Novo, Batalha",
+      "interval": "Kimmeridgian",
+      "age_mya": {
+        "min": 149.2,
+        "max": 154.8
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -54.5312,
+          106.2146
+        ],
+        "paleozoic": [
+          -5.4326,
+          7.4821
+        ],
+        "triassic": [
+          21.8667,
+          -0.8386
+        ],
+        "jurassic": [
+          34.4583,
+          1.0092
+        ],
+        "cretaceous": [
+          32.4881,
+          -8.0532
+        ],
+        "cenozoic": [
+          35.5681,
+          -10.0485
+        ],
+        "present": [
+          39.6623,
+          -8.8121
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 73610：Casal Novo, Batalha",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=73610"
+      }
+    },
+    {
+      "species": "brachiosaurus",
+      "location": "美國 科羅拉多州（大章克申附近的 Riggs Hill） 莫里遜組",
+      "site_name": "Riggs Quarry 13, Fruita (FMNH)",
+      "interval": "Kimmeridgian – Tithonian",
+      "age_mya": {
+        "min": 143.1,
+        "max": 154.8
+      },
+      "type_locality": true,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -4.4702,
+          -96.1379
+        ],
+        "paleozoic": [
+          6.3116,
+          -38.7247
+        ],
+        "triassic": [
+          14.1285,
+          -50.4256
+        ],
+        "jurassic": [
+          35.7117,
+          -61.3741
+        ],
+        "cretaceous": [
+          46.8231,
+          -85.2773
+        ],
+        "cenozoic": [
+          43.4278,
+          -94.2877
+        ],
+        "present": [
+          39.0688,
+          -108.6503
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 56683：Riggs Quarry 13, Fruita (FMNH)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=56683"
+      }
+    },
+    {
+      "species": "archaeopteryx",
+      "location": "德國 巴伐利亞（索倫霍芬附近）",
+      "site_name": "Langenaltheim quarry",
+      "interval": "Early Tithonian",
+      "age_mya": {
+        "min": 145.06,
+        "max": 149.2
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -39.9195,
+          109.6734
+        ],
+        "paleozoic": [
+          2.0703,
+          20.2499
+        ],
+        "triassic": [
+          31.7319,
+          11.5482
+        ],
+        "jurassic": [
+          40.8939,
+          18.6728
+        ],
+        "cretaceous": [
+          40.956,
+          9.4609
+        ],
+        "cenozoic": [
+          44.751,
+          7.6629
+        ],
+        "present": [
+          48.8931,
+          10.9617
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 53036：Langenaltheim quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=53036"
+      }
+    },
+    {
+      "species": "archaeopteryx",
+      "location": "德國 巴伐利亞（艾希施泰特）",
+      "site_name": "Blumenberg quarry, Eichstätt",
+      "interval": "Early Tithonian",
+      "age_mya": {
+        "min": 145.06,
+        "max": 149.2
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -39.7357,
+          109.6231
+        ],
+        "paleozoic": [
+          2.2148,
+          20.3701
+        ],
+        "triassic": [
+          31.8922,
+          11.6637
+        ],
+        "jurassic": [
+          41.0065,
+          18.872
+        ],
+        "cretaceous": [
+          41.0516,
+          9.6751
+        ],
+        "cenozoic": [
+          44.8552,
+          7.8833
+        ],
+        "present": [
+          48.9939,
+          11.2031
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 53034：Blumenberg quarry, Eichstätt",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=53034"
+      }
+    },
+    {
+      "species": "sinosauropteryx",
+      "location": "中國 遼寧北票 義縣組",
+      "site_name": "Sihetun, Yixian bed 6 (28)",
+      "interval": "Late Barremian – Early Aptian",
+      "age_mya": {
+        "min": 119.57,
+        "max": 125.77
+      },
+      "type_locality": true,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          7.172,
+          146.6248
+        ],
+        "paleozoic": [
+          18.2765,
+          92.7892
+        ],
+        "triassic": [
+          49.0517,
+          115.5037
+        ],
+        "jurassic": [
+          42.3116,
+          123.3833
+        ],
+        "cretaceous": [
+          41.5782,
+          109.1287
+        ],
+        "cenozoic": [
+          42.9534,
+          113.2419
+        ],
+        "present": [
+          41.6014,
+          120.8722
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 50469：Sihetun, Yixian bed 6 (28)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=50469"
+      }
+    },
+    {
+      "species": "sinosauropteryx",
+      "location": "中國 遼寧凌源大王杖子 義縣組",
+      "site_name": "Dawangzhangzi",
+      "interval": "Barremian",
+      "age_mya": {
+        "min": 121.4,
+        "max": 125.77
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          5.9478,
+          146.2867
+        ],
+        "paleozoic": [
+          18.3379,
+          91.4536
+        ],
+        "triassic": [
+          49.028,
+          113.5674
+        ],
+        "jurassic": [
+          41.8718,
+          121.7785
+        ],
+        "cretaceous": [
+          40.9091,
+          107.6939
+        ],
+        "cenozoic": [
+          42.3931,
+          111.6925
+        ],
+        "present": [
+          41.1606,
+          119.2856
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 278643：Dawangzhangzi",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=278643"
+      }
+    },
+    {
+      "species": "spinosaurus",
+      "location": "埃及 拜哈里耶綠洲",
+      "site_name": "Gebel el Dist (7p)",
+      "interval": "Early Cenomanian",
+      "age_mya": {
+        "min": 93.9,
+        "max": 100.5
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -35.9351,
+          142.6226
+        ],
+        "paleozoic": [
+          -30.9237,
+          26.6744
+        ],
+        "triassic": [
+          3.2068,
+          21.7577
+        ],
+        "jurassic": [
+          8.7339,
+          24.1456
+        ],
+        "cretaceous": [
+          14.575,
+          24.1118
+        ],
+        "cenozoic": [
+          19.1322,
+          24.0697
+        ],
+        "present": [
+          28.4311,
+          28.9148
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 25127：Gebel el Dist (7p)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=25127"
+      }
+    },
+    {
+      "species": "spinosaurus",
+      "location": "摩洛哥 Kem Kem 層",
+      "site_name": "Zrigat",
+      "interval": "Late Albian – Early Cenomanian",
+      "age_mya": {
+        "min": 93.9,
+        "max": 106.3
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -59.2896,
+          117.5405
+        ],
+        "paleozoic": [
+          -11.7406,
+          3.9152
+        ],
+        "triassic": [
+          16.1289,
+          -4.0409
+        ],
+        "jurassic": [
+          25.5682,
+          -0.0095
+        ],
+        "cretaceous": [
+          22.8186,
+          -5.0828
+        ],
+        "cenozoic": [
+          25.7511,
+          -6.3298
+        ],
+        "present": [
+          31.6167,
+          -4.2667
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 205828：Zrigat",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=205828"
+      }
+    },
+    {
+      "species": "spinosaurus",
+      "location": "尼日 Jenguebi",
+      "site_name": "Sirig Taghat",
+      "interval": "Early Cenomanian",
+      "age_mya": {
+        "min": 93.9,
+        "max": 100.5
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -55.7588,
+          151.63
+        ],
+        "paleozoic": [
+          -30.125,
+          2.5545
+        ],
+        "triassic": [
+          -1.4585,
+          1.5288
+        ],
+        "jurassic": [
+          7.4008,
+          3.2266
+        ],
+        "cretaceous": [
+          6.1482,
+          3.0637
+        ],
+        "cenozoic": [
+          9.6664,
+          3.1519
+        ],
+        "present": [
+          16.9735,
+          8.0663
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 278624：Sirig Taghat",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=278624"
+      }
+    },
+    {
+      "species": "pteranodon",
+      "location": "美國 堪薩斯州 Smoky Hill 白堊層",
+      "site_name": "north side, Smoky Hill River, 5 mi W Russell Springs",
+      "interval": "Santonian",
+      "age_mya": {
+        "min": 83.6,
+        "max": 85.7
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -13.9349,
+          -97.0104
+        ],
+        "paleozoic": [
+          0.7396,
+          -31.008
+        ],
+        "triassic": [
+          13.039,
+          -40.712
+        ],
+        "jurassic": [
+          34.4431,
+          -49.8679
+        ],
+        "cretaceous": [
+          45.1492,
+          -76.492
+        ],
+        "cenozoic": [
+          42.3952,
+          -86.5837
+        ],
+        "present": [
+          38.9139,
+          -101.2736
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 93217：north side, Smoky Hill River, 5 mi W Russell Springs",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=93217"
+      }
+    },
+    {
+      "species": "pteranodon",
+      "location": "美國 堪薩斯州、南達科他州、懷俄明州 Pierre 頁岩",
+      "site_name": "Brown Ranch, SDSM V614",
+      "interval": "Early Campanian",
+      "age_mya": {
+        "min": 72.2,
+        "max": 83.6
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -13.5465,
+          -91.8547
+        ],
+        "paleozoic": [
+          5.2143,
+          -28.7224
+        ],
+        "triassic": [
+          18.0605,
+          -40.8394
+        ],
+        "jurassic": [
+          39.4633,
+          -49.6565
+        ],
+        "cretaceous": [
+          50.1278,
+          -75.5019
+        ],
+        "cenozoic": [
+          47.4173,
+          -86.4481
+        ],
+        "present": [
+          43.8833,
+          -102.25
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 94635：Brown Ranch, SDSM V614",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=94635"
+      }
+    },
+    {
+      "species": "velociraptor",
+      "location": "蒙古 戈壁沙漠",
+      "site_name": "Shabarakh Usu (AMNH loc. 12049)",
+      "interval": "Late Campanian",
+      "age_mya": {
+        "min": 72.2,
+        "max": 83.6
+      },
+      "type_locality": true,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -0.0864,
+          20.8744
+        ],
+        "paleozoic": [
+          38.3149,
+          80.1359
+        ],
+        "triassic": [
+          55.4986,
+          98.1699
+        ],
+        "jurassic": [
+          45.0718,
+          106.685
+        ],
+        "cretaceous": [
+          41.89,
+          92.5434
+        ],
+        "cenozoic": [
+          44.4194,
+          96.2368
+        ],
+        "present": [
+          44.0,
+          104.0
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 46152：Shabarakh Usu (AMNH loc. 12049)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46152"
+      }
+    },
+    {
+      "species": "velociraptor",
+      "location": "中國",
+      "site_name": "SBDE Quarry 99BM-III",
+      "interval": "Campanian",
+      "age_mya": {
+        "min": 72.2,
+        "max": 83.6
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -0.8404,
+          139.7388
+        ],
+        "paleozoic": [
+          23.0351,
+          82.7157
+        ],
+        "triassic": [
+          52.5235,
+          99.6947
+        ],
+        "jurassic": [
+          42.4882,
+          109.076
+        ],
+        "cretaceous": [
+          39.6827,
+          95.4321
+        ],
+        "cenozoic": [
+          42.0316,
+          98.9657
+        ],
+        "present": [
+          41.7881,
+          106.7239
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 83719：SBDE Quarry 99BM-III",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=83719"
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "location": "荷蘭 馬斯垂克（聖彼得山）",
+      "site_name": "ENCI-Maastricht B.V. quarry (Nekum)",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -84.351,
+          104.9241
+        ],
+        "paleozoic": [
+          2.9944,
+          16.4492
+        ],
+        "triassic": [
+          32.0238,
+          6.9589
+        ],
+        "jurassic": [
+          42.582,
+          13.9486
+        ],
+        "cretaceous": [
+          43.0197,
+          4.995
+        ],
+        "cenozoic": [
+          46.6177,
+          2.7471
+        ],
+        "present": [
+          50.8167,
+          5.6833
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 138726：ENCI-Maastricht B.V. quarry (Nekum)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=138726"
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "location": "比利時",
+      "site_name": "Craie de Ciply, Mons Basin",
+      "interval": "Early Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -85.5307,
+          105.3261
+        ],
+        "paleozoic": [
+          2.3515,
+          15.4584
+        ],
+        "triassic": [
+          31.2074,
+          5.958
+        ],
+        "jurassic": [
+          42.1196,
+          12.4793
+        ],
+        "cretaceous": [
+          42.6798,
+          3.4534
+        ],
+        "cenozoic": [
+          46.2063,
+          1.1427
+        ],
+        "present": [
+          50.4167,
+          3.9333
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 82892：Craie de Ciply, Mons Basin",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=82892"
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "location": "美國 阿拉巴馬州 Demopolis 白堊層、Ripley 組、Prairie Bluff 白堊層",
+      "site_name": "ASu-14",
+      "interval": "Late Campanian",
+      "age_mya": {
+        "min": 72.2,
+        "max": 83.6
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -24.4591,
+          -103.878
+        ],
+        "paleozoic": [
+          -10.0897,
+          -25.0307
+        ],
+        "triassic": [
+          6.1321,
+          -30.3151
+        ],
+        "jurassic": [
+          26.6233,
+          -38.7398
+        ],
+        "cretaceous": [
+          36.3139,
+          -65.0497
+        ],
+        "cenozoic": [
+          34.5406,
+          -74.3659
+        ],
+        "present": [
+          32.6669,
+          -88.1056
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 207338：ASu-14",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=207338"
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "location": "美國 南達科他州、密蘇里州、紐澤西州",
+      "site_name": "Inversand Company pit / Edelman Fossil Park, Sewell (Navesink)",
+      "interval": "Early Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -75.0083,
+          102.4106
+        ],
+        "paleozoic": [
+          -7.4515,
+          -11.8492
+        ],
+        "triassic": [
+          13.6236,
+          -19.9886
+        ],
+        "jurassic": [
+          32.3387,
+          -25.7879
+        ],
+        "cretaceous": [
+          40.2404,
+          -49.7355
+        ],
+        "cenozoic": [
+          39.8009,
+          -59.9316
+        ],
+        "present": [
+          39.763,
+          -75.128
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 26818：Inversand Company pit / Edelman Fossil Park, Sewell (Navesink)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=26818"
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "location": "義大利 北部 Argille Varicolori 組",
+      "site_name": "Monte Ceti Quarry",
+      "interval": "Late Campanian",
+      "age_mya": {
+        "min": 72.2,
+        "max": 83.6
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -42.2418,
+          118.6705
+        ],
+        "paleozoic": [
+          -11.9267,
+          21.4355
+        ],
+        "triassic": [
+          22.1964,
+          14.2378
+        ],
+        "jurassic": [
+          31.4245,
+          18.8812
+        ],
+        "cretaceous": [
+          32.0542,
+          12.2388
+        ],
+        "cenozoic": [
+          35.9656,
+          10.9482
+        ],
+        "present": [
+          43.9692,
+          12.35
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 155565：Monte Ceti Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=155565"
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "location": "摩洛哥",
+      "site_name": "Oulad Abdoun Basin (Couche III, general)",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -62.0122,
+          110.8939
+        ],
+        "paleozoic": [
+          -8.6211,
+          0.9941
+        ],
+        "triassic": [
+          17.9142,
+          -8.0656
+        ],
+        "jurassic": [
+          27.7203,
+          -2.1146
+        ],
+        "cretaceous": [
+          24.5336,
+          -6.8667
+        ],
+        "cenozoic": [
+          27.3319,
+          -8.3015
+        ],
+        "present": [
+          32.8833,
+          -6.6333
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 123268：Oulad Abdoun Basin (Couche III, general)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=123268"
+      }
+    },
+    {
+      "species": "mosasaurus",
+      "location": "南極洲 西摩島",
+      "site_name": "Mosasaurs of the Lopez de Bertodano Formation",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": null,
+        "paleozoic": null,
+        "triassic": [
+          -66.3533,
+          -28.7389
+        ],
+        "jurassic": [
+          -54.2913,
+          -33.3012
+        ],
+        "cretaceous": [
+          -62.3492,
+          -67.6683
+        ],
+        "cenozoic": [
+          -63.4153,
+          -63.4006
+        ],
+        "present": [
+          -64.2814,
+          -56.8061
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 215568：Mosasaurs of the Lopez de Bertodano Formation",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=215568"
+      }
+    },
+    {
+      "species": "pachycephalosaurus",
+      "location": "美國 蒙大拿州 地獄溪組",
+      "site_name": "Jennifer's Domehead, UCMP V-83049",
+      "interval": "Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -10.6111,
+          -87.8531
+        ],
+        "paleozoic": [
+          10.0916,
+          -29.0948
+        ],
+        "triassic": [
+          22.1491,
+          -43.6992
+        ],
+        "jurassic": [
+          43.6787,
+          -52.9752
+        ],
+        "cretaceous": [
+          54.5723,
+          -78.8505
+        ],
+        "cenozoic": [
+          51.5781,
+          -90.4121
+        ],
+        "present": [
+          47.5333,
+          -106.9167
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 48845：Jennifer's Domehead, UCMP V-83049",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48845"
+      }
+    },
+    {
+      "species": "pachycephalosaurus",
+      "location": "美國 南達科他州 地獄溪組",
+      "site_name": "Dracorex type site",
+      "interval": "Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -13.7333,
+          -90.616
+        ],
+        "paleozoic": [
+          6.1317,
+          -27.9169
+        ],
+        "triassic": [
+          19.2492,
+          -40.5581
+        ],
+        "jurassic": [
+          40.6334,
+          -49.2141
+        ],
+        "cretaceous": [
+          51.255,
+          -74.7724
+        ],
+        "cenozoic": [
+          48.5922,
+          -85.9667
+        ],
+        "present": [
+          45.0962,
+          -102.0906
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 58813：Dracorex type site",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=58813"
+      }
+    },
+    {
+      "species": "pachycephalosaurus",
+      "location": "美國 懷俄明州 蘭斯組",
+      "site_name": "Seven Mile Creek (USNM)",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -11.9533,
+          -92.1817
+        ],
+        "paleozoic": [
+          5.789,
+          -30.2492
+        ],
+        "triassic": [
+          17.8347,
+          -42.5308
+        ],
+        "jurassic": [
+          39.3221,
+          -51.7511
+        ],
+        "cretaceous": [
+          50.1482,
+          -78.0369
+        ],
+        "cenozoic": [
+          47.2463,
+          -88.8323
+        ],
+        "present": [
+          43.4418,
+          -104.4116
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 64644：Seven Mile Creek (USNM)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=64644"
+      }
+    },
+    {
+      "species": "pachycephalosaurus",
+      "location": "加拿大 亞伯達省 斯科勒德組",
+      "site_name": "Theropod Knob",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -7.379,
+          -82.875
+        ],
+        "paleozoic": [
+          15.9751,
+          -29.0928
+        ],
+        "triassic": [
+          27.2403,
+          -46.9466
+        ],
+        "jurassic": [
+          48.8413,
+          -57.0631
+        ],
+        "cretaceous": [
+          59.9711,
+          -83.19
+        ],
+        "cenozoic": [
+          56.6261,
+          -95.5788
+        ],
+        "present": [
+          51.9533,
+          -112.9353
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 168404：Theropod Knob",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=168404"
+      }
+    },
+    {
+      "species": "triceratops",
+      "location": "美國 蒙大拿州 地獄溪組",
+      "site_name": "LACM 7245, Engdahl Ranch",
+      "interval": "Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -10.4998,
+          -87.8378
+        ],
+        "paleozoic": [
+          10.1648,
+          -29.1813
+        ],
+        "triassic": [
+          22.1709,
+          -43.8181
+        ],
+        "jurassic": [
+          43.7046,
+          -53.1263
+        ],
+        "cretaceous": [
+          54.6087,
+          -79.0339
+        ],
+        "cenozoic": [
+          51.6008,
+          -90.5891
+        ],
+        "present": [
+          47.5362,
+          -107.083
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 38544：LACM 7245, Engdahl Ranch",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38544"
+      }
+    },
+    {
+      "species": "triceratops",
+      "location": "美國 北達科他州 地獄溪組",
+      "site_name": "Pretty Butte, Cannonball Creek",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -12.4803,
+          -89.1212
+        ],
+        "paleozoic": [
+          8.0336,
+          -28.188
+        ],
+        "triassic": [
+          20.7884,
+          -41.7812
+        ],
+        "jurassic": [
+          42.2371,
+          -50.6245
+        ],
+        "cretaceous": [
+          52.9634,
+          -76.2024
+        ],
+        "cenozoic": [
+          50.1783,
+          -87.6312
+        ],
+        "present": [
+          46.4664,
+          -104.0211
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 24851：Pretty Butte, Cannonball Creek",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24851"
+      }
+    },
+    {
+      "species": "triceratops",
+      "location": "美國 南達科他州 地獄溪組",
+      "site_name": "Triceratops Quarry, Licking Ranch",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -12.984,
+          -90.663
+        ],
+        "paleozoic": [
+          6.4954,
+          -28.5777
+        ],
+        "triassic": [
+          19.2542,
+          -41.3533
+        ],
+        "jurassic": [
+          40.6831,
+          -50.2015
+        ],
+        "cretaceous": [
+          51.3846,
+          -75.9556
+        ],
+        "cenozoic": [
+          48.6304,
+          -87.1007
+        ],
+        "present": [
+          45.003,
+          -103.145
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 224486：Triceratops Quarry, Licking Ranch",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=224486"
+      }
+    },
+    {
+      "species": "triceratops",
+      "location": "美國 懷俄明州",
+      "site_name": "Lance Creek, southwest of Warren",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -11.8343,
+          -92.3988
+        ],
+        "paleozoic": [
+          5.6714,
+          -30.4636
+        ],
+        "triassic": [
+          17.6287,
+          -42.6673
+        ],
+        "jurassic": [
+          39.1221,
+          -51.9306
+        ],
+        "cretaceous": [
+          49.9621,
+          -78.2816
+        ],
+        "cenozoic": [
+          47.0432,
+          -89.0301
+        ],
+        "present": [
+          43.2192,
+          -104.5476
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 52684：Lance Creek, southwest of Warren",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=52684"
+      }
+    },
+    {
+      "species": "triceratops",
+      "location": "加拿大",
+      "site_name": "T. albertensis type, Knudsen's Coulee (NMC)",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -7.3258,
+          -82.9283
+        ],
+        "paleozoic": [
+          15.9606,
+          -29.1694
+        ],
+        "triassic": [
+          27.1902,
+          -47.0094
+        ],
+        "jurassic": [
+          48.7917,
+          -57.1487
+        ],
+        "cretaceous": [
+          59.9264,
+          -83.3105
+        ],
+        "cenozoic": [
+          56.5737,
+          -95.6765
+        ],
+        "present": [
+          51.8919,
+          -113.0054
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 47127：T. albertensis type, Knudsen's Coulee (NMC)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=47127"
+      }
+    },
+    {
+      "species": "tyrannosaurus",
+      "location": "美國 蒙大拿州 地獄溪組",
+      "site_name": "Big Dry Quarry",
+      "interval": "Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -10.9643,
+          -87.45
+        ],
+        "paleozoic": [
+          10.2314,
+          -28.5747
+        ],
+        "triassic": [
+          22.5222,
+          -43.2913
+        ],
+        "jurassic": [
+          44.0364,
+          -52.4316
+        ],
+        "cretaceous": [
+          54.8895,
+          -78.1138
+        ],
+        "cenozoic": [
+          51.9467,
+          -89.7953
+        ],
+        "present": [
+          47.9639,
+          -106.4556
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 48848：Big Dry Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48848"
+      }
+    },
+    {
+      "species": "tyrannosaurus",
+      "location": "美國 南達科他州",
+      "site_name": "\"Sue\" site (PROXY)",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -13.8175,
+          -90.6648
+        ],
+        "paleozoic": [
+          6.0465,
+          -27.8711
+        ],
+        "triassic": [
+          19.1961,
+          -40.4728
+        ],
+        "jurassic": [
+          40.5753,
+          -49.1125
+        ],
+        "cretaceous": [
+          51.1888,
+          -74.6602
+        ],
+        "cenozoic": [
+          48.5351,
+          -85.849
+        ],
+        "present": [
+          45.0537,
+          -101.9679
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 157189：\"Sue\" site (PROXY)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=157189"
+      }
+    },
+    {
+      "species": "tyrannosaurus",
+      "location": "美國 北達科他州 地獄溪組",
+      "site_name": "PTRM V92067",
+      "interval": "Lancian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -12.9512,
+          -89.5323
+        ],
+        "paleozoic": [
+          7.4414,
+          -28.0076
+        ],
+        "triassic": [
+          20.3557,
+          -41.309
+        ],
+        "jurassic": [
+          41.7805,
+          -50.0629
+        ],
+        "cretaceous": [
+          52.4647,
+          -75.5983
+        ],
+        "cenozoic": [
+          49.7294,
+          -86.9699
+        ],
+        "present": [
+          46.1,
+          -103.3
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 14610：PTRM V92067",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=14610"
+      }
+    },
+    {
+      "species": "tyrannosaurus",
+      "location": "美國 懷俄明州",
+      "site_name": "Seven Mile Creek (AMNH)",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -11.9533,
+          -92.1817
+        ],
+        "paleozoic": [
+          5.789,
+          -30.2492
+        ],
+        "triassic": [
+          17.8347,
+          -42.5308
+        ],
+        "jurassic": [
+          39.3221,
+          -51.7511
+        ],
+        "cretaceous": [
+          50.1482,
+          -78.0369
+        ],
+        "cenozoic": [
+          47.2463,
+          -88.8323
+        ],
+        "present": [
+          43.4418,
+          -104.4116
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 45878：Seven Mile Creek (AMNH)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=45878"
+      }
+    },
+    {
+      "species": "tyrannosaurus",
+      "location": "加拿大 薩斯喀徹溫省",
+      "site_name": "Eastend \"Scotty\" site, RSM loc. 72F07-0022",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -9.5924,
+          -85.7035
+        ],
+        "paleozoic": [
+          12.4205,
+          -28.7845
+        ],
+        "triassic": [
+          24.3234,
+          -44.6659
+        ],
+        "jurassic": [
+          45.8824,
+          -54.1202
+        ],
+        "cretaceous": [
+          56.844,
+          -79.9098
+        ],
+        "cenozoic": [
+          53.7547,
+          -91.868
+        ],
+        "present": [
+          49.5167,
+          -108.8167
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 54105：Eastend \"Scotty\" site, RSM loc. 72F07-0022",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=54105"
+      }
+    },
+    {
+      "species": "ammonite",
+      "location": "英國 約克郡惠特比、薩默塞特郡凱恩舍姆",
+      "site_name": "Foreshore between Whitby and Saltwick Nab, bed 55",
+      "interval": "Bifrons",
+      "age_mya": {
+        "min": 174.7,
+        "max": 182.9
+      },
+      "type_locality": false,
+      "own_map": "jurassic",
+      "paleo": {
+        "cambrian": [
+          -84.2011,
+          49.8294
+        ],
+        "paleozoic": [
+          5.8281,
+          11.9694
+        ],
+        "triassic": [
+          33.871,
+          1.0515
+        ],
+        "jurassic": [
+          46.0561,
+          8.3698
+        ],
+        "cretaceous": [
+          46.9245,
+          -0.0526
+        ],
+        "cenozoic": [
+          50.2656,
+          -3.0324
+        ],
+        "present": [
+          54.489,
+          -0.6
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 147873：Foreshore between Whitby and Saltwick Nab, bed 55",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=147873"
+      }
+    },
+    {
+      "species": "ammonite",
+      "location": "德國 西發利亞（塞彭拉德）",
+      "site_name": "Lüdinghausen-Seppenrade",
+      "interval": "Early Campanian",
+      "age_mya": {
+        "min": 72.2,
+        "max": 83.6
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -83.0288,
+          99.936
+        ],
+        "paleozoic": [
+          4.1864,
+          17.2412
+        ],
+        "triassic": [
+          33.3385,
+          7.6277
+        ],
+        "jurassic": [
+          43.6038,
+          15.3189
+        ],
+        "cretaceous": [
+          43.9232,
+          6.5226
+        ],
+        "cenozoic": [
+          47.5886,
+          4.2899
+        ],
+        "present": [
+          51.773,
+          7.384
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 165369：Lüdinghausen-Seppenrade",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=165369"
+      }
+    },
+    {
+      "species": "ammonite",
+      "location": "摩洛哥 塔菲拉勒特",
+      "site_name": "Eifelian 'red cliff' at Hamar Laghdad, N. Tafilalt",
+      "interval": "Eifelian",
+      "age_mya": {
+        "min": 387.95,
+        "max": 393.47
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -59.3273,
+          118.121
+        ],
+        "paleozoic": [
+          -12.0368,
+          3.8763
+        ],
+        "triassic": [
+          15.8395,
+          -3.9644
+        ],
+        "jurassic": [
+          25.2715,
+          0.0285
+        ],
+        "cretaceous": [
+          22.5434,
+          -4.9571
+        ],
+        "cenozoic": [
+          25.4857,
+          -6.1779
+        ],
+        "present": [
+          31.3769,
+          -4.0578
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 38776：Eifelian 'red cliff' at Hamar Laghdad, N. Tafilalt",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38776"
+      }
+    },
+    {
+      "species": "ammonite",
+      "location": "馬達加斯加",
+      "site_name": "Ambarimaninga",
+      "interval": "Albian",
+      "age_mya": {
+        "min": 100.5,
+        "max": 113.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": [
+          -24.1815,
+          175.1991
+        ],
+        "paleozoic": [
+          -61.2028,
+          30.137
+        ],
+        "triassic": [
+          -26.453,
+          28.4843
+        ],
+        "jurassic": [
+          -28.226,
+          23.9826
+        ],
+        "cretaceous": [
+          -30.9389,
+          37.6671
+        ],
+        "cenozoic": [
+          -26.0178,
+          38.7303
+        ],
+        "present": [
+          -16.5,
+          46.0
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 86497：Ambarimaninga",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86497"
+      }
+    },
+    {
+      "species": "modern_bird",
+      "location": "南極洲 維加島",
+      "site_name": "Sandwich Bluff, Cape Lamb (SBM 8)",
+      "interval": "Late Maastrichtian",
+      "age_mya": {
+        "min": 66.0,
+        "max": 72.2
+      },
+      "type_locality": false,
+      "own_map": "cretaceous",
+      "paleo": {
+        "cambrian": null,
+        "paleozoic": null,
+        "triassic": [
+          -66.528,
+          -30.0137
+        ],
+        "jurassic": [
+          -54.3006,
+          -34.224
+        ],
+        "cretaceous": [
+          -61.9038,
+          -68.3162
+        ],
+        "cenozoic": [
+          -62.9834,
+          -64.1145
+        ],
+        "present": [
+          -63.8589,
+          -57.5703
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 233507：Sandwich Bluff, Cape Lamb (SBM 8)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=233507"
+      }
+    },
+    {
+      "species": "anomalocaris",
+      "location": "加拿大 英屬哥倫比亞省 伯吉斯頁岩",
+      "site_name": "Walcott Quarry, Fossil Ridge, Greater Phyllopod Bed",
+      "interval": "Delamaran",
+      "age_mya": {
+        "min": 505.3,
+        "max": 509.7
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": [
+          -1.8009,
+          -82.8678
+        ],
+        "paleozoic": [
+          19.0186,
+          -33.9951
+        ],
+        "triassic": [
+          27.3898,
+          -53.2231
+        ],
+        "jurassic": [
+          48.8773,
+          -65.5352
+        ],
+        "cretaceous": [
+          60.1855,
+          -88.7365
+        ],
+        "cenozoic": [
+          56.505,
+          -99.6565
+        ],
+        "present": [
+          51.4333,
+          -116.4667
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 121962：Walcott Quarry, Fossil Ridge, Greater Phyllopod Bed",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=121962"
+      }
+    },
+    {
+      "species": "hallucigenia",
+      "location": "中國 雲南 澄江生物群",
+      "site_name": "Shankou, Anning [Maotianshan Shale Mbr, Yuanshan Fm]",
+      "interval": "Atdabanian",
+      "age_mya": {
+        "min": 516.0,
+        "max": 521.0
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": [
+          35.5761,
+          162.2755
+        ],
+        "paleozoic": [
+          -15.3078,
+          96.7617
+        ],
+        "triassic": [
+          28.6323,
+          92.1542
+        ],
+        "jurassic": [
+          22.4844,
+          107.6945
+        ],
+        "cretaceous": [
+          19.7704,
+          98.0278
+        ],
+        "cenozoic": [
+          22.0063,
+          99.7791
+        ],
+        "present": [
+          24.84,
+          102.4103
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 86929：Shankou, Anning [Maotianshan Shale Mbr, Yuanshan Fm]",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86929"
+      }
+    },
+    {
+      "species": "haikouichthys",
+      "location": "中國 雲南昆明海口 筇竹寺組玉案山段（澄江生物群）",
+      "site_name": "Haikou [Yuanshan Fm (formerly Qiongzhusi)]",
+      "interval": "Atdabanian",
+      "age_mya": {
+        "min": 516.0,
+        "max": 521.0
+      },
+      "type_locality": false,
+      "own_map": "cambrian",
+      "paleo": {
+        "cambrian": [
+          35.5007,
+          162.0993
+        ],
+        "paleozoic": [
+          -15.1871,
+          96.8737
+        ],
+        "triassic": [
+          28.6101,
+          92.337
+        ],
+        "jurassic": [
+          22.4976,
+          107.8693
+        ],
+        "cretaceous": [
+          19.8083,
+          98.1952
+        ],
+        "cenozoic": [
+          22.0328,
+          99.9515
+        ],
+        "present": [
+          24.8069,
+          102.585
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 68083：Haikou [Yuanshan Fm (formerly Qiongzhusi)]",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=68083"
+      }
+    },
+    {
+      "species": "mesosaurus",
+      "location": "南非 Whitehill 組",
+      "site_name": "Kimberley",
+      "interval": "Artinskian",
+      "age_mya": {
+        "min": 283.3,
+        "max": 290.1
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -31.932,
+          -147.4245
+        ],
+        "paleozoic": [
+          -65.9999,
+          -50.663
+        ],
+        "triassic": [
+          -49.2442,
+          -3.7401
+        ],
+        "jurassic": [
+          -39.29,
+          -8.7792
+        ],
+        "cretaceous": [
+          -41.6323,
+          12.0235
+        ],
+        "cenozoic": [
+          -37.5302,
+          14.973
+        ],
+        "present": [
+          -28.7375,
+          24.7667
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 90257：Kimberley",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=90257"
+      }
+    },
+    {
+      "species": "glossopteris",
+      "location": "印度",
+      "site_name": "Raniganj",
+      "interval": "Wordian – Lopingian",
+      "age_mya": {
+        "min": 251.902,
+        "max": 266.9
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -7.0949,
+          -178.0134
+        ],
+        "paleozoic": [
+          -70.3348,
+          70.0722
+        ],
+        "triassic": [
+          -36.8473,
+          46.2254
+        ],
+        "jurassic": [
+          -42.5813,
+          40.5329
+        ],
+        "cretaceous": [
+          -27.5903,
+          69.8061
+        ],
+        "cenozoic": [
+          -3.687,
+          76.8262
+        ],
+        "present": [
+          23.9,
+          87.0
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 30166：Raniganj",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=30166"
+      }
+    },
+    {
+      "species": "dunkleosteus",
+      "location": "美國 俄亥俄州 俄亥俄頁岩",
+      "site_name": "Rye Beach Roac",
+      "interval": "Famennian",
+      "age_mya": {
+        "min": 358.86,
+        "max": 372.15
+      },
+      "type_locality": false,
+      "own_map": "paleozoic",
+      "paleo": {
+        "cambrian": [
+          -28.0728,
+          -93.7414
+        ],
+        "paleozoic": [
+          -3.9853,
+          -17.3312
+        ],
+        "triassic": [
+          14.9109,
+          -25.932
+        ],
+        "jurassic": [
+          34.6794,
+          -32.2878
+        ],
+        "cretaceous": [
+          43.4825,
+          -56.3619
+        ],
+        "cenozoic": [
+          42.4214,
+          -66.9543
+        ],
+        "present": [
+          41.4052,
+          -82.5954
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 181412：Rye Beach Roac",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=181412"
+      }
+    },
+    {
+      "species": "lystrosaurus",
+      "location": "南非 卡魯盆地 Balfour 組、Katberg 組",
+      "site_name": "Rhenosterberg (Lystrosaurus Assemblage Zone)",
+      "interval": "Induan",
+      "age_mya": {
+        "min": 250.8,
+        "max": 251.902
+      },
+      "type_locality": false,
+      "own_map": "triassic",
+      "paleo": {
+        "cambrian": [
+          -30.6038,
+          -144.1022
+        ],
+        "paleozoic": [
+          -65.6384,
+          -58.2697
+        ],
+        "triassic": [
+          -51.8893,
+          -6.3901
+        ],
+        "jurassic": [
+          -41.6434,
+          -11.5017
+        ],
+        "cretaceous": [
+          -44.683,
+          11.0346
+        ],
+        "cenozoic": [
+          -40.6223,
+          14.309
+        ],
+        "present": [
+          -31.8667,
+          24.55
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 144320：Rhenosterberg (Lystrosaurus Assemblage Zone)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=144320"
+      }
+    },
+    {
+      "species": "coelophysis",
+      "location": "美國 新墨西哥州幽靈牧場 Chinle 組（Whitaker 採石場）",
+      "site_name": "Ghost Ranch Quarry",
+      "interval": "Rhaetian",
+      "age_mya": {
+        "min": 201.4,
+        "max": 205.7
+      },
+      "type_locality": false,
+      "own_map": "triassic",
+      "paleo": {
+        "cambrian": [
+          -5.7041,
+          -99.1389
+        ],
+        "paleozoic": [
+          3.1083,
+          -39.1696
+        ],
+        "triassic": [
+          11.1329,
+          -49.1771
+        ],
+        "jurassic": [
+          32.7334,
+          -59.85
+        ],
+        "cretaceous": [
+          43.7552,
+          -83.8232
+        ],
+        "cenozoic": [
+          40.4679,
+          -92.5358
+        ],
+        "present": [
+          36.3317,
+          -106.4731
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 48422：Ghost Ranch Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48422"
+      }
+    },
+    {
+      "species": "pakicetus",
+      "location": "巴基斯坦 伊斯蘭瑪巴德以西 Kuldana 組",
+      "site_name": "H-GSP 62",
+      "interval": "Lutetian",
+      "age_mya": {
+        "min": 41.03,
+        "max": 48.07
+      },
+      "type_locality": false,
+      "own_map": "cenozoic",
+      "paleo": {
+        "cambrian": [
+          -9.0684,
+          165.7481
+        ],
+        "paleozoic": [
+          -54.6155,
+          61.2847
+        ],
+        "triassic": [
+          -20.6553,
+          46.638
+        ],
+        "jurassic": [
+          -26.7833,
+          44.9063
+        ],
+        "cretaceous": [
+          -13.5893,
+          61.0772
+        ],
+        "cenozoic": [
+          9.5037,
+          67.3954
+        ],
+        "present": [
+          33.6333,
+          72.1889
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 45586：H-GSP 62",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=45586"
+      }
+    },
+    {
+      "species": "darwinius",
+      "location": "德國 黑森邦 梅瑟爾坑",
+      "site_name": "Messel",
+      "interval": "MP 11",
+      "age_mya": {
+        "min": 41.03,
+        "max": 48.07
+      },
+      "type_locality": true,
+      "own_map": "cenozoic",
+      "paleo": {
+        "cambrian": [
+          -40.8697,
+          107.6904
+        ],
+        "paleozoic": [
+          2.6438,
+          18.559
+        ],
+        "triassic": [
+          32.0409,
+          9.4786
+        ],
+        "jurassic": [
+          41.8264,
+          16.646
+        ],
+        "cretaceous": [
+          42.0484,
+          7.5771
+        ],
+        "cenozoic": [
+          45.7631,
+          5.5753
+        ],
+        "present": [
+          49.9333,
+          8.7333
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 22701：Messel",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22701"
+      }
+    },
+    {
+      "species": "basilosaurus",
+      "location": "埃及 法尤姆 鯨魚谷",
+      "site_name": "Wadi Hitan ZV-54NW",
+      "interval": "Priabonian",
+      "age_mya": {
+        "min": 33.9,
+        "max": 37.71
+      },
+      "type_locality": false,
+      "own_map": "cenozoic",
+      "paleo": {
+        "cambrian": [
+          -34.7737,
+          141.8651
+        ],
+        "paleozoic": [
+          -30.5122,
+          28.1277
+        ],
+        "triassic": [
+          3.7937,
+          22.9372
+        ],
+        "jurassic": [
+          9.0941,
+          25.4263
+        ],
+        "cretaceous": [
+          15.3268,
+          25.2291
+        ],
+        "cenozoic": [
+          19.9232,
+          25.185
+        ],
+        "present": [
+          29.2963,
+          30.0463
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 13103：Wadi Hitan ZV-54NW",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=13103"
+      }
+    }
+  ]
+}

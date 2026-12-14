@@ -77,152 +77,439 @@
         "region": "英屬哥倫比亞省",
         "formation": "伯吉斯頁岩",
         "src": [
-          "s6"
-        ]
+          "s12"
+        ],
+        "site": {
+          "pbdb_collection": 84428,
+          "name": "BA -210 [Great Phyllopod Bed, Walcott Quarry Mbr, Burgess Shale Fm]",
+          "lat": 51.438499,
+          "lng": -116.472198,
+          "age_mya": {
+            "min": 505.3,
+            "max": 509.7
+          },
+          "interval": "Delamaran",
+          "type_locality": false,
+          "src": [
+            "s12"
+          ]
+        }
       },
       {
         "country": "加拿大",
         "region": "魁北克省安蒂科斯蒂島",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s13"
+        ],
+        "site": {
+          "pbdb_collection": 184641,
+          "name": "AN12",
+          "lat": 49.376667,
+          "lng": -63.513889,
+          "age_mya": {
+            "min": 432.9,
+            "max": 438.6
+          },
+          "interval": "Telychian",
+          "type_locality": false,
+          "src": [
+            "s13"
+          ]
+        }
       },
       {
         "country": "美國",
         "region": "紐約州",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s6",
+          "s14"
+        ],
+        "site": {
+          "pbdb_collection": 24941,
+          "name": "Trilobites of the Arctinurus boltoni Assoc., Lewiston Mbr. of the Rochester Sh.",
+          "lat": 43.0,
+          "lng": -79.0,
+          "age_mya": {
+            "min": 426.7,
+            "max": 432.9
+          },
+          "interval": "Wenlock",
+          "type_locality": false,
+          "src": [
+            "s14"
+          ]
+        }
       },
       {
         "country": "美國",
         "region": "俄亥俄州",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s15"
+        ],
+        "site": {
+          "pbdb_collection": 383,
+          "name": "Fulton community, Fulton Shale, Cincinnati Arch, Cincinnati \"region\"",
+          "lat": 39.0,
+          "lng": -84.0,
+          "age_mya": {
+            "min": 450.2,
+            "max": 451.0
+          },
+          "interval": "Edenian",
+          "type_locality": false,
+          "src": [
+            "s15"
+          ]
+        }
       },
       {
         "country": "美國",
         "region": "奧克拉荷馬州",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s16"
+        ],
+        "site": {
+          "pbdb_collection": 3103,
+          "name": "Haragan Formation, R. Carroll's Lower Quarry, Oklahoma",
+          "lat": 34.5,
+          "lng": -96.5,
+          "age_mya": {
+            "min": 413.02,
+            "max": 419.62
+          },
+          "interval": "Lochkovian",
+          "type_locality": false,
+          "src": [
+            "s16"
+          ]
+        }
       },
       {
         "country": "美國",
         "region": "猶他州",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s17"
+        ],
+        "site": {
+          "pbdb_collection": 216,
+          "name": "Elrathia kingii community, Wheeler Shale",
+          "lat": 39.359722,
+          "lng": -111.585556,
+          "age_mya": {
+            "min": 497.0,
+            "max": 506.5
+          },
+          "interval": "St Davids",
+          "type_locality": false,
+          "src": [
+            "s17"
+          ]
+        }
       },
       {
         "country": "美國",
         "region": "加州",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s18"
+        ],
+        "site": {
+          "pbdb_collection": 219695,
+          "name": "UCR loc. 10, Marble Mountains",
+          "lat": 34.536133,
+          "lng": -115.476593,
+          "age_mya": {
+            "min": 509.7,
+            "max": 515.3
+          },
+          "interval": "Dyeran",
+          "type_locality": false,
+          "src": [
+            "s18"
+          ]
+        }
       },
       {
         "country": "美國",
         "region": "新墨西哥州",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s19"
+        ],
+        "site": {
+          "pbdb_collection": 64752,
+          "name": "Indian Wells Canyon, Alamogordo, Caballero Formation, Otero",
+          "lat": 32.900002,
+          "lng": -105.816666,
+          "age_mya": {
+            "min": 351.9,
+            "max": 358.86
+          },
+          "interval": "Kinderhookian",
+          "type_locality": false,
+          "src": [
+            "s19"
+          ]
+        }
       },
       {
         "country": "玻利維亞",
         "region": "拉巴斯一帶",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s20"
+        ],
+        "site": {
+          "pbdb_collection": 37055,
+          "name": "Upper Belen Fmn., Phacopina aspera bed, La Paz Province, Bolivia",
+          "lat": -15.5,
+          "lng": -68.0,
+          "age_mya": {
+            "min": 393.47,
+            "max": 410.62
+          },
+          "interval": "Emsian",
+          "type_locality": false,
+          "src": [
+            "s20"
+          ]
+        }
       },
       {
         "country": "英國",
         "region": "達德利",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s6",
+          "s21"
+        ],
+        "site": {
+          "pbdb_collection": 79893,
+          "name": "Wren's Nest",
+          "lat": 52.5,
+          "lng": -2.083333,
+          "age_mya": {
+            "min": 426.7,
+            "max": 432.9
+          },
+          "interval": "Wenlock",
+          "type_locality": false,
+          "src": [
+            "s21"
+          ]
+        }
       },
       {
         "country": "葡萄牙",
         "region": null,
         "formation": "瓦隆戈組",
         "src": [
-          "s6"
-        ]
+          "s22"
+        ],
+        "site": {
+          "pbdb_collection": 20957,
+          "name": "Valongo Fm., Valongo, Portugal",
+          "lat": 41.0,
+          "lng": -8.0,
+          "age_mya": {
+            "min": 459.7,
+            "max": 461.0
+          },
+          "interval": "Dobrotivian",
+          "type_locality": false,
+          "src": [
+            "s22"
+          ]
+        }
       },
       {
         "country": "捷克",
         "region": null,
         "formation": "伊恩采組",
         "src": [
-          "s6"
-        ]
+          "s23"
+        ],
+        "site": {
+          "pbdb_collection": 73529,
+          "name": "Pribram-Jince area, Eccaparadoxides pusillus zone",
+          "lat": 49.783333,
+          "lng": 13.983333,
+          "age_mya": {
+            "min": 499.5,
+            "max": 508.2
+          },
+          "interval": "Solvan – Menevian",
+          "type_locality": false,
+          "src": [
+            "s23"
+          ]
+        }
       },
       {
         "country": "俄羅斯",
         "region": "沃爾霍夫河",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s24"
+        ],
+        "site": {
+          "pbdb_collection": 235818,
+          "name": "Volkhov river",
+          "lat": 59.823002,
+          "lng": 32.201,
+          "age_mya": {
+            "min": 469.1,
+            "max": 471.3
+          },
+          "interval": "Volkhov",
+          "type_locality": false,
+          "src": [
+            "s24"
+          ]
+        }
       },
       {
         "country": "俄羅斯",
         "region": "西伯利亞（勒拿河、阿納巴爾河）",
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s25"
+        ],
+        "site": {
+          "pbdb_collection": 232892,
+          "name": "Left bank of Lena River, below the mouth of the stream Biskaebit. Bed 5",
+          "lat": 71.033333,
+          "lng": 127.48333,
+          "age_mya": {
+            "min": 516.0,
+            "max": 521.0
+          },
+          "interval": "Atdabanian",
+          "type_locality": false,
+          "src": [
+            "s25"
+          ]
+        }
       },
       {
         "country": "比利時",
         "region": null,
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s26"
+        ],
+        "site": {
+          "pbdb_collection": 223279,
+          "name": "Loc004, embankment south of the railway station, Jemelle",
+          "lat": 50.156944,
+          "lng": 5.264444,
+          "age_mya": {
+            "min": 387.95,
+            "max": 393.47
+          },
+          "interval": "Eifelian",
+          "type_locality": false,
+          "src": [
+            "s26"
+          ]
+        }
       },
       {
         "country": "中國",
         "region": null,
         "formation": "澄江生物群",
         "src": [
-          "s6"
-        ]
+          "s27"
+        ],
+        "site": {
+          "pbdb_collection": 86933,
+          "name": "Chengjiang - live count [Maotianshan Shale Mbr, Yuanshan Fm]",
+          "lat": 24.799999,
+          "lng": 102.583336,
+          "age_mya": {
+            "min": 516.0,
+            "max": 521.0
+          },
+          "interval": "Atdabanian",
+          "type_locality": false,
+          "src": [
+            "s27"
+          ]
+        }
       },
       {
         "country": "哈薩克",
         "region": null,
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s28"
+        ],
+        "site": {
+          "pbdb_collection": 118054,
+          "name": "Kyrshabakty River, 1465-2",
+          "lat": 43.533333,
+          "lng": 69.949997,
+          "age_mya": {
+            "min": 503.0,
+            "max": 505.3
+          },
+          "interval": "Tuesaian",
+          "type_locality": false,
+          "src": [
+            "s28"
+          ]
+        }
       },
       {
         "country": "摩洛哥",
         "region": null,
         "formation": null,
         "src": [
-          "s6"
-        ]
+          "s29"
+        ],
+        "site": {
+          "pbdb_collection": 208204,
+          "name": "Hamar Laghdad \"Red Cliff\", latest Emsian Trilobites ",
+          "lat": 31.366667,
+          "lng": -4.05,
+          "age_mya": {
+            "min": 393.47,
+            "max": 399.5
+          },
+          "interval": "Late Emsian",
+          "type_locality": false,
+          "src": [
+            "s29"
+          ]
+        }
       },
       {
         "country": "澳洲",
         "region": "袋鼠島",
         "formation": "鴯鶓灣頁岩",
         "src": [
-          "s6"
-        ]
+          "s30"
+        ],
+        "site": {
+          "pbdb_collection": 233954,
+          "name": "Big Gully",
+          "lat": -35.570831,
+          "lng": 137.575562,
+          "age_mya": {
+            "min": 516.0,
+            "max": 521.0
+          },
+          "interval": "Atdabanian",
+          "type_locality": false,
+          "src": [
+            "s30"
+          ]
+        }
       }
     ],
     "myths": {
@@ -376,6 +663,139 @@
         "url": "https://en.wikipedia.org/wiki/Elrathia",
         "license": "CC BY-SA 4.0",
         "accessed": "2026-11-29"
+      },
+      {
+        "id": "s12",
+        "title": "Paleobiology Database 採集點 84428：BA -210 [Great Phyllopod Bed, Walcott Quarry Mbr, Burgess Shale Fm]",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=84428",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s13",
+        "title": "Paleobiology Database 採集點 184641：AN12",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=184641",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s14",
+        "title": "Paleobiology Database 採集點 24941：Trilobites of the Arctinurus boltoni Assoc., Lewiston Mbr. of the Rochester Sh.",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24941",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s15",
+        "title": "Paleobiology Database 採集點 383：Fulton community, Fulton Shale, Cincinnati Arch, Cincinnati \"region\"",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=383",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s16",
+        "title": "Paleobiology Database 採集點 3103：Haragan Formation, R. Carroll's Lower Quarry, Oklahoma",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=3103",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s17",
+        "title": "Paleobiology Database 採集點 216：Elrathia kingii community, Wheeler Shale",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=216",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s18",
+        "title": "Paleobiology Database 採集點 219695：UCR loc. 10, Marble Mountains",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=219695",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s19",
+        "title": "Paleobiology Database 採集點 64752：Indian Wells Canyon, Alamogordo, Caballero Formation, Otero",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=64752",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s20",
+        "title": "Paleobiology Database 採集點 37055：Upper Belen Fmn., Phacopina aspera bed, La Paz Province, Bolivia",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=37055",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s21",
+        "title": "Paleobiology Database 採集點 79893：Wren's Nest",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=79893",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s22",
+        "title": "Paleobiology Database 採集點 20957：Valongo Fm., Valongo, Portugal",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=20957",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s23",
+        "title": "Paleobiology Database 採集點 73529：Pribram-Jince area, Eccaparadoxides pusillus zone",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=73529",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s24",
+        "title": "Paleobiology Database 採集點 235818：Volkhov river",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=235818",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s25",
+        "title": "Paleobiology Database 採集點 232892：Left bank of Lena River, below the mouth of the stream Biskaebit. Bed 5",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=232892",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s26",
+        "title": "Paleobiology Database 採集點 223279：Loc004, embankment south of the railway station, Jemelle",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=223279",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s27",
+        "title": "Paleobiology Database 採集點 86933：Chengjiang - live count [Maotianshan Shale Mbr, Yuanshan Fm]",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86933",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s28",
+        "title": "Paleobiology Database 採集點 118054：Kyrshabakty River, 1465-2",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=118054",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s29",
+        "title": "Paleobiology Database 採集點 208204：Hamar Laghdad \"Red Cliff\", latest Emsian Trilobites ",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=208204",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s30",
+        "title": "Paleobiology Database 採集點 233954：Big Gully",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=233954",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -555,7 +975,22 @@
         "src": [
           "s9",
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 28267,
+          "name": "Craddock Bonebed, Brush Creek, 38 (Arroyo Formation)",
+          "lat": 33.700001,
+          "lng": -99.26667,
+          "age_mya": {
+            "min": 274.4,
+            "max": 283.3
+          },
+          "interval": "Kungurian",
+          "type_locality": false,
+          "src": [
+            "s17"
+          ]
+        }
       },
       {
         "country": "德國",
@@ -563,7 +998,22 @@
         "formation": null,
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 80112,
+          "name": "Bromacker Quarry (upper level of Tambach sandstone)",
+          "lat": 50.809723,
+          "lng": 10.618889,
+          "age_mya": {
+            "min": 293.52,
+            "max": 298.9
+          },
+          "interval": "Asselian",
+          "type_locality": false,
+          "src": [
+            "s18"
+          ]
+        }
       }
     ],
     "myths": {
@@ -744,6 +1194,20 @@
         "url": "https://www.app.pan.pl/archive/published/app71/app013382026.pdf",
         "license": "CC BY 4.0",
         "accessed": "2026-11-29"
+      },
+      {
+        "id": "s17",
+        "title": "Paleobiology Database 採集點 28267：Craddock Bonebed, Brush Creek, 38 (Arroyo Formation)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28267",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s18",
+        "title": "Paleobiology Database 採集點 80112：Bromacker Quarry (upper level of Tambach sandstone)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=80112",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -902,7 +1366,23 @@
         "formation": null,
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 24877,
+          "name": "northeast edge, Cancha de Bochas",
+          "lat": -31.10111,
+          "lng": -68.904999,
+          "age_mya": {
+            "min": 227.3,
+            "max": 233.6
+          },
+          "interval": "Tuvalian",
+          "type_locality": true,
+          "src": [
+            "s16",
+            "s15"
+          ]
+        }
       }
     ],
     "myths": {
@@ -1059,6 +1539,20 @@
         "url": "https://paulsereno.uchicago.edu/exhibits_casts/early_dinosaurs/eoraptor",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s15",
+        "title": "Sereno, P. C., Martínez, R. N., & Alcober, O. A. (2012). Osteology of Eoraptor lunensis (Dinosauria, Sauropodomorpha). Journal of Vertebrate Paleontology, 32(sup1), 83–179",
+        "url": "https://doi.org/10.1080/02724634.2013.820113",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s16",
+        "title": "Paleobiology Database 採集點 24877：northeast edge, Cancha de Bochas",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24877",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -1213,7 +1707,22 @@
         "src": [
           "s8",
           "s9"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 22683,
+          "name": "Trossingen - Obere Mühle (lower)",
+          "lat": 48.066669,
+          "lng": 8.65,
+          "age_mya": {
+            "min": 205.7,
+            "max": 227.3
+          },
+          "interval": "Norian",
+          "type_locality": false,
+          "src": [
+            "s14"
+          ]
+        }
       },
       {
         "country": "瑞士",
@@ -1221,7 +1730,22 @@
         "formation": null,
         "src": [
           "s8"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 22680,
+          "name": "\"Gruhalde\" clay quarry, Frick (Bed 65)",
+          "lat": 47.5,
+          "lng": 8.016667,
+          "age_mya": {
+            "min": 205.7,
+            "max": 227.3
+          },
+          "interval": "Norian",
+          "type_locality": false,
+          "src": [
+            "s15"
+          ]
+        }
       },
       {
         "country": "法國",
@@ -1229,7 +1753,22 @@
         "formation": null,
         "src": [
           "s8"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 25836,
+          "name": "Bois de Cassagne, Poligny",
+          "lat": 46.842579,
+          "lng": 5.659798,
+          "age_mya": {
+            "min": 205.7,
+            "max": 227.3
+          },
+          "interval": "Norian",
+          "type_locality": false,
+          "src": [
+            "s16"
+          ]
+        }
       }
     ],
     "myths": {
@@ -1374,6 +1913,27 @@
         "url": "https://www.naturkundemuseum-bw.de/en/research/science-blog/plateosaurus-trossingensis-and-the-dino-mania-in-wuerttemberg",
         "license": "版權所有",
         "accessed": "2026-11-29"
+      },
+      {
+        "id": "s14",
+        "title": "Paleobiology Database 採集點 22683：Trossingen - Obere Mühle (lower)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22683",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s15",
+        "title": "Paleobiology Database 採集點 22680：\"Gruhalde\" clay quarry, Frick (Bed 65)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22680",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s16",
+        "title": "Paleobiology Database 採集點 25836：Bois de Cassagne, Poligny",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=25836",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -1536,7 +2096,22 @@
         "formation": null,
         "src": [
           "s2"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 139854,
+          "name": "Lyme Regis (Higgins/Anning collection)",
+          "lat": 50.716667,
+          "lng": -2.933333,
+          "age_mya": {
+            "min": 192.9,
+            "max": 199.5
+          },
+          "interval": "Early Sinemurian",
+          "type_locality": false,
+          "src": [
+            "s13"
+          ]
+        }
       }
     ],
     "myths": {
@@ -1685,6 +2260,13 @@
         "url": "https://iugs-geoheritage.org/?p=10337",
         "license": "版權所有",
         "accessed": "2026-11-29"
+      },
+      {
+        "id": "s13",
+        "title": "Paleobiology Database 採集點 139854：Lyme Regis (Higgins/Anning collection)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=139854",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -1843,7 +2425,22 @@
         "src": [
           "s6",
           "s1"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 137287,
+          "name": "UCMP V6899, Moenkopi Point, Pumpkin Patch",
+          "lat": 36.066666,
+          "lng": -111.26667,
+          "age_mya": {
+            "min": 184.2,
+            "max": 199.5
+          },
+          "interval": "Sinemurian – Pliensbachian",
+          "type_locality": false,
+          "src": [
+            "s9"
+          ]
+        }
       }
     ],
     "myths": {
@@ -1955,6 +2552,13 @@
         "url": "https://www.nps.gov/zion/learn/nature/kayenta.htm",
         "license": "公有領域",
         "accessed": "2026-11-29"
+      },
+      {
+        "id": "s9",
+        "title": "Paleobiology Database 採集點 137287：UCMP V6899, Moenkopi Point, Pumpkin Patch",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=137287",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -2147,7 +2751,22 @@
         "formation": "莫里遜組",
         "src": [
           "s7"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 28366,
+          "name": "Felch Quarry 1, Garden Park",
+          "lat": 38.539501,
+          "lng": -105.224701,
+          "age_mya": {
+            "min": 145.06,
+            "max": 152.21
+          },
+          "interval": "Late Kimmeridgian – Early Tithonian",
+          "type_locality": false,
+          "src": [
+            "s14"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -2156,7 +2775,22 @@
         "src": [
           "s7",
           "s5"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 46439,
+          "name": "Cleveland-Lloyd Dinosaur Quarry",
+          "lat": 39.32399,
+          "lng": -110.687622,
+          "age_mya": {
+            "min": 143.1,
+            "max": 149.2
+          },
+          "interval": "Tithonian",
+          "type_locality": false,
+          "src": [
+            "s15"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -2164,7 +2798,22 @@
         "formation": "莫里遜組",
         "src": [
           "s7"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 49338,
+          "name": "Stovall's Pit 1, Kenton (OMNH V92)",
+          "lat": 36.898899,
+          "lng": -102.826103,
+          "age_mya": {
+            "min": 143.1,
+            "max": 152.21
+          },
+          "interval": "Late Kimmeridgian – Tithonian",
+          "type_locality": false,
+          "src": [
+            "s16"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -2173,7 +2822,22 @@
         "src": [
           "s8",
           "s2"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 46460,
+          "name": "Howe Quarry",
+          "lat": 44.535557,
+          "lng": -107.779167,
+          "age_mya": {
+            "min": 149.2,
+            "max": 154.8
+          },
+          "interval": "Kimmeridgian",
+          "type_locality": false,
+          "src": [
+            "s17"
+          ]
+        }
       },
       {
         "country": "葡萄牙",
@@ -2181,7 +2845,22 @@
         "formation": "阿爾科巴薩組",
         "src": [
           "s7"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 24563,
+          "name": "Guimarota",
+          "lat": 39.700001,
+          "lng": -8.8,
+          "age_mya": {
+            "min": 149.2,
+            "max": 154.8
+          },
+          "interval": "Kimmeridgian",
+          "type_locality": false,
+          "src": [
+            "s18"
+          ]
+        }
       },
       {
         "country": "葡萄牙",
@@ -2189,7 +2868,22 @@
         "formation": "洛里尼揚組",
         "src": [
           "s7"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 38680,
+          "name": "Andrès (MNHN-UL)",
+          "lat": 39.849998,
+          "lng": -8.617,
+          "age_mya": {
+            "min": 145.06,
+            "max": 152.21
+          },
+          "interval": "Late Kimmeridgian – Early Tithonian",
+          "type_locality": false,
+          "src": [
+            "s19"
+          ]
+        }
       },
       {
         "country": "葡萄牙",
@@ -2392,6 +3086,48 @@
         "url": "https://kids.britannica.com/students/article/Allosaurus/309780",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s14",
+        "title": "Paleobiology Database 採集點 28366：Felch Quarry 1, Garden Park",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28366",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s15",
+        "title": "Paleobiology Database 採集點 46439：Cleveland-Lloyd Dinosaur Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46439",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s16",
+        "title": "Paleobiology Database 採集點 49338：Stovall's Pit 1, Kenton (OMNH V92)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=49338",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s17",
+        "title": "Paleobiology Database 採集點 46460：Howe Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46460",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s18",
+        "title": "Paleobiology Database 採集點 24563：Guimarota",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24563",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s19",
+        "title": "Paleobiology Database 採集點 38680：Andrès (MNHN-UL)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38680",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -2483,7 +3219,10 @@
           "s10"
         ]
       }
-    ]
+    ],
+    "checked_empty": {
+      "fossil_locations.6.site": "PBDB 查無此產地的採集點"
+    }
   },
   {
     "id": "stegosaurus",
@@ -2581,7 +3320,22 @@
         "formation": null,
         "src": [
           "s4"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 62561,
+          "name": "Red Canyon Ranch Quarry",
+          "lat": 44.632221,
+          "lng": -107.814163,
+          "age_mya": {
+            "min": 143.1,
+            "max": 161.5
+          },
+          "interval": "Late Jurassic",
+          "type_locality": false,
+          "src": [
+            "s19"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -2590,7 +3344,23 @@
         "src": [
           "s2",
           "s7"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 28366,
+          "name": "Felch Quarry 1, Garden Park",
+          "lat": 38.539501,
+          "lng": -105.224701,
+          "age_mya": {
+            "min": 145.06,
+            "max": 152.21
+          },
+          "interval": "Late Kimmeridgian – Early Tithonian",
+          "type_locality": true,
+          "src": [
+            "s20",
+            "s18"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -2598,7 +3368,22 @@
         "formation": null,
         "src": [
           "s2"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 46439,
+          "name": "Cleveland-Lloyd Dinosaur Quarry",
+          "lat": 39.32399,
+          "lng": -110.687622,
+          "age_mya": {
+            "min": 143.1,
+            "max": 149.2
+          },
+          "interval": "Tithonian",
+          "type_locality": false,
+          "src": [
+            "s21"
+          ]
+        }
       },
       {
         "country": "葡萄牙",
@@ -2607,7 +3392,22 @@
         "src": [
           "s11",
           "s12"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 73610,
+          "name": "Casal Novo, Batalha",
+          "lat": 39.662338,
+          "lng": -8.812128,
+          "age_mya": {
+            "min": 149.2,
+            "max": 154.8
+          },
+          "interval": "Kimmeridgian",
+          "type_locality": false,
+          "src": [
+            "s22"
+          ]
+        }
       }
     ],
     "myths": {
@@ -2633,9 +3433,10 @@
     },
     "fun_facts": [
       {
-        "text": "劍龍的腦只有李子大小",
+        "text": "劍龍的腦只有核桃到李子大小",
         "src": [
-          "s1"
+          "s1",
+          "s17"
         ]
       },
       {
@@ -2821,6 +3622,48 @@
         "url": "https://www.nhm.ac.uk/about-us/news/2014/november/rare-stegosaurus-skeleton-to-be-unveiled-museum.html",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s17",
+        "title": "American Museum of Natural History, OLogy: Stegosaurus stenops",
+        "url": "https://www.amnh.org/explore/ology/ology-cards/017-stegosaurus-stenops",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s18",
+        "title": "Galton, P. M. (2020). Dermal armor of plated ornithischian dinosaur Stegosaurus from Morrison Formation (Upper Jurassic) of Colorado and Wyoming. Revue de Paléobiologie, 39(2), 311–370",
+        "url": "https://zenodo.org/records/4460690/files/311-370_Galton.pdf",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s19",
+        "title": "Paleobiology Database 採集點 62561：Red Canyon Ranch Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=62561",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s20",
+        "title": "Paleobiology Database 採集點 28366：Felch Quarry 1, Garden Park",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28366",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s21",
+        "title": "Paleobiology Database 採集點 46439：Cleveland-Lloyd Dinosaur Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46439",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s22",
+        "title": "Paleobiology Database 採集點 73610：Casal Novo, Batalha",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=73610",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -3024,7 +3867,23 @@
         "src": [
           "s2",
           "s3"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 56683,
+          "name": "Riggs Quarry 13, Fruita (FMNH)",
+          "lat": 39.068802,
+          "lng": -108.650299,
+          "age_mya": {
+            "min": 143.1,
+            "max": 154.8
+          },
+          "interval": "Kimmeridgian – Tithonian",
+          "type_locality": true,
+          "src": [
+            "s18",
+            "s2"
+          ]
+        }
       }
     ],
     "myths": {
@@ -3266,6 +4125,13 @@
         "url": "https://svpow.com/2015/05/23/the-felch-quarry-brachiosaur-skull/",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s18",
+        "title": "Paleobiology Database 採集點 56683：Riggs Quarry 13, Fruita (FMNH)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=56683",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -3518,7 +4384,22 @@
         "src": [
           "s1",
           "s2"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 53036,
+          "name": "Langenaltheim quarry",
+          "lat": 48.893055,
+          "lng": 10.961667,
+          "age_mya": {
+            "min": 145.06,
+            "max": 149.2
+          },
+          "interval": "Early Tithonian",
+          "type_locality": false,
+          "src": [
+            "s15"
+          ]
+        }
       },
       {
         "country": "德國",
@@ -3526,7 +4407,22 @@
         "formation": null,
         "src": [
           "s9"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 53034,
+          "name": "Blumenberg quarry, Eichstätt",
+          "lat": 48.993889,
+          "lng": 11.203056,
+          "age_mya": {
+            "min": 145.06,
+            "max": 149.2
+          },
+          "interval": "Early Tithonian",
+          "type_locality": false,
+          "src": [
+            "s16"
+          ]
+        }
       },
       {
         "country": "德國",
@@ -3642,7 +4538,8 @@
     "checked_empty": {
       "size.hip_height_m": "查無可靠來源",
       "size.other_measurements": "翼展查無可靠來源",
-      "size.height_m": "查無可靠來源"
+      "size.height_m": "查無可靠來源",
+      "fossil_locations.2.site": "PBDB 查無此產地的採集點"
     },
     "sources": [
       {
@@ -3742,6 +4639,20 @@
         "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/solnhofen.html",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s15",
+        "title": "Paleobiology Database 採集點 53036：Langenaltheim quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=53036",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s16",
+        "title": "Paleobiology Database 採集點 53034：Blumenberg quarry, Eichstätt",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=53034",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -3937,7 +4848,23 @@
         "formation": "義縣組",
         "src": [
           "s4"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 50469,
+          "name": "Sihetun, Yixian bed 6 (28)",
+          "lat": 41.601398,
+          "lng": 120.8722,
+          "age_mya": {
+            "min": 119.57,
+            "max": 125.77
+          },
+          "interval": "Late Barremian – Early Aptian",
+          "type_locality": true,
+          "src": [
+            "s13",
+            "s12"
+          ]
+        }
       },
       {
         "country": "中國",
@@ -3945,7 +4872,22 @@
         "formation": "義縣組",
         "src": [
           "s7"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 278643,
+          "name": "Dawangzhangzi",
+          "lat": 41.160557,
+          "lng": 119.285553,
+          "age_mya": {
+            "min": 121.4,
+            "max": 125.77
+          },
+          "interval": "Barremian",
+          "type_locality": false,
+          "src": [
+            "s14"
+          ]
+        }
       }
     ],
     "myths": {
@@ -4111,6 +5053,27 @@
         "url": "https://www.sciencedaily.com/releases/2011/03/110311173104.htm",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s12",
+        "title": "Ji, Q. & Ji, S. (1996). On the discovery of the earliest fossil bird in China (Sinosauropteryx gen. nov.) and the origin of birds. Chinese Geology, 233, 30–33（Smithsonian 英譯本）",
+        "url": "https://www.naturalhistory.si.edu/sites/default/files/media/translated_publications/Ji%26amp%3BJi_96.pdf",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s13",
+        "title": "Paleobiology Database 採集點 50469：Sihetun, Yixian bed 6 (28)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=50469",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s14",
+        "title": "Paleobiology Database 採集點 278643：Dawangzhangzi",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=278643",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -4304,7 +5267,22 @@
         "formation": null,
         "src": [
           "s4"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 25127,
+          "name": "Gebel el Dist (7p)",
+          "lat": 28.43112,
+          "lng": 28.914782,
+          "age_mya": {
+            "min": 93.9,
+            "max": 100.5
+          },
+          "interval": "Early Cenomanian",
+          "type_locality": false,
+          "src": [
+            "s12"
+          ]
+        }
       },
       {
         "country": "摩洛哥",
@@ -4312,7 +5290,22 @@
         "formation": "Kem Kem 層",
         "src": [
           "s2"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 205828,
+          "name": "Zrigat",
+          "lat": 31.616667,
+          "lng": -4.266667,
+          "age_mya": {
+            "min": 93.9,
+            "max": 106.3
+          },
+          "interval": "Late Albian – Early Cenomanian",
+          "type_locality": false,
+          "src": [
+            "s13"
+          ]
+        }
       },
       {
         "country": "尼日",
@@ -4320,7 +5313,22 @@
         "formation": null,
         "src": [
           "s7"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 278624,
+          "name": "Sirig Taghat",
+          "lat": 16.97349,
+          "lng": 8.06629,
+          "age_mya": {
+            "min": 93.9,
+            "max": 100.5
+          },
+          "interval": "Early Cenomanian",
+          "type_locality": false,
+          "src": [
+            "s14"
+          ]
+        }
       }
     ],
     "myths": {
@@ -4479,6 +5487,27 @@
         "url": "https://museum.wa.gov.au/explore/dinosaur-discovery/spinosaurus",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s12",
+        "title": "Paleobiology Database 採集點 25127：Gebel el Dist (7p)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=25127",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s13",
+        "title": "Paleobiology Database 採集點 205828：Zrigat",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=205828",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s14",
+        "title": "Paleobiology Database 採集點 278624：Sirig Taghat",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=278624",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -4668,7 +5697,22 @@
         "src": [
           "s5",
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 93217,
+          "name": "north side, Smoky Hill River, 5 mi W Russell Springs",
+          "lat": 38.913891,
+          "lng": -101.273613,
+          "age_mya": {
+            "min": 83.6,
+            "max": 85.7
+          },
+          "interval": "Santonian",
+          "type_locality": false,
+          "src": [
+            "s12"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -4676,7 +5720,22 @@
         "formation": "Pierre 頁岩",
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 94635,
+          "name": "Brown Ranch, SDSM V614",
+          "lat": 43.883331,
+          "lng": -102.25,
+          "age_mya": {
+            "min": 72.2,
+            "max": 83.6
+          },
+          "interval": "Early Campanian",
+          "type_locality": false,
+          "src": [
+            "s13"
+          ]
+        }
       }
     ],
     "myths": {
@@ -4853,6 +5912,20 @@
         "url": "https://www.sciencenews.org/article/ancient-reptile-pterosaur-fossils-fur-primitive-feathers",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s12",
+        "title": "Paleobiology Database 採集點 93217：north side, Smoky Hill River, 5 mi W Russell Springs",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=93217",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s13",
+        "title": "Paleobiology Database 採集點 94635：Brown Ranch, SDSM V614",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=94635",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -5052,7 +6125,23 @@
         "src": [
           "s3",
           "s5"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 46152,
+          "name": "Shabarakh Usu (AMNH loc. 12049)",
+          "lat": 44.0,
+          "lng": 104.0,
+          "age_mya": {
+            "min": 72.2,
+            "max": 83.6
+          },
+          "interval": "Late Campanian",
+          "type_locality": true,
+          "src": [
+            "s16",
+            "s15"
+          ]
+        }
       },
       {
         "country": "中國",
@@ -5060,7 +6149,22 @@
         "formation": null,
         "src": [
           "s3"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 83719,
+          "name": "SBDE Quarry 99BM-III",
+          "lat": 41.788055,
+          "lng": 106.723892,
+          "age_mya": {
+            "min": 72.2,
+            "max": 83.6
+          },
+          "interval": "Campanian",
+          "type_locality": false,
+          "src": [
+            "s17"
+          ]
+        }
       }
     ],
     "myths": {
@@ -5257,6 +6361,27 @@
         "url": "https://www.sciencefocus.com/nature/the-scary-truth-about-velociraptors/",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s15",
+        "title": "Osborn, H. F. (1924). Three new Theropoda, Protoceratops zone, central Mongolia. American Museum Novitates, 144",
+        "url": "https://core.ac.uk/download/18225666.pdf",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s16",
+        "title": "Paleobiology Database 採集點 46152：Shabarakh Usu (AMNH loc. 12049)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46152",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s17",
+        "title": "Paleobiology Database 採集點 83719：SBDE Quarry 99BM-III",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=83719",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -5492,7 +6617,22 @@
         "src": [
           "s5",
           "s4"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 138726,
+          "name": "ENCI-Maastricht B.V. quarry (Nekum)",
+          "lat": 50.816666,
+          "lng": 5.683333,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s14"
+          ]
+        }
       },
       {
         "country": "比利時",
@@ -5500,7 +6640,22 @@
         "formation": null,
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 82892,
+          "name": "Craie de Ciply, Mons Basin",
+          "lat": 50.416668,
+          "lng": 3.933333,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Early Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s15"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -5509,7 +6664,22 @@
         "src": [
           "s7",
           "s9"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 207338,
+          "name": "ASu-14",
+          "lat": 32.666943,
+          "lng": -88.105553,
+          "age_mya": {
+            "min": 72.2,
+            "max": 83.6
+          },
+          "interval": "Late Campanian",
+          "type_locality": false,
+          "src": [
+            "s16"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -5517,7 +6687,22 @@
         "formation": null,
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 26818,
+          "name": "Inversand Company pit / Edelman Fossil Park, Sewell (Navesink)",
+          "lat": 39.763,
+          "lng": -75.127998,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Early Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s17"
+          ]
+        }
       },
       {
         "country": "義大利",
@@ -5525,7 +6710,22 @@
         "formation": "Argille Varicolori 組",
         "src": [
           "s8"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 155565,
+          "name": "Monte Ceti Quarry",
+          "lat": 43.969166,
+          "lng": 12.35,
+          "age_mya": {
+            "min": 72.2,
+            "max": 83.6
+          },
+          "interval": "Late Campanian",
+          "type_locality": false,
+          "src": [
+            "s18"
+          ]
+        }
       },
       {
         "country": "摩洛哥",
@@ -5533,7 +6733,22 @@
         "formation": null,
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 123268,
+          "name": "Oulad Abdoun Basin (Couche III, general)",
+          "lat": 32.883331,
+          "lng": -6.633333,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s19"
+          ]
+        }
       },
       {
         "country": "南極洲",
@@ -5541,7 +6756,22 @@
         "formation": null,
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 215568,
+          "name": "Mosasaurs of the Lopez de Bertodano Formation",
+          "lat": -64.281387,
+          "lng": -56.80611,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s20"
+          ]
+        }
       }
     ],
     "myths": {
@@ -5719,6 +6949,55 @@
         "url": "https://www.southampton.ac.uk/oes/news/2014/1/fossil_pigments_reveal_the_colours_of_ancient_sea_monsters.page",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s14",
+        "title": "Paleobiology Database 採集點 138726：ENCI-Maastricht B.V. quarry (Nekum)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=138726",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s15",
+        "title": "Paleobiology Database 採集點 82892：Craie de Ciply, Mons Basin",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=82892",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s16",
+        "title": "Paleobiology Database 採集點 207338：ASu-14",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=207338",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s17",
+        "title": "Paleobiology Database 採集點 26818：Inversand Company pit / Edelman Fossil Park, Sewell (Navesink)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=26818",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s18",
+        "title": "Paleobiology Database 採集點 155565：Monte Ceti Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=155565",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s19",
+        "title": "Paleobiology Database 採集點 123268：Oulad Abdoun Basin (Couche III, general)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=123268",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s20",
+        "title": "Paleobiology Database 採集點 215568：Mosasaurs of the Lopez de Bertodano Formation",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=215568",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -5897,7 +7176,22 @@
         "src": [
           "s1",
           "s7"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 48845,
+          "name": "Jennifer's Domehead, UCMP V-83049",
+          "lat": 47.533298,
+          "lng": -106.916702,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s10"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -5906,7 +7200,22 @@
         "src": [
           "s1",
           "s2"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 58813,
+          "name": "Dracorex type site",
+          "lat": 45.096218,
+          "lng": -102.090607,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s11"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -5915,7 +7224,22 @@
         "src": [
           "s1",
           "s8"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 64644,
+          "name": "Seven Mile Creek (USNM)",
+          "lat": 43.441799,
+          "lng": -104.411598,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s12"
+          ]
+        }
       },
       {
         "country": "加拿大",
@@ -5924,7 +7248,22 @@
         "src": [
           "s1",
           "s8"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 168404,
+          "name": "Theropod Knob",
+          "lat": 51.953251,
+          "lng": -112.935257,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s13"
+          ]
+        }
       }
     ],
     "myths": {
@@ -6078,6 +7417,34 @@
         "url": "https://www.dmr.nd.gov/ndfossil/Poster/hellcreek/pdf/Hell_Creek.pdf",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s10",
+        "title": "Paleobiology Database 採集點 48845：Jennifer's Domehead, UCMP V-83049",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48845",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s11",
+        "title": "Paleobiology Database 採集點 58813：Dracorex type site",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=58813",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s12",
+        "title": "Paleobiology Database 採集點 64644：Seven Mile Creek (USNM)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=64644",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s13",
+        "title": "Paleobiology Database 採集點 168404：Theropod Knob",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=168404",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -6249,7 +7616,22 @@
         "src": [
           "s6",
           "s9"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 38544,
+          "name": "LACM 7245, Engdahl Ranch",
+          "lat": 47.536201,
+          "lng": -107.083,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s13"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -6258,7 +7640,22 @@
         "src": [
           "s7",
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 24851,
+          "name": "Pretty Butte, Cannonball Creek",
+          "lat": 46.466389,
+          "lng": -104.021111,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s14"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -6266,7 +7663,22 @@
         "formation": "地獄溪組",
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 224486,
+          "name": "Triceratops Quarry, Licking Ranch",
+          "lat": 45.002998,
+          "lng": -103.144997,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s15"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -6275,7 +7687,22 @@
         "src": [
           "s6",
           "s8"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 52684,
+          "name": "Lance Creek, southwest of Warren",
+          "lat": 43.219185,
+          "lng": -104.547592,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s16"
+          ]
+        }
       },
       {
         "country": "加拿大",
@@ -6283,7 +7710,22 @@
         "formation": null,
         "src": [
           "s2"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 47127,
+          "name": "T. albertensis type, Knudsen's Coulee (NMC)",
+          "lat": 51.891899,
+          "lng": -113.005402,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s17"
+          ]
+        }
       }
     ],
     "myths": {
@@ -6326,6 +7768,14 @@
         "text": "牛角龍曾被認為是成年的三角龍；2012 年的研究發現兩者都有未成年和成年的個體，應該是不同的恐龍",
         "src": [
           "s4"
+        ]
+      },
+      {
+        "text": "「決鬥恐龍」化石在 2006 年於美國蒙大拿州出土：一隻三角龍和一隻矮暴龍的骨架纏在一起，兩隻都有嚴重的傷，研究者認為可能是一次掠食者和獵物的交手",
+        "src": [
+          "s10",
+          "s11",
+          "s12"
         ]
       }
     ],
@@ -6434,6 +7884,62 @@
         "url": "https://museumsvictoria.com.au/melbournemuseum/whats-on/triceratops-fate-of-the-dinosaurs/all-about-horridus/",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s10",
+        "title": "Scientific American (2025). 'Dueling Dinosaurs' fossil solves the mystery of a 'mini T. rex'（報導 Zanno, L. E. & Napoli, J. G. (2025). Nature, doi:10.1038/s41586-025-09801-6）",
+        "url": "https://www.scientificamerican.com/article/nanotyrannus-isnt-a-juvenile-t-rex-its-a-separate-dinosaur/",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s11",
+        "title": "North Carolina State University News (2025). Nanotyrannus confirmed: Dueling Dinosaurs fossil rewrites the story of T. rex",
+        "url": "https://news.ncsu.edu/?p=1530950",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s12",
+        "title": "Office of the Governor of North Carolina (2025). Governor Josh Stein, North Carolina Museum of Natural Sciences, and NC State University announce groundbreaking dinosaur discovery",
+        "url": "https://governor.nc.gov/news/press-releases/2025/10/30/governor-josh-stein-north-carolina-museum-natural-sciences-and-nc-state-university-announce",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s13",
+        "title": "Paleobiology Database 採集點 38544：LACM 7245, Engdahl Ranch",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38544",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s14",
+        "title": "Paleobiology Database 採集點 24851：Pretty Butte, Cannonball Creek",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24851",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s15",
+        "title": "Paleobiology Database 採集點 224486：Triceratops Quarry, Licking Ranch",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=224486",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s16",
+        "title": "Paleobiology Database 採集點 52684：Lance Creek, southwest of Warren",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=52684",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s17",
+        "title": "Paleobiology Database 採集點 47127：T. albertensis type, Knudsen's Coulee (NMC)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=47127",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -6609,7 +8115,22 @@
         "formation": "地獄溪組",
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 48848,
+          "name": "Big Dry Quarry",
+          "lat": 47.96389,
+          "lng": -106.455559,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s15"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -6618,7 +8139,22 @@
         "src": [
           "s4",
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 157189,
+          "name": "\"Sue\" site (PROXY)",
+          "lat": 45.053665,
+          "lng": -101.96788,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s16"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -6627,7 +8163,22 @@
         "src": [
           "s7",
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 14610,
+          "name": "PTRM V92067",
+          "lat": 46.099998,
+          "lng": -103.300003,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Lancian",
+          "type_locality": false,
+          "src": [
+            "s17"
+          ]
+        }
       },
       {
         "country": "美國",
@@ -6635,7 +8186,22 @@
         "formation": null,
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 45878,
+          "name": "Seven Mile Creek (AMNH)",
+          "lat": 43.441799,
+          "lng": -104.411598,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s18"
+          ]
+        }
       },
       {
         "country": "加拿大",
@@ -6643,7 +8209,22 @@
         "formation": null,
         "src": [
           "s5"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 54105,
+          "name": "Eastend \"Scotty\" site, RSM loc. 72F07-0022",
+          "lat": 49.516666,
+          "lng": -108.816666,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s19"
+          ]
+        }
       }
     ],
     "myths": {
@@ -6720,6 +8301,20 @@
         "text": "學名的意思是「暴君蜥蜴」",
         "src": [
           "s1"
+        ]
+      },
+      {
+        "text": "暴龍可能不會像電影裡那樣張大嘴吼叫，而是像鴕鳥、鱷魚一樣閉著嘴，從喉嚨發出低沉的聲音",
+        "src": [
+          "s11",
+          "s12"
+        ]
+      },
+      {
+        "text": "2026 年科學家分析暴龍牙齒琺瑯質的同位素，測出暴龍的體溫約 36°C，和人類差不多；現代的冷血爬行動物約 28–30°C",
+        "src": [
+          "s13",
+          "s14"
         ]
       }
     ],
@@ -6834,6 +8429,69 @@
         "url": "https://www.sciencedaily.com/releases/2023/03/230330172120.htm",
         "license": "版權所有",
         "accessed": "2026-12-01"
+      },
+      {
+        "id": "s11",
+        "title": "University of Texas at Austin (2016). Bird research suggests calling dinosaurs may have been tight-lipped（報導 Riede, T., et al. (2016). Evolution）",
+        "url": "https://www.jsg.utexas.edu/news/2016/07/bird-research-suggests-calling-dinosaurs-may-have-been-tight-lipped/",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s12",
+        "title": "Carnegie Museum of Natural History: What did dinosaurs sound like? A brief foray into paleoacoustics in science and film",
+        "url": "https://carnegiemnh.org/what-did-dinosaurs-sound-like-paleoacoustics",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s13",
+        "title": "UCLA Newsroom (2026). Scientists finally know the body temperature of the Tyrannosaurus rex（報導 Science Advances 研究，doi:10.1126/sciadv.aeb7653）",
+        "url": "https://newsroom.ucla.edu/releases/scientists-finally-know-the-body-temperature-of-the-tyrannosaurus-rex",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s14",
+        "title": "PBS NewsHour / Associated Press (2026). T. rex had a body temperature similar to our own, study finds",
+        "url": "https://pbs.org/newshour/science/t-rex-had-a-body-temperature-similar-to-our-own-study-finds",
+        "license": "版權所有",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s15",
+        "title": "Paleobiology Database 採集點 48848：Big Dry Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48848",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s16",
+        "title": "Paleobiology Database 採集點 157189：\"Sue\" site (PROXY)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=157189",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s17",
+        "title": "Paleobiology Database 採集點 14610：PTRM V92067",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=14610",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s18",
+        "title": "Paleobiology Database 採集點 45878：Seven Mile Creek (AMNH)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=45878",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s19",
+        "title": "Paleobiology Database 採集點 54105：Eastend \"Scotty\" site, RSM loc. 72F07-0022",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=54105",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -6997,7 +8655,22 @@
         "formation": null,
         "src": [
           "s6"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 147873,
+          "name": "Foreshore between Whitby and Saltwick Nab, bed 55",
+          "lat": 54.488998,
+          "lng": -0.6,
+          "age_mya": {
+            "min": 174.7,
+            "max": 182.9
+          },
+          "interval": "Bifrons",
+          "type_locality": false,
+          "src": [
+            "s9"
+          ]
+        }
       },
       {
         "country": "德國",
@@ -7005,7 +8678,22 @@
         "formation": null,
         "src": [
           "s5"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 165369,
+          "name": "Lüdinghausen-Seppenrade",
+          "lat": 51.772999,
+          "lng": 7.384,
+          "age_mya": {
+            "min": 72.2,
+            "max": 83.6
+          },
+          "interval": "Early Campanian",
+          "type_locality": false,
+          "src": [
+            "s10"
+          ]
+        }
       },
       {
         "country": "摩洛哥",
@@ -7013,7 +8701,22 @@
         "formation": null,
         "src": [
           "s3"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 38776,
+          "name": "Eifelian 'red cliff' at Hamar Laghdad, N. Tafilalt",
+          "lat": 31.376944,
+          "lng": -4.057778,
+          "age_mya": {
+            "min": 387.95,
+            "max": 393.47
+          },
+          "interval": "Eifelian",
+          "type_locality": false,
+          "src": [
+            "s11"
+          ]
+        }
       },
       {
         "country": "馬達加斯加",
@@ -7021,7 +8724,22 @@
         "formation": null,
         "src": [
           "s8"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 86497,
+          "name": "Ambarimaninga",
+          "lat": -16.5,
+          "lng": 46.0,
+          "age_mya": {
+            "min": 100.5,
+            "max": 113.2
+          },
+          "interval": "Albian",
+          "type_locality": false,
+          "src": [
+            "s12"
+          ]
+        }
       }
     ],
     "myths": {
@@ -7177,6 +8895,34 @@
         "url": "https://www.natureasia.com/en/info/press-releases/detail/9136",
         "license": "版權所有",
         "accessed": "2026-12-04"
+      },
+      {
+        "id": "s9",
+        "title": "Paleobiology Database 採集點 147873：Foreshore between Whitby and Saltwick Nab, bed 55",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=147873",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s10",
+        "title": "Paleobiology Database 採集點 165369：Lüdinghausen-Seppenrade",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=165369",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s11",
+        "title": "Paleobiology Database 採集點 38776：Eifelian 'red cliff' at Hamar Laghdad, N. Tafilalt",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38776",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
+      },
+      {
+        "id": "s12",
+        "title": "Paleobiology Database 採集點 86497：Ambarimaninga",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86497",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -7318,7 +9064,22 @@
         "formation": null,
         "src": [
           "s1"
-        ]
+        ],
+        "site": {
+          "pbdb_collection": 233507,
+          "name": "Sandwich Bluff, Cape Lamb (SBM 8)",
+          "lat": -63.858891,
+          "lng": -57.570278,
+          "age_mya": {
+            "min": 66.0,
+            "max": 72.2
+          },
+          "interval": "Late Maastrichtian",
+          "type_locality": false,
+          "src": [
+            "s17"
+          ]
+        }
       }
     ],
     "myths": {
@@ -7518,6 +9279,13 @@
         "url": "https://ohioline.osu.edu/factsheet/vme-20",
         "license": "版權所有",
         "accessed": "2026-12-04"
+      },
+      {
+        "id": "s17",
+        "title": "Paleobiology Database 採集點 233507：Sandwich Bluff, Cape Lamb (SBM 8)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=233507",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-12"
       }
     ],
     "appearance": [
@@ -9653,6 +11421,2048 @@
         "url": "https://www.epa.gov/node/10903",
         "license": "公有領域",
         "accessed": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "anomalocaris",
+    "name_zh": "奇蝦",
+    "name_zh_alt": [],
+    "name_sci": "Anomalocaris",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Anomalocaris",
+      "family": "奇蝦科 Anomalocarididae",
+      "lineage": [
+        "放射齒類"
+      ],
+      "group": "放射齒類"
+    },
+    "is_dinosaur": false,
+    "not_dinosaur_note": "奇蝦不是恐龍，是寒武紀的海洋掠食者，屬於和節肢動物有親緣關係的放射齒類",
+    "period": {
+      "start": {
+        "period": "寒武紀",
+        "stage": "第二世"
+      },
+      "end": {
+        "period": "寒武紀",
+        "stage": "苗嶺世"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 521.0,
+      "start_approx": true,
+      "end_mya": 497.0,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ],
+      "basis": "寒武紀第三階至古丈階（ICS 第三階起點 521.0、古丈階迄點 497.0 百萬年前）"
+    },
+    "size": {
+      "length_m": {
+        "min": 0.342,
+        "max": 0.378,
+        "src": [
+          "s1"
+        ]
+      },
+      "hip_height_m": null,
+      "height_m": null,
+      "weight_kg": null,
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [
+        "肉食"
+      ],
+      "detail": "過去認為以硬殼的三葉蟲為食，現在受到懷疑；較新的研究認為主要捕食軟體的游泳動物",
+      "src": [
+        "s1"
+      ]
+    },
+    "habitat": {
+      "types": [
+        "海生"
+      ],
+      "detail": null,
+      "src": [
+        "s1"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "加拿大",
+        "region": "英屬哥倫比亞省",
+        "formation": "伯吉斯頁岩",
+        "src": [
+          "s1"
+        ],
+        "site": {
+          "pbdb_collection": 121962,
+          "name": "Walcott Quarry, Fossil Ridge, Greater Phyllopod Bed",
+          "lat": 51.433334,
+          "lng": -116.466667,
+          "age_mya": {
+            "min": 505.3,
+            "max": 509.7
+          },
+          "interval": "Delamaran",
+          "type_locality": false,
+          "src": [
+            "s2"
+          ]
+        }
+      },
+      {
+        "country": "澳洲",
+        "region": "袋鼠島",
+        "formation": "鴯鶓灣頁岩",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "country": "中國",
+        "region": "雲南",
+        "formation": "澄江生物群",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "奇蝦的一隻眼睛有超過 24,000 個小眼，視力可能是三葉蟲的 30 倍",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "最早發現的奇蝦化石只是牠的前肢，被誤認成一種像蝦的動物的身體",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "前肢",
+        "text": "頭部前方有一對分節的前肢，用來抓住獵物",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "口器",
+        "text": "口部是圓盤狀的口錐",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "游泳",
+        "text": "身體兩側有成排的游泳葉片，尾部有大型尾扇",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": {
+      "relation": "前輩",
+      "text": "奇蝦生活在寒武紀，遠早於恐龍出現",
+      "src": [
+        "s1"
+      ]
+    },
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.hip_height_m": "不適用（海生）",
+      "size.height_m": "不適用（海生）",
+      "size.weight_kg": "查無可靠來源"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Anomalocaris（引用 Wu et al. 2021；Lerosey-Aubril & Pates 2018；Paterson et al. 2011；Daley & Edgecombe 2014）",
+        "url": "https://en.wikipedia.org/wiki/Anomalocaris",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "Paleobiology Database 採集點 121962：Walcott Quarry, Fossil Ridge, Greater Phyllopod Bed",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=121962",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "hallucigenia",
+    "name_zh": "怪誕蟲",
+    "name_zh_alt": [],
+    "name_sci": "Hallucigenia",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Hallucigenia",
+      "family": "怪誕蟲科 Hallucigeniidae",
+      "lineage": [
+        "葉足動物"
+      ],
+      "group": "葉足動物"
+    },
+    "is_dinosaur": false,
+    "not_dinosaur_note": "怪誕蟲不是恐龍，是寒武紀海底的葉足動物，和現代的天鵝絨蟲有親緣關係",
+    "period": {
+      "start": {
+        "period": "寒武紀",
+        "stage": "第二世"
+      },
+      "end": {
+        "period": "寒武紀",
+        "stage": "第二世"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 518,
+      "start_approx": true,
+      "end_mya": 508,
+      "end_approx": true,
+      "src": [
+        "s2"
+      ],
+      "basis": "化石出自澄江（約 5.18 億年前）與伯吉斯頁岩（約 5.08 億年前），採用 ScienceNews 對兩地的年代"
+    },
+    "size": {
+      "length_m": {
+        "min": 0.005,
+        "max": 0.055,
+        "src": [
+          "s1"
+        ]
+      },
+      "hip_height_m": null,
+      "height_m": null,
+      "weight_kg": null,
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [],
+      "detail": null
+    },
+    "habitat": {
+      "types": [
+        "海生"
+      ],
+      "detail": null,
+      "src": [
+        "s3"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "加拿大",
+        "region": "英屬哥倫比亞省",
+        "formation": "伯吉斯頁岩",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "country": "中國",
+        "region": "雲南",
+        "formation": "澄江生物群",
+        "src": [
+          "s1"
+        ],
+        "site": {
+          "pbdb_collection": 86929,
+          "name": "Shankou, Anning [Maotianshan Shale Mbr, Yuanshan Fm]",
+          "lat": 24.84,
+          "lng": 102.410278,
+          "age_mya": {
+            "min": 516.0,
+            "max": 521.0
+          },
+          "interval": "Atdabanian",
+          "type_locality": false,
+          "src": [
+            "s4"
+          ]
+        }
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "第一次被復原時，怪誕蟲被畫成上下顛倒、前後相反，名字就是因為牠的樣子太奇怪",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "腳",
+        "text": "最多有十對腳，後方七到八對的末端有爪",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "背刺",
+        "text": "背上有七對堅硬的圓錐形尖刺",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "爪的構造",
+        "text": "爪是一層套一層的圓錐，這種構造只和現代的天鵝絨蟲相同",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": {
+      "relation": "前輩",
+      "text": "怪誕蟲生活在寒武紀，遠早於恐龍出現",
+      "src": [
+        "s2"
+      ]
+    },
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.hip_height_m": "不適用（海生）",
+      "size.height_m": "不適用（海生）",
+      "size.weight_kg": "查無可靠來源",
+      "diet.types": "查無可靠來源"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Hallucigenia（引用 Conway Morris 1977；Smith & Caron 2015；Smith & Ortega-Hernández 2014；Steiner et al. 2012）",
+        "url": "https://en.wikipedia.org/wiki/Hallucigenia",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "ScienceNews: See beautiful fossils from top Cambrian sites around the world",
+        "url": "https://www.sciencenews.org/article/iconic-fossils-some-worlds-top-cambrian-sites",
+        "license": "版權所有",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s3",
+        "title": "Royal Ontario Museum: New Research from the Burgess Shale: Thorny worms that swarmed in the Cambrian seas",
+        "url": "https://www.rom.on.ca/blogs/new-research-burgess-shale-thorny-worms-swarmed-cambrian-seas",
+        "license": "版權所有",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s4",
+        "title": "Paleobiology Database 採集點 86929：Shankou, Anning [Maotianshan Shale Mbr, Yuanshan Fm]",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86929",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "haikouichthys",
+    "name_zh": "海口魚",
+    "name_zh_alt": [],
+    "name_sci": "Haikouichthys",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Haikouichthys",
+      "family": "昆明魚科 Myllokunmingiidae",
+      "lineage": [
+        "脊索動物",
+        "有頭類"
+      ],
+      "group": "早期脊索動物"
+    },
+    "is_dinosaur": false,
+    "not_dinosaur_note": "海口魚不是恐龍，是已知最早的魚類之一",
+    "period": {
+      "start": {
+        "period": "寒武紀",
+        "stage": "第二世"
+      },
+      "end": {
+        "period": "寒武紀",
+        "stage": "第二世"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 518,
+      "start_approx": true,
+      "end_mya": 518,
+      "end_approx": true,
+      "src": [
+        "s1",
+        "s2"
+      ]
+    },
+    "size": {
+      "length_m": {
+        "min": 0.025,
+        "max": 0.025,
+        "src": [
+          "s1"
+        ]
+      },
+      "hip_height_m": null,
+      "height_m": null,
+      "weight_kg": null,
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [
+        "濾食"
+      ],
+      "detail": "可能從水中過濾小顆粒食物",
+      "src": [
+        "s1"
+      ]
+    },
+    "habitat": {
+      "types": [
+        "海生"
+      ],
+      "detail": "明亮的淺海",
+      "src": [
+        "s1"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "中國",
+        "region": "雲南昆明海口",
+        "formation": "筇竹寺組玉案山段（澄江生物群）",
+        "src": [
+          "s1"
+        ],
+        "site": {
+          "pbdb_collection": 68083,
+          "name": "Haikou [Yuanshan Fm (formerly Qiongzhusi)]",
+          "lat": 24.806944,
+          "lng": 102.584999,
+          "age_mya": {
+            "min": 516.0,
+            "max": 521.0
+          },
+          "interval": "Atdabanian",
+          "type_locality": false,
+          "src": [
+            "s3"
+          ]
+        }
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "海口魚和牠的近親有四隻能成像的相機型眼睛",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "鰓",
+        "text": "至少有六對、可能多達九對帶細絲的鰓",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "脊索",
+        "text": "有脊索，上面有分開的脊椎構造",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "鰭",
+        "text": "背鰭和尾鰭相連",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": {
+      "relation": "前輩",
+      "text": "海口魚生活在寒武紀，遠早於恐龍出現",
+      "src": [
+        "s1"
+      ]
+    },
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.hip_height_m": "不適用（海生）",
+      "size.height_m": "不適用（海生）",
+      "size.weight_kg": "查無可靠來源"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Haikouichthys（引用 Shu et al. 1999、2003, Nature；Zhang & Hou 2004；Lei et al. 2026, Nature）",
+        "url": "https://en.wikipedia.org/wiki/Haikouichthys",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "Natural History Museum: Prehistoric fish timeline",
+        "url": "https://www.nhm.ac.uk/discover/prehistoric-fish-timeline.html",
+        "license": "版權所有",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s3",
+        "title": "Paleobiology Database 採集點 68083：Haikou [Yuanshan Fm (formerly Qiongzhusi)]",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=68083",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "mesosaurus",
+    "name_zh": "中龍",
+    "name_zh_alt": [],
+    "name_sci": "Mesosaurus",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Mesosaurus",
+      "family": "中龍科 Mesosauridae",
+      "lineage": [
+        "爬行動物",
+        "中龍目"
+      ],
+      "group": "海生爬行動物"
+    },
+    "is_dinosaur": false,
+    "not_dinosaur_note": "中龍不是恐龍，是生活在恐龍出現之前的水生爬行動物",
+    "period": {
+      "start": {
+        "period": "二疊紀",
+        "stage": "烏拉爾世"
+      },
+      "end": {
+        "period": "二疊紀",
+        "stage": "烏拉爾世"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 275,
+      "start_approx": true,
+      "end_mya": 275,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ]
+    },
+    "size": {
+      "length_m": {
+        "min": 1.5,
+        "max": 2.5,
+        "src": [
+          "s1"
+        ]
+      },
+      "hip_height_m": null,
+      "height_m": null,
+      "weight_kg": null,
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [
+        "肉食"
+      ],
+      "detail": "牙齒適合捕捉甲殼類等在水中游動的小型獵物",
+      "src": [
+        "s1"
+      ]
+    },
+    "habitat": {
+      "types": [
+        "海生"
+      ],
+      "detail": "內陸淺海 Irati–Whitehill 海的海岸與鹹水潟湖",
+      "src": [
+        "s1"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "南非",
+        "region": null,
+        "formation": "Whitehill 組",
+        "src": [
+          "s1"
+        ],
+        "site": {
+          "pbdb_collection": 90257,
+          "name": "Kimberley",
+          "lat": -28.737499,
+          "lng": 24.766666,
+          "age_mya": {
+            "min": 283.3,
+            "max": 290.1
+          },
+          "interval": "Artinskian",
+          "type_locality": false,
+          "src": [
+            "s3"
+          ]
+        }
+      },
+      {
+        "country": "巴西",
+        "region": null,
+        "formation": "Irati 組",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "country": "烏拉圭",
+        "region": null,
+        "formation": "Mangrullo 組",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "中龍的化石同時出現在南部非洲和南美洲東部，是大陸漂移說的重要證據",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "text": "中龍的正模標本曾在南非被當成鍋蓋使用",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "中龍的化石是已知最早的羊膜動物胎兒紀錄",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "腳",
+        "text": "腳有蹼",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": {
+      "relation": "前輩",
+      "text": "中龍生活在早二疊世，比恐龍早出現",
+      "src": [
+        "s1"
+      ]
+    },
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.hip_height_m": "不適用（海生）",
+      "size.height_m": "不適用（海生）",
+      "size.weight_kg": "查無可靠來源"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Mesosaurus（引用 Bastos et al. 2021；Piñeiro et al. 2012、2025；Gervais 1865；Gordon et al. 2025）",
+        "url": "https://en.wikipedia.org/wiki/Mesosaurus",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "Geological Society: Fossil Evidence from the Southern Hemisphere",
+        "url": "https://www.geolsoc.org.uk/Plate-Tectonics/Chap1-Pioneers-of-Plate-Tectonics/Alfred-Wegener/Fossil-Evidence-from-the-Southern-Hemisphere",
+        "license": "版權所有",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s3",
+        "title": "Paleobiology Database 採集點 90257：Kimberley",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=90257",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "glossopteris",
+    "name_zh": "舌羊齒",
+    "name_zh_alt": [],
+    "name_sci": "Glossopteris",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Glossopteris",
+      "family": "舌羊齒科 Glossopteridaceae",
+      "lineage": [
+        "種子植物",
+        "舌羊齒目"
+      ],
+      "group": "裸子植物"
+    },
+    "is_dinosaur": false,
+    "not_dinosaur_note": "舌羊齒不是恐龍，是二疊紀岡瓦納大陸上的種子植物",
+    "period": {
+      "start": {
+        "period": "二疊紀",
+        "stage": "烏拉爾世"
+      },
+      "end": {
+        "period": "二疊紀",
+        "stage": "樂平世"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 298.9,
+      "start_approx": true,
+      "end_mya": 251.902,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ]
+    },
+    "size": {
+      "length_m": null,
+      "hip_height_m": null,
+      "height_m": {
+        "min": 30,
+        "max": 30,
+        "src": [
+          "s1"
+        ]
+      },
+      "weight_kg": null,
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [
+        "光合作用"
+      ],
+      "detail": null,
+      "src": [
+        "s2"
+      ]
+    },
+    "habitat": {
+      "types": [
+        "陸生"
+      ],
+      "detail": "中高緯度的低地，常生長在非常潮濕的土壤或沼澤",
+      "src": [
+        "s1"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "印度",
+        "region": null,
+        "formation": null,
+        "src": [
+          "s1"
+        ],
+        "site": {
+          "pbdb_collection": 30166,
+          "name": "Raniganj",
+          "lat": 23.9,
+          "lng": 87.0,
+          "age_mya": {
+            "min": 251.902,
+            "max": 266.9
+          },
+          "interval": "Wordian – Lopingian",
+          "type_locality": false,
+          "src": [
+            "s4"
+          ]
+        }
+      },
+      {
+        "country": "南非",
+        "region": null,
+        "formation": null,
+        "src": [
+          "s2"
+        ]
+      },
+      {
+        "country": "澳洲",
+        "region": "新南威爾斯州",
+        "formation": "Illawarra 煤系",
+        "src": [
+          "s3"
+        ]
+      },
+      {
+        "country": "南極洲",
+        "region": null,
+        "formation": null,
+        "src": [
+          "s1",
+          "s2"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "史考特的南極探險隊在回程中遇難，隊員身邊還帶著約 16 公斤的舌羊齒化石",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "舌羊齒的化石出現在南方各大陸，是大陸曾經相連的重要證據",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "葉子",
+        "text": "葉子呈舌頭狀，葉脈像網子一樣",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "高度",
+        "text": "有些可能長到 30 公尺高",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": {
+      "relation": "前輩",
+      "text": "舌羊齒在二疊紀末幾乎全部消失，早於恐龍出現",
+      "src": [
+        "s1"
+      ]
+    },
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.length_m": "不適用（植物）",
+      "size.hip_height_m": "不適用（植物）",
+      "size.weight_kg": "查無可靠來源"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Glossopteris（引用 McLoughlin 2011、2012；Coyne 2009）",
+        "url": "https://en.wikipedia.org/wiki/Glossopteris",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "UCMP Berkeley: Introduction to the Glossopteridales",
+        "url": "https://ucmp.berkeley.edu/seedplants/pteridosperms/glossopterids.html",
+        "license": "版權所有",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s3",
+        "title": "Wikimedia Commons: Glossopteris fossil seed fern leaves (Illawarra Coal Measures, Upper Permian; Dunedoo area, New South Wales, Australia)",
+        "url": "https://commons.wikimedia.org/wiki/File:Glossopteris_fossil_seed_fern_leaves_in_claystone_(Illawarra_Coal_Measures,_Upper_Permian;_Dunedoo_area,_New_South_Wales,_Australia)_(15448560516).jpg",
+        "license": "CC BY 2.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s4",
+        "title": "Paleobiology Database 採集點 30166：Raniganj",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=30166",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "dunkleosteus",
+    "name_zh": "鄧氏魚",
+    "name_zh_alt": [],
+    "name_sci": "Dunkleosteus",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Dunkleosteus",
+      "family": "恐魚科 Dunkleosteidae",
+      "lineage": [
+        "盾皮魚類",
+        "節頸目"
+      ],
+      "group": "盾皮魚類"
+    },
+    "is_dinosaur": false,
+    "not_dinosaur_note": "鄧氏魚不是恐龍，是泥盆紀全身披著骨甲的盾皮魚",
+    "period": {
+      "start": {
+        "period": "泥盆紀",
+        "stage": "晚期"
+      },
+      "end": {
+        "period": "泥盆紀",
+        "stage": "晚期"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 382,
+      "start_approx": true,
+      "end_mya": 358.86,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ],
+      "basis": "來源寫約 3.82 億至 3.58 億年前、晚泥盆世；迄點採用 ICS 泥盆紀迄點 358.86 百萬年前"
+    },
+    "size": {
+      "length_m": {
+        "min": 3.4,
+        "max": 4.1,
+        "src": [
+          "s1"
+        ]
+      },
+      "hip_height_m": null,
+      "height_m": null,
+      "weight_kg": {
+        "min": 950,
+        "max": 1200,
+        "src": [
+          "s1"
+        ]
+      },
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [
+        "肉食"
+      ],
+      "detail": "頂級掠食者，可以捕食菊石和其他披甲的魚",
+      "src": [
+        "s1"
+      ]
+    },
+    "habitat": {
+      "types": [
+        "海生"
+      ],
+      "detail": null,
+      "src": [
+        "s1",
+        "s2"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "美國",
+        "region": "俄亥俄州",
+        "formation": "俄亥俄頁岩",
+        "src": [
+          "s1",
+          "s2"
+        ],
+        "site": {
+          "pbdb_collection": 181412,
+          "name": "Rye Beach Roac",
+          "lat": 41.405235,
+          "lng": -82.595367,
+          "age_mya": {
+            "min": 358.86,
+            "max": 372.15
+          },
+          "interval": "Famennian",
+          "type_locality": false,
+          "src": [
+            "s3"
+          ]
+        }
+      },
+      {
+        "country": "美國",
+        "region": "田納西州",
+        "formation": "Chattanooga 頁岩",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "country": "摩洛哥",
+        "region": "亞特拉斯山脈",
+        "formation": null,
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "鄧氏魚的名字意思是「Dunkle 的骨頭」，紀念古生物學家 David Dunkle",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "鄧氏魚是俄亥俄州的州化石魚",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "骨甲",
+        "text": "頭部和身體前半部包著骨質甲片",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "牙齒",
+        "text": "沒有真正的牙齒，而是像刀片一樣的骨板",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": {
+      "relation": "前輩",
+      "text": "鄧氏魚生活在晚泥盆世，遠早於恐龍出現",
+      "src": [
+        "s1"
+      ]
+    },
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.hip_height_m": "不適用（海生）",
+      "size.height_m": "不適用（海生）",
+      "fossil_locations.1.site": "PBDB 查無此產地的鄧氏魚採集點",
+      "fossil_locations.2.site": "PBDB 查無此產地的鄧氏魚採集點"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Dunkleosteus（引用 Engelman 2023, Diversity；Anderson & Westneat 2009；Carr & Hlavin 2010；Lehman 1956）",
+        "url": "https://en.wikipedia.org/wiki/Dunkleosteus",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "Cleveland Museum of Natural History（Google Arts & Culture）: Dunkleosteus terrelli",
+        "url": "https://artsandculture.google.com/asset/dunkleosteus-terrelli/OAF4V4PVU9Qo6w",
+        "license": "版權所有",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s3",
+        "title": "Paleobiology Database 採集點 181412：Rye Beach Roac",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=181412",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "lystrosaurus",
+    "name_zh": "水龍獸",
+    "name_zh_alt": [],
+    "name_sci": "Lystrosaurus",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Lystrosaurus",
+      "family": "水龍獸科 Lystrosauridae",
+      "lineage": [
+        "合弓類",
+        "二齒獸類"
+      ],
+      "group": "合弓類"
+    },
+    "is_dinosaur": false,
+    "not_dinosaur_note": "水龍獸不是恐龍，是和哺乳類有親緣關係的合弓類",
+    "period": {
+      "start": {
+        "period": "二疊紀",
+        "stage": "樂平世"
+      },
+      "end": {
+        "period": "三疊紀",
+        "stage": "早期"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 255,
+      "start_approx": true,
+      "end_mya": 248,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ]
+    },
+    "size": {
+      "length_m": {
+        "min": 1,
+        "max": 1,
+        "src": [
+          "s1"
+        ]
+      },
+      "hip_height_m": null,
+      "height_m": null,
+      "weight_kg": null,
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [
+        "植食"
+      ],
+      "detail": null,
+      "src": [
+        "s2"
+      ]
+    },
+    "habitat": {
+      "types": [
+        "陸生"
+      ],
+      "detail": "有些化石保存在洞穴裡，可能會挖洞",
+      "src": [
+        "s1"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "南非",
+        "region": "卡魯盆地",
+        "formation": "Balfour 組、Katberg 組",
+        "src": [
+          "s1"
+        ],
+        "site": {
+          "pbdb_collection": 144320,
+          "name": "Rhenosterberg (Lystrosaurus Assemblage Zone)",
+          "lat": -31.866667,
+          "lng": 24.549999,
+          "age_mya": {
+            "min": 250.8,
+            "max": 251.902
+          },
+          "interval": "Induan",
+          "type_locality": false,
+          "src": [
+            "s4"
+          ]
+        }
+      },
+      {
+        "country": "印度",
+        "region": "達莫達爾河谷",
+        "formation": "Panchet 組",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "country": "中國",
+        "region": "新疆",
+        "formation": "韭菜園組",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "country": "南極洲",
+        "region": "橫貫南極山脈",
+        "formation": "Fremouw 組",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "有一段時間，南非這個化石帶裡 95% 的陸生脊椎動物都是水龍獸",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "水龍獸的名字意思是「鏟子蜥蜴」",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "在南極洲發現的水龍獸，支持了大陸曾經相連的板塊理論",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "獠牙",
+        "text": "只有一對像獠牙的犬齒",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": {
+      "relation": "前輩",
+      "text": "水龍獸活過二疊紀末大滅絕，在恐龍出現之前就消失",
+      "src": [
+        "s1"
+      ]
+    },
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.hip_height_m": "查無可靠來源",
+      "size.height_m": "查無可靠來源",
+      "size.weight_kg": "查無可靠來源"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Lystrosaurus（引用 Colbert 1970；Botha & Smith 2007 等）",
+        "url": "https://en.wikipedia.org/wiki/Lystrosaurus",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "CBC News: Mammal ancestor hibernation",
+        "url": "https://www.cbc.ca/news/technology/mammal-ancestor-hibernation-1.5703316",
+        "license": "版權所有",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s3",
+        "title": "Whitney & Sidor (2020). Evidence of torpor in the tusks of Lystrosaurus from the Early Triassic of Antarctica. Communications Biology, 3, 471",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7453012",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s4",
+        "title": "Paleobiology Database 採集點 144320：Rhenosterberg (Lystrosaurus Assemblage Zone)",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=144320",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "coelophysis",
+    "name_zh": "腔骨龍",
+    "name_zh_alt": [],
+    "name_sci": "Coelophysis",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Coelophysis",
+      "family": "腔骨龍科 Coelophysidae",
+      "lineage": [
+        "恐龍",
+        "獸腳類",
+        "腔骨龍科"
+      ],
+      "group": "獸腳類"
+    },
+    "is_dinosaur": true,
+    "not_dinosaur_note": null,
+    "period": {
+      "start": {
+        "period": "三疊紀",
+        "stage": "晚期"
+      },
+      "end": {
+        "period": "三疊紀",
+        "stage": "晚期"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 215,
+      "start_approx": true,
+      "end_mya": 201.4,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ]
+    },
+    "size": {
+      "length_m": {
+        "min": 3,
+        "max": 3,
+        "src": [
+          "s1"
+        ]
+      },
+      "hip_height_m": null,
+      "height_m": null,
+      "weight_kg": {
+        "min": 15,
+        "max": 25,
+        "src": [
+          "s1"
+        ]
+      },
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [
+        "肉食"
+      ],
+      "detail": "可能捕食體型比自己小的動物",
+      "src": [
+        "s1"
+      ]
+    },
+    "habitat": {
+      "types": [
+        "陸生"
+      ],
+      "detail": "乾濕季分明的氾濫平原",
+      "src": [
+        "s1"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "美國",
+        "region": "新墨西哥州幽靈牧場",
+        "formation": "Chinle 組（Whitaker 採石場）",
+        "src": [
+          "s1",
+          "s2"
+        ],
+        "site": {
+          "pbdb_collection": 48422,
+          "name": "Ghost Ranch Quarry",
+          "lat": 36.331699,
+          "lng": -106.473099,
+          "age_mya": {
+            "min": 201.4,
+            "max": 205.7
+          },
+          "interval": "Rhaetian",
+          "type_locality": false,
+          "src": [
+            "s4"
+          ]
+        }
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "腔骨龍是新墨西哥州的州化石",
+        "src": [
+          "s1",
+          "s3"
+        ]
+      },
+      {
+        "text": "腔骨龍是第二隻上太空的恐龍，頭骨在 1998 年搭太空梭到和平號太空站",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "幽靈牧場的採石場可能出土了超過一千隻腔骨龍",
+        "src": [
+          "s2"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "身形",
+        "text": "身體輕巧，頸部和尾巴很長",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "叉骨",
+        "text": "有已知最早的恐龍叉骨",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": null,
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.hip_height_m": "查無可靠來源",
+      "size.height_m": "查無可靠來源"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Coelophysis（引用 Colbert 1989；Paul 1988；Rinehart et al. 2009）",
+        "url": "https://en.wikipedia.org/wiki/Coelophysis",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "Bugos & McDavid (2024). Immature skulls of the theropod dinosaur Coelophysis bauri from Ghost Ranch, New Mexico. Acta Palaeontologica Polonica 69(4)",
+        "url": "https://www.app.pan.pl/archive/published/app69/app010852023.html",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s3",
+        "title": "AMNH: Shelf Life 10: The Dinosaurs of Ghost Ranch",
+        "url": "https://www.amnh.org/explore/videos/shelf-life/ghost-ranch-fossil-site",
+        "license": "版權所有",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s4",
+        "title": "Paleobiology Database 採集點 48422：Ghost Ranch Quarry",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48422",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "pakicetus",
+    "name_zh": "巴基鯨",
+    "name_zh_alt": [],
+    "name_sci": "Pakicetus",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Pakicetus",
+      "family": "巴基鯨科 Pakicetidae",
+      "lineage": [
+        "哺乳類",
+        "鯨類"
+      ],
+      "group": "哺乳類"
+    },
+    "is_dinosaur": false,
+    "not_dinosaur_note": "巴基鯨不是恐龍，是已知最早的鯨類之一，還有四條腿",
+    "period": {
+      "start": {
+        "period": "古近紀",
+        "stage": "始新世"
+      },
+      "end": {
+        "period": "古近紀",
+        "stage": "始新世"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 48.7,
+      "start_approx": true,
+      "end_mya": 45.3,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ]
+    },
+    "size": {
+      "length_m": {
+        "min": 1,
+        "max": 2,
+        "src": [
+          "s1"
+        ]
+      },
+      "hip_height_m": null,
+      "height_m": null,
+      "weight_kg": null,
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [
+        "肉食"
+      ],
+      "detail": "吃魚和其他小動物",
+      "src": [
+        "s1"
+      ]
+    },
+    "habitat": {
+      "types": [
+        "陸生",
+        "淡水"
+      ],
+      "detail": "生活在水中和水邊",
+      "src": [
+        "s1",
+        "s2"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "巴基斯坦",
+        "region": "伊斯蘭瑪巴德以西",
+        "formation": "Kuldana 組",
+        "src": [
+          "s1"
+        ],
+        "site": {
+          "pbdb_collection": 45586,
+          "name": "H-GSP 62",
+          "lat": 33.633331,
+          "lng": 72.188889,
+          "age_mya": {
+            "min": 41.03,
+            "max": 48.07
+          },
+          "interval": "Lutetian",
+          "type_locality": false,
+          "src": [
+            "s3"
+          ]
+        }
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "巴基鯨的名字意思是「巴基斯坦的鯨」",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "巴基鯨和後來所有的鯨不同，有四條功能完整的長腿",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "眼睛",
+        "text": "眼睛靠在頭頂，可能可以幾乎整個身體泡在水裡",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "name": "四肢",
+        "text": "四條功能完整的長腿",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": {
+      "relation": "恐龍之後",
+      "text": "巴基鯨生活在始新世，是恐龍滅絕之後才出現的動物",
+      "src": [
+        "s1"
+      ]
+    },
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.hip_height_m": "查無可靠來源",
+      "size.height_m": "查無可靠來源",
+      "size.weight_kg": "查無可靠來源"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Pakicetus（引用 Gingerich & Russell 1981；Thewissen et al. 2001）",
+        "url": "https://en.wikipedia.org/wiki/Pakicetus",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "Bajpai & Gingerich (1998). A new Eocene archaeocete (Mammalia, Cetacea) from India and the time of origin of whales. PNAS 95",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC28065",
+        "license": "版權所有",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s3",
+        "title": "Paleobiology Database 採集點 45586：H-GSP 62",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=45586",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "darwinius",
+    "name_zh": "達爾文猴",
+    "name_zh_alt": [],
+    "name_sci": "Darwinius",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Darwinius",
+      "family": "兔猴科 Adapidae",
+      "lineage": [
+        "哺乳類",
+        "靈長類"
+      ],
+      "group": "哺乳類"
+    },
+    "is_dinosaur": false,
+    "not_dinosaur_note": "達爾文猴不是恐龍，是始新世的早期靈長類",
+    "period": {
+      "start": {
+        "period": "古近紀",
+        "stage": "始新世"
+      },
+      "end": {
+        "period": "古近紀",
+        "stage": "始新世"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 47,
+      "start_approx": true,
+      "end_mya": 47,
+      "end_approx": true,
+      "src": [
+        "s1",
+        "s2"
+      ]
+    },
+    "size": {
+      "length_m": {
+        "min": 0.58,
+        "max": 0.58,
+        "src": [
+          "s1"
+        ]
+      },
+      "hip_height_m": null,
+      "height_m": null,
+      "weight_kg": null,
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [
+        "植食"
+      ],
+      "detail": "從牙齒和胃裡的殘留物判斷，吃葉子和種子",
+      "src": [
+        "s1"
+      ]
+    },
+    "habitat": {
+      "types": [
+        "陸生"
+      ],
+      "detail": "火山湖邊的亞熱帶雨林",
+      "src": [
+        "s3"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "德國",
+        "region": "黑森邦",
+        "formation": "梅瑟爾坑",
+        "src": [
+          "s1",
+          "s3"
+        ],
+        "site": {
+          "pbdb_collection": 22701,
+          "name": "Messel",
+          "lat": 49.9333,
+          "lng": 8.7333,
+          "age_mya": {
+            "min": 41.03,
+            "max": 48.07
+          },
+          "interval": "MP 11",
+          "type_locality": true,
+          "src": [
+            "s4",
+            "s3"
+          ]
+        }
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "達爾文猴的屬名是為了紀念達爾文 200 歲冥誕",
+        "src": [
+          "s1",
+          "s2"
+        ]
+      },
+      {
+        "text": "唯一的化石暱稱 Ida，買家花了將近 75 萬美元買下",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "手",
+        "text": "手能抓握，有可以對握的拇指，指尖是指甲不是爪",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": {
+      "relation": "恐龍之後",
+      "text": "達爾文猴生活在始新世，是恐龍滅絕之後才出現的動物",
+      "src": [
+        "s1"
+      ]
+    },
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.hip_height_m": "查無可靠來源",
+      "size.height_m": "查無可靠來源",
+      "size.weight_kg": "查無可靠來源"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Darwinius（引用 Franzen et al. 2009, PLoS ONE；Mertz & Renne 2005）",
+        "url": "https://en.wikipedia.org/wiki/Darwinius",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "National Geographic Education: Who Was Ida?",
+        "url": "https://education.nationalgeographic.org/resource/who-was-ida/",
+        "license": "版權所有",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s3",
+        "title": "Franzen et al. (2009). Complete Primate Skeleton from the Middle Eocene of Messel in Germany. PLoS ONE 4(5): e5723",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005723",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s4",
+        "title": "Paleobiology Database 採集點 22701：Messel",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22701",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "basilosaurus",
+    "name_zh": "龍王鯨",
+    "name_zh_alt": [],
+    "name_sci": "Basilosaurus",
+    "taxon_rank": "屬",
+    "taxonomy": {
+      "genus": "Basilosaurus",
+      "family": "龍王鯨科 Basilosauridae",
+      "lineage": [
+        "哺乳類",
+        "鯨類"
+      ],
+      "group": "哺乳類"
+    },
+    "is_dinosaur": false,
+    "not_dinosaur_note": "龍王鯨不是恐龍，也不是爬行動物，是始新世的鯨",
+    "period": {
+      "start": {
+        "period": "古近紀",
+        "stage": "始新世"
+      },
+      "end": {
+        "period": "古近紀",
+        "stage": "始新世"
+      },
+      "timeline_section": null
+    },
+    "time_range": {
+      "start_mya": 41.3,
+      "start_approx": true,
+      "end_mya": 33.9,
+      "end_approx": true,
+      "src": [
+        "s1"
+      ]
+    },
+    "size": {
+      "length_m": {
+        "min": 15,
+        "max": 20,
+        "src": [
+          "s1"
+        ]
+      },
+      "hip_height_m": null,
+      "height_m": null,
+      "weight_kg": {
+        "min": 15000,
+        "max": 15000,
+        "src": [
+          "s1"
+        ]
+      },
+      "other_measurements": []
+    },
+    "diet": {
+      "types": [
+        "肉食"
+      ],
+      "detail": "胃裡發現魚、鯊魚和幼年的鯨，是頂級掠食者",
+      "src": [
+        "s1",
+        "s2"
+      ]
+    },
+    "habitat": {
+      "types": [
+        "海生"
+      ],
+      "detail": "溫暖的熱帶淺海",
+      "src": [
+        "s1"
+      ]
+    },
+    "fossil_locations": [
+      {
+        "country": "埃及",
+        "region": "法尤姆",
+        "formation": "鯨魚谷",
+        "src": [
+          "s1",
+          "s2"
+        ],
+        "site": {
+          "pbdb_collection": 13103,
+          "name": "Wadi Hitan ZV-54NW",
+          "lat": 29.29627,
+          "lng": 30.04631,
+          "age_mya": {
+            "min": 33.9,
+            "max": 37.71
+          },
+          "interval": "Priabonian",
+          "type_locality": false,
+          "src": [
+            "s3"
+          ]
+        }
+      },
+      {
+        "country": "美國",
+        "region": "阿拉巴馬州",
+        "formation": null,
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "country": "美國",
+        "region": "路易斯安那州",
+        "formation": null,
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "myths": {
+      "signature": null,
+      "others": []
+    },
+    "fun_facts": [
+      {
+        "text": "龍王鯨的學名意思是「蜥蜴之王」，因為早期研究者以為牠是巨型爬行動物",
+        "src": [
+          "s1"
+        ]
+      },
+      {
+        "text": "龍王鯨是阿拉巴馬州和密西西比州的州化石",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "後腿",
+        "text": "還有約 35 公分長的小後腿，小到不能用來移動",
+        "src": [
+          "s1"
+        ]
+      }
+    ],
+    "link_to_dinosaurs": {
+      "relation": "恐龍之後",
+      "text": "龍王鯨生活在晚始新世，是恐龍滅絕之後才出現的動物",
+      "src": [
+        "s1"
+      ]
+    },
+    "usage": {
+      "timeline": false,
+      "timeline_marker": false,
+      "comparator": false,
+      "quiz": false
+    },
+    "checked_empty": {
+      "myths.signature": "地圖限定物種，不使用迷思",
+      "size.hip_height_m": "不適用（海生）",
+      "size.height_m": "不適用（海生）"
+    },
+    "sources": [
+      {
+        "id": "s1",
+        "title": "Wikipedia: Basilosaurus（引用 Voss et al. 2019；Paul & Larramendi 2025；Gingerich et al. 1990）",
+        "url": "https://en.wikipedia.org/wiki/Basilosaurus",
+        "license": "CC BY-SA 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s2",
+        "title": "Voss et al. (2019). Stomach contents of the archaeocete Basilosaurus isis. PLoS ONE",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326415",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
+      },
+      {
+        "id": "s3",
+        "title": "Paleobiology Database 採集點 13103：Wadi Hitan ZV-54NW",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=13103",
+        "license": "CC BY 4.0",
+        "accessed": "2026-12-13"
       }
     ]
   }

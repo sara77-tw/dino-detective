@@ -1,0 +1,441 @@
+{
+  "model": "PALEOMAP",
+  "service": "GPlates Web Service（https://gws.gplates.org）",
+  "generated": "2026-12-13",
+  "maps": {
+    "cambrian": [
+      {
+        "name": "岡瓦納大陸",
+        "anchor": [
+          5,
+          20
+        ],
+        "paleo": [
+          -45.8885,
+          172.0196
+        ],
+        "elevation_m": 240
+      },
+      {
+        "name": "勞倫大陸",
+        "anchor": [
+          45,
+          -100
+        ],
+        "paleo": [
+          -15.2046,
+          -90.7829
+        ],
+        "elevation_m": 240
+      },
+      {
+        "name": "波羅的大陸",
+        "anchor": [
+          62,
+          25
+        ],
+        "paleo": [
+          -46.9432,
+          -21.514
+        ],
+        "elevation_m": 320
+      },
+      {
+        "name": "西伯利亞大陸",
+        "anchor": [
+          60,
+          120
+        ],
+        "paleo": [
+          -10.2952,
+          -11.5169
+        ],
+        "elevation_m": 160
+      }
+    ],
+    "paleozoic": [
+      {
+        "name": "岡瓦納大陸",
+        "anchor": [
+          5,
+          20
+        ],
+        "paleo": [
+          -46.2497,
+          2.4921
+        ],
+        "elevation_m": 360
+      },
+      {
+        "name": "勞俄大陸",
+        "anchor": [
+          45,
+          -100
+        ],
+        "paleo": [
+          5.2039,
+          -26.758
+        ],
+        "elevation_m": -160
+      },
+      {
+        "name": "西伯利亞",
+        "anchor": [
+          65,
+          105
+        ],
+        "paleo": [
+          49.1872,
+          36.2765
+        ],
+        "elevation_m": 240
+      },
+      {
+        "name": "華北",
+        "anchor": [
+          38,
+          112
+        ],
+        "paleo": [
+          17.8145,
+          84.7009
+        ],
+        "elevation_m": -160
+      },
+      {
+        "name": "華南",
+        "anchor": [
+          27,
+          110
+        ],
+        "paleo": [
+          -8.2754,
+          98.1282
+        ],
+        "elevation_m": -160
+      }
+    ],
+    "triassic": [
+      {
+        "name": "盤古大陸",
+        "anchor": [
+          5,
+          20
+        ],
+        "paleo": [
+          -16.4556,
+          7.5447
+        ],
+        "elevation_m": 440
+      }
+    ],
+    "jurassic": [
+      {
+        "name": "勞亞大陸",
+        "anchor": [
+          55,
+          60
+        ],
+        "paleo": [
+          51.5381,
+          60.2326
+        ],
+        "elevation_m": 400
+      },
+      {
+        "name": "岡瓦納大陸",
+        "anchor": [
+          5,
+          20
+        ],
+        "paleo": [
+          -8.2939,
+          6.9375
+        ],
+        "elevation_m": 400
+      }
+    ],
+    "cretaceous": [
+      {
+        "name": "北美洲",
+        "anchor": [
+          45,
+          -100
+        ],
+        "paleo": [
+          50.7244,
+          -72.5771
+        ],
+        "elevation_m": 320
+      },
+      {
+        "name": "南美洲",
+        "anchor": [
+          -12,
+          -58
+        ],
+        "paleo": [
+          -14.9998,
+          -43.1271
+        ],
+        "elevation_m": 320
+      },
+      {
+        "name": "非洲",
+        "anchor": [
+          5,
+          20
+        ],
+        "paleo": [
+          -7.5889,
+          12.6438
+        ],
+        "elevation_m": 280
+      },
+      {
+        "name": "歐洲",
+        "anchor": [
+          50,
+          15
+        ],
+        "paleo": [
+          41.9931,
+          13.0026
+        ],
+        "elevation_m": 280
+      },
+      {
+        "name": "亞洲",
+        "anchor": [
+          50,
+          95
+        ],
+        "paleo": [
+          47.1833,
+          83.6001
+        ],
+        "elevation_m": 1200
+      },
+      {
+        "name": "印度",
+        "anchor": [
+          22,
+          78
+        ],
+        "paleo": [
+          -26.2839,
+          60.3815
+        ],
+        "elevation_m": 440
+      },
+      {
+        "name": "澳洲",
+        "anchor": [
+          -25,
+          134
+        ],
+        "paleo": [
+          -51.6365,
+          129.4999
+        ],
+        "elevation_m": 400
+      },
+      {
+        "name": "南極洲",
+        "anchor": [
+          -80,
+          30
+        ],
+        "paleo": [
+          -81.6012,
+          9.4132
+        ],
+        "elevation_m": 120
+      }
+    ],
+    "cenozoic": [
+      {
+        "name": "北美洲",
+        "anchor": [
+          45,
+          -100
+        ],
+        "paleo": [
+          48.2366,
+          -83.8019
+        ],
+        "elevation_m": 400
+      },
+      {
+        "name": "南美洲",
+        "anchor": [
+          -12,
+          -58
+        ],
+        "paleo": [
+          -14.5603,
+          -47.4514
+        ],
+        "elevation_m": 320
+      },
+      {
+        "name": "非洲",
+        "anchor": [
+          5,
+          20
+        ],
+        "paleo": [
+          -3.5088,
+          13.507
+        ],
+        "elevation_m": 440
+      },
+      {
+        "name": "歐洲",
+        "anchor": [
+          50,
+          15
+        ],
+        "paleo": [
+          45.9229,
+          11.3575
+        ],
+        "elevation_m": 280
+      },
+      {
+        "name": "亞洲",
+        "anchor": [
+          50,
+          95
+        ],
+        "paleo": [
+          50.2385,
+          87.5315
+        ],
+        "elevation_m": 1200
+      },
+      {
+        "name": "印度",
+        "anchor": [
+          22,
+          78
+        ],
+        "paleo": [
+          -3.1738,
+          68.3257
+        ],
+        "elevation_m": 400
+      },
+      {
+        "name": "澳洲",
+        "anchor": [
+          -25,
+          134
+        ],
+        "paleo": [
+          -49.569,
+          127.6782
+        ],
+        "elevation_m": 400
+      },
+      {
+        "name": "南極洲",
+        "anchor": [
+          -80,
+          30
+        ],
+        "paleo": [
+          -80.6544,
+          19.4512
+        ],
+        "elevation_m": 120
+      }
+    ],
+    "present": [
+      {
+        "name": "北美洲",
+        "anchor": [
+          45,
+          -100
+        ],
+        "paleo": [
+          45,
+          -100
+        ],
+        "elevation_m": 640
+      },
+      {
+        "name": "南美洲",
+        "anchor": [
+          -12,
+          -58
+        ],
+        "paleo": [
+          -12,
+          -58
+        ],
+        "elevation_m": 320
+      },
+      {
+        "name": "非洲",
+        "anchor": [
+          5,
+          20
+        ],
+        "paleo": [
+          5,
+          20
+        ],
+        "elevation_m": 440
+      },
+      {
+        "name": "歐洲",
+        "anchor": [
+          50,
+          15
+        ],
+        "paleo": [
+          50,
+          15
+        ],
+        "elevation_m": 280
+      },
+      {
+        "name": "亞洲",
+        "anchor": [
+          50,
+          95
+        ],
+        "paleo": [
+          50,
+          95
+        ],
+        "elevation_m": 1200
+      },
+      {
+        "name": "大洋洲",
+        "anchor": [
+          -25,
+          134
+        ],
+        "paleo": [
+          -25,
+          134
+        ],
+        "elevation_m": 400
+      },
+      {
+        "name": "南極洲",
+        "anchor": [
+          -80,
+          30
+        ],
+        "paleo": [
+          -80,
+          30
+        ],
+        "elevation_m": 120
+      }
+    ]
+  }
+}

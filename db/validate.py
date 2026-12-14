@@ -3,13 +3,15 @@
 用法：python validate.py [資料夾]
   ERROR：違反規格，必須修正
   TODO ：內容尚未填寫（已在 checked_empty 標記為查過留空的欄位不列入）
+  注意 ：不違反規格，但需要人工確認，例如產地年代和物種年代沒有重疊
   外型 appearance 中證據等級為 C 的項目，src 可以是空的
 """
 import json, os, sys
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else "."
-errors, todos = [], []
+errors, todos, notes = [], [], []
 def err(i, m): errors.append(f"[{i}] {m}")
+def note(i, m): notes.append(f"[{i}] {m}")
 def todo(i, m): todos.append(f"[{i}] {m}")
 
 # ---------- 規格中的可用值 ----------
@@ -32,11 +34,11 @@ EVENT_KINDS = {"大滅絕", "里程碑"}
 TAXON_RANKS = {"門", "綱", "亞綱", "總目", "目", "亞目", "科", "屬", "種"}
 GROUPS = {"獸腳類", "蜥腳形類", "鳥臀類", "早期恐龍", "鳥翼類", "鳥類", "翼龍類", "鱷類", "有鱗類",
           "海生爬行動物", "合弓類", "哺乳類", "軟骨魚類", "肉鰭魚類", "節肢動物", "昆蟲", "頭足類",
-          "蕨類植物", "裸子植物"}
+          "蕨類植物", "裸子植物", "放射齒類", "葉足動物", "早期脊索動物", "盾皮魚類"}
 SECTIONS = {"古生代", "三疊紀", "侏羅紀", "白堊紀", "大滅絕之後"}
 DIETS = {"肉食", "植食", "雜食", "魚食", "濾食", "吸血", "光合作用"}
 HABITATS = {"陸生", "海生", "淡水", "飛行"}
-RELATIONS = {"前輩", "同時代", "近親", "後代", "常被誤認"}
+RELATIONS = {"前輩", "同時代", "近親", "後代", "常被誤認", "恐龍之後"}
 PARTS = ["整體比例與姿態", "頭部", "口部與牙齒", "眼睛", "頸部", "軀幹", "前肢", "後肢與腳", "尾巴",
          "翅膀或鰭", "殼或外骨骼", "特殊構造", "體表", "顏色", "環境"]
 PARTS_REQUIRED = ["整體比例與姿態", "體表", "顏色", "環境"]
@@ -45,6 +47,7 @@ LEVELS = {"A", "B", "C"}
 ERA_KEYS = ["id", "type", "name_zh", "name_en", "parent", "time_range", "stages", "environment",
             "event_kind", "causes", "evidence", "effects", "representative_species", "key_events",
             "myths", "fun_facts", "sources"]
+SITE_KEYS = ["pbdb_collection", "name", "lat", "lng", "age_mya", "interval", "type_locality", "src"]
 SPECIES_KEYS = ["id", "name_zh", "name_zh_alt", "name_sci", "taxon_rank", "taxonomy", "is_dinosaur",
                 "not_dinosaur_note", "period", "time_range", "size", "diet", "habitat",
                 "fossil_locations", "myths", "fun_facts", "features", "link_to_dinosaurs", "usage",
@@ -92,9 +95,12 @@ def check_minmax(i, r, label):
 def get_path(rec, path):
     o = rec
     for p in path.split("."):
-        if not isinstance(o, dict) or p not in o:
+        if isinstance(o, list) and p.isdigit() and int(p) < len(o):
+            o = o[int(p)]
+        elif isinstance(o, dict) and p in o:
+            o = o[p]
+        else:
             return KeyError
-        o = o[p]
     return o
 
 def is_empty(v):
@@ -108,6 +114,8 @@ def content_check(i, rec, paths):
         ce = {}
     for p, reason in ce.items():
         v = get_path(rec, p)
+        if v is KeyError and p.endswith(".site") and get_path(rec, p[:-5]) is not KeyError:
+            v = None
         if v is KeyError:
             err(i, f"checked_empty 標記的欄位不存在：{p}")
         elif not is_empty(v):
@@ -218,6 +226,7 @@ sp_by = {}
 dino_start = era_by.get("dinosaurs_appear", {}).get("time_range", {}).get("start_mya")
 kpg = era_by.get("end_cretaceous_extinction", {}).get("time_range", {}).get("start_mya")
 
+sites_all = []
 for r in species:
     i = r.get("id", "?")
     missing = [k for k in SPECIES_KEYS if k not in r]
@@ -303,9 +312,36 @@ for r in species:
     for h in r["habitat"]["types"]:
         if h not in HABITATS:
             err(i, f"habitat.types 不合法：{h}")
-    for loc in r["fossil_locations"]:
+    ce = r.get("checked_empty", {}) if isinstance(r.get("checked_empty"), dict) else {}
+    for n, loc in enumerate(r["fossil_locations"]):
         if not loc.get("country"):
             err(i, "fossil_locations 每一筆都必須有 country")
+        # 恐龍地圖的產地座標（規格第 3.6 節）
+        site = loc.get("site")
+        label = f"fossil_locations[{n}].site"
+        if site is None:
+            if us.get("timeline") and f"fossil_locations.{n}.site" not in ce:
+                todo(i, f"{label} 尚未填寫")
+            continue
+        missing = [k for k in SITE_KEYS if k not in site]
+        if missing:
+            err(i, f"{label} 缺少欄位 {'、'.join(missing)}")
+            continue
+        if not isinstance(site["pbdb_collection"], int):
+            err(i, f"{label}.pbdb_collection 必須是整數")
+        if not isinstance(site["lat"], (int, float)) or not -90 <= site["lat"] <= 90:
+            err(i, f"{label}.lat 必須介於 -90 與 90")
+        if not isinstance(site["lng"], (int, float)) or not -180 <= site["lng"] <= 180:
+            err(i, f"{label}.lng 必須介於 -180 與 180")
+        if not isinstance(site["type_locality"], bool):
+            err(i, f"{label}.type_locality 必須是 true 或 false")
+        age = site["age_mya"]
+        check_minmax(i, age, f"{label}.age_mya")
+        if not overlap(age["max"], age["min"], tr["start_mya"] + tr.get("start_uncertainty", 0),
+                       tr["end_mya"] - tr.get("end_uncertainty", 0)):
+            note(i, f"{label} 的年代（{age['max']}–{age['min']}）和該生物的 time_range"
+                    f"（{tr['start_mya']}–{tr['end_mya']}）沒有重疊，請確認兩者的來源")
+        sites_all.append((i, n, site))
 
     # 外型（規格第 3.5 節）：時間線卡片生物必填
     ap = r.get("appearance")
@@ -334,11 +370,27 @@ for r in species:
             err(i, "relation 為 同時代，但年代和恐龍存在的期間沒有重疊")
         if rel == "前輩" and not tr["end_mya"] > dino_start:
             err(i, "relation 為 前輩，但 end_mya 沒有早於恐龍出現")
+        if rel == "恐龍之後" and not tr["start_mya"] < kpg:
+            err(i, "relation 為 恐龍之後，但 start_mya 沒有晚於白堊紀末大滅絕")
         if rel == "常被誤認" and not tr["start_mya"] < kpg:
             err(i, "relation 為 常被誤認，但 start_mya 沒有晚於白堊紀末大滅絕")
 
     content_check(i, r, ["size.length_m", "size.hip_height_m", "size.height_m", "size.weight_kg", "fossil_locations", "myths.signature",
                          "fun_facts", "features"])
+
+# 古座標檔（規格第 7 節）：必須和資料庫中的產地一致
+pc_path = os.path.join(ROOT, "paleo_coords.json")
+if os.path.exists(pc_path):
+    pc = json.load(open(pc_path, encoding="utf-8"))
+    have = {(s["species"], s["location_index"]): s for s in pc.get("sites", [])}
+    for i, n, site in sites_all:
+        s = have.pop((i, n), None)
+        if s is None:
+            err(i, f"fossil_locations[{n}] 不在 paleo_coords.json 中，請重跑 tools/globe/paleo_coords.py")
+        elif (s["pbdb_collection"], s["lat"], s["lng"]) != (site["pbdb_collection"], site["lat"], site["lng"]):
+            err(i, f"fossil_locations[{n}] 的座標和 paleo_coords.json 不一致，請重跑 tools/globe/paleo_coords.py")
+    for (i, n) in have:
+        err(i, f"paleo_coords.json 有 fossil_locations[{n}]，但資料庫中沒有這個產地座標，請重跑 tools/globe/paleo_coords.py")
 
 # 代表生物（規格第 6 節第 10 條）：必須存在於生物資料庫，且年代和該紀重疊
 for r in eras:
@@ -357,6 +409,9 @@ print(f"年代資料庫 {len(eras)} 筆、生物資料庫 {len(species)} 筆")
 print(f"ERROR {len(errors)} 項")
 for e in errors:
     print("  ERROR", e)
+print(f"注意 {len(notes)} 項")
+for n in notes:
+    print("  注意 ", n)
 print(f"TODO {len(todos)} 項")
 for t in todos:
     print("  TODO ", t)
