@@ -2101,7 +2101,7 @@
     "name_zh": "早期智人（傑貝爾依羅）",
     "name_sci": "Homo sapiens",
     "era_section": "大滅絕之後",
-    "group": "人類",
+    "group": "哺乳類",
     "is_dinosaur": false,
     "start_mya": 0.315,
     "end_mya": 0,
@@ -2116,21 +2116,7 @@
     "fossil_location": "摩洛哥 Jebel Irhoud 遺址（Safi 東南約 55 公里）",
     "intro": "Jebel Irhoud 的化石同時有新舊特徵：臉部、下顎和牙齒接近現代智人，但腦殼較長、較低，眉脊也較突出。2017 年研究把他們歸為早期智人，說明智人的特徵是逐步形成的。",
     "fun_fact": "約 31.5 萬年前這個年代，是用遺址裡的燧石測出來的，不是直接測化石本身",
-    "photos": [
-      {
-        "src": "assets/images/species/jebel_irhoud_model.webp",
-        "alt": "Neanderthal Museum 依 Jebel Irhoud 化石製作的早期智人生活復原像",
-        "caption": "生活復原像（模型），Neanderthal-Museum, Mettmann，CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Homo_sapiens_sapiens_(Fundort_Jebel_Irhoud_Marokko).jpg"
-      },
-      {
-        "src": "assets/images/species/jebel_irhoud_skull.webp",
-        "alt": "Jebel Irhoud 1 號頭骨複製品",
-        "caption": "Jebel Irhoud 1 號頭骨複製品，Jonathan Chen，CC BY-SA 4.0",
-        "url": "https://commons.wikimedia.org/wiki/File:Jebel_Irhoud-1_NMNH.jpg"
-      }
-    ],
-    "in_comparator": false,
+    "image": "assets/images/species_jebel_irhoud.webp",
     "sources": [
       {
         "title": "Hublin, J.-J., et al. (2017). New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens. Nature",
@@ -2149,9 +2135,33 @@
         "url": "https://www.ucdavis.edu/news/moroccan-fossils-show-human-ancestors-diet-game"
       },
       {
-        "title": "Quaternary Science Reviews：Jebel Irhoud 化石測年與人類演化回顧",
+        "title": "ScienceDirect：化石測年與人類演化研究回顧",
         "url": "https://www.sciencedirect.com/science/article/pii/S0277379123004274"
+      },
+      {
+        "title": "Wikimedia Commons: Homo sapiens sapiens (Fundort Jebel Irhoud Marokko).jpg（Neanderthal-Museum, Mettmann）",
+        "url": "https://commons.wikimedia.org/wiki/File:Homo_sapiens_sapiens_(Fundort_Jebel_Irhoud_Marokko).jpg"
+      },
+      {
+        "title": "Wikimedia Commons: Jebel Irhoud-1 NMNH.jpg（Jonathan Chen）",
+        "url": "https://commons.wikimedia.org/wiki/File:Jebel_Irhoud-1_NMNH.jpg"
       }
-    ]
+    ],
+    "in_comparator": false,
+    "photos": [
+      {
+        "src": "assets/images/species/jebel_irhoud_model.webp",
+        "alt": "Neanderthal Museum 依 Jebel Irhoud 化石製作的早期智人生活復原像",
+        "caption": "生活復原像（模型），Neanderthal-Museum, Mettmann，CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Homo_sapiens_sapiens_(Fundort_Jebel_Irhoud_Marokko).jpg"
+      },
+      {
+        "src": "assets/images/species/jebel_irhoud_skull.webp",
+        "alt": "Jebel Irhoud 1 號頭骨複製品",
+        "caption": "Jebel Irhoud 1 號頭骨複製品，Jonathan Chen，CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Jebel_Irhoud-1_NMNH.jpg"
+      }
+    ],
+    "side": "right"
   }
 ]
