@@ -433,7 +433,7 @@
  },
  {
   "id": "q009",
-  "statement": "雙冠龍會噴毒液，脖子上還有褶傘",
+  "statement": "雙冠龍會噴毒液，脖子上有鮮艷的褶傘",
   "answer": false,
   "category": "常見恐龍",
   "difficulty": "進階",
@@ -796,127 +796,6 @@
    "human_edit": "未修改"
   },
   "candidate_id": "c017"
- },
- {
-  "id": "q014",
-  "statement": "劍龍的背骨板沒有跟脊椎連接",
-  "answer": true,
-  "category": "常見恐龍",
-  "difficulty": "進階",
-  "explanation": "劍龍的骨板長在皮膚裡，沒有接在骨骼上，沿著脊椎交錯排列（可能是用來警告掠食者、辨認同類或調節體溫）。",
-  "source_label": "Natural History Museum、Prehistoric Museum, Utah State University Eastern",
-  "sources": [
-   {
-    "label": "Natural History Museum",
-    "title": "Natural History Museum, Dino Directory: Stegosaurus",
-    "url": "https://www.nhm.ac.uk/discover/dino-directory/stegosaurus.html"
-   },
-   {
-    "label": "Prehistoric Museum, Utah State University Eastern",
-    "title": "Prehistoric Museum, Utah State University Eastern: Stegosaurus stenops exhibit handout",
-    "url": "https://eastern.usu.edu/prehistoric-museum/_files/exhibits/handout-stegosaurus.pdf"
-   }
-  ],
-  "generation_log": {
-   "source_doc_id": "doc_stegosaurus",
-   "draft": {
-    "statement": "劍龍的腦只有李子大小。",
-    "answer": true,
-    "explanation": "這句敘述屬實，劍龍的大腦體積非常小，只有李子大小。資料明確寫道劍龍的腦只有李子大小，顯示牠的腦容量遠小於許多其他動物。",
-    "quote": "劍龍的腦只有李子大小。"
-   },
-   "attempts": [
-    {
-     "gen": {
-      "statement": "劍龍的腦只有李子大小。",
-      "answer": true,
-      "explanation": "這句敘述屬實，劍龍的大腦體積非常小，只有李子大小。資料明確寫道劍龍的腦只有李子大小，顯示牠的腦容量遠小於許多其他動物。",
-      "quote": "劍龍的腦只有李子大小。",
-      "source_doc_id": "doc_stegosaurus",
-      "card_title": "劍龍的腦真的只有李子大小嗎？",
-      "difficulty": "入門"
-     },
-     "gen_ms": 10343,
-     "gen_tokens": 1927,
-     "review": {
-      "verdict": "fail",
-      "reasons": [
-       "1. answer_correct：資料中確實寫有「劍龍的腦只有李子大小」，與答案一致。",
-       "2. quote_found：引用的句子完整出現在資料中。",
-       "3. unambiguous：敘述語意單一，無歧義。",
-       "4. readable：語句通順，易於理解。",
-       "5. worthwhile：此說法僅為一個平淡的數值描述，缺乏驚奇或學習價值，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。"
-      ],
-      "checks": {
-       "answer_correct": true,
-       "quote_found": true,
-       "unambiguous": true,
-       "readable": true,
-       "worthwhile": false
-      }
-     },
-     "review_ms": 938,
-     "review_tokens": 1877
-    },
-    {
-     "gen": {
-      "statement": "劍龍的背骨板長在皮膚裡，未接骨骼。",
-      "answer": true,
-      "explanation": "這句敘述屬實。資料指出「骨板長在皮膚裡、沒有接在骨骼上」，說明劍龍的背部骨板並非直接連接到骨骼，而是嵌在皮膚裡。這與我們常見的「骨板像盔甲」印象不同。",
-      "quote": "背上骨板：骨板長在皮膚裡、沒有接在骨骼上，沿脊椎交錯排列；可能用來警告掠食者、辨認同類或調節體溫。",
-      "source_doc_id": "doc_stegosaurus",
-      "card_title": "劍龍背上的骨板真的不接骨骼嗎？",
-      "difficulty": "入門"
-     },
-     "gen_ms": 17303,
-     "gen_tokens": 3035,
-     "review": {
-      "verdict": "pass",
-      "reasons": [
-       "answer_correct: 資料明確說明骨板長在皮膚裡、未接骨骼，與答案一致。",
-       "quote_found: 引用文字逐字出現在資料中，且支持判斷。",
-       "unambiguous: 語句表達清晰，無多重解讀。",
-       "readable: 句子通順，解釋與答案相符。",
-       "worthwhile: 這個結構性事實對一般人來說較不常見，具備教育意義。"
-      ],
-      "checks": {
-       "answer_correct": true,
-       "quote_found": true,
-       "unambiguous": true,
-       "readable": true,
-       "worthwhile": true
-      }
-     },
-     "review_ms": 1044,
-     "review_tokens": 2093
-    }
-   ],
-   "reviews": [
-    {
-     "verdict": "fail",
-     "reasons": [
-      "1. answer_correct：資料中確實寫有「劍龍的腦只有李子大小」，與答案一致。",
-      "2. quote_found：引用的句子完整出現在資料中。",
-      "3. unambiguous：敘述語意單一，無歧義。",
-      "4. readable：語句通順，易於理解。",
-      "5. worthwhile：此說法僅為一個平淡的數值描述，缺乏驚奇或學習價值，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。"
-     ]
-    },
-    {
-     "verdict": "pass",
-     "reasons": [
-      "answer_correct: 資料明確說明骨板長在皮膚裡、未接骨骼，與答案一致。",
-      "quote_found: 引用文字逐字出現在資料中，且支持判斷。",
-      "unambiguous: 語句表達清晰，無多重解讀。",
-      "readable: 句子通順，解釋與答案相符。",
-      "worthwhile: 這個結構性事實對一般人來說較不常見，具備教育意義。"
-     ]
-    }
-   ],
-   "source_excerpt": "背上骨板：骨板長在皮膚裡、沒有接在骨骼上，沿脊椎交錯排列；可能用來警告掠食者、辨認同類或調節體溫。",
-   "human_edit": "敘述由「劍龍的背骨板長在皮膚裡，未接骨骼。」改為「劍龍的背骨板沒有跟脊椎連接」，解釋與標題依修改後的敘述重寫"
-  },
-  "candidate_id": "c018"
  },
  {
   "id": "q015",
@@ -1935,85 +1814,6 @@
   "candidate_id": "c035"
  },
  {
-  "id": "q028",
-  "statement": "厚頭龍確定會用頭互相衝撞。",
-  "answer": false,
-  "category": "常見恐龍",
-  "difficulty": "專家",
-  "explanation": "有研究發現約 22% 的成年厚頭龍頭頂有癒合的傷痕，所以牠們可能會撞頭；但也有學者認為牠們撞的是對方的側腹，或頭頂只是拿來展示，到現在還沒有定論。",
-  "source_label": "National Geographic、Natural History Museum",
-  "sources": [
-   {
-    "label": "National Geographic",
-    "title": "National Geographic (2013). Butting heads over skull injuries and dinosaur head-butts",
-    "url": "https://www.nationalgeographic.com/science/article/butting-heads-over-skull-injuries-and-dinosaur-head-butts"
-   },
-   {
-    "label": "Natural History Museum",
-    "title": "Natural History Museum, Dino Directory: Pachycephalosaurus",
-    "url": "https://www.nhm.ac.uk/discover/dino-directory/pachycephalosaurus.html"
-   }
-  ],
-  "generation_log": {
-   "source_doc_id": "doc_pachycephalosaurus",
-   "draft": {
-    "statement": "厚頭龍確定會用頭互相衝撞。",
-    "answer": false,
-    "explanation": "這個說法是錯誤的。雖然有研究發現約 22% 的成熟圓頂有癒合傷痕，支持可能的頭部衝撞，但也有學者認為牠們可能撞擊側腹或僅用圓頂作展示，至今仍無定論。",
-    "quote": "常見的錯誤說法是「厚頭龍確定會用頭互相衝撞」；事實上，研究發現約 22% 的成熟圓頂有癒合的傷痕，平頭的個體沒有，研究者認為支持互撞；但也有學者認為牠們撞的是對方側腹，或圓頂主要用來展示，至今仍有爭議。"
-   },
-   "attempts": [
-    {
-     "gen": {
-      "statement": "厚頭龍確定會用頭互相衝撞。",
-      "answer": false,
-      "explanation": "這個說法是錯誤的。雖然有研究發現約 22% 的成熟圓頂有癒合傷痕，支持可能的頭部衝撞，但也有學者認為牠們可能撞擊側腹或僅用圓頂作展示，至今仍無定論。",
-      "quote": "常見的錯誤說法是「厚頭龍確定會用頭互相衝撞」；事實上，研究發現約 22% 的成熟圓頂有癒合的傷痕，平頭的個體沒有，研究者認為支持互撞；但也有學者認為牠們撞的是對方側腹，或圓頂主要用來展示，至今仍有爭議。",
-      "source_doc_id": "doc_pachycephalosaurus",
-      "card_title": "厚頭龍真的會用頭互相衝撞嗎？",
-      "difficulty": "入門"
-     },
-     "gen_ms": 13528,
-     "gen_tokens": 2209,
-     "review": {
-      "verdict": "pass",
-      "reasons": [
-       "答案與資料一致，說法為錯誤。",
-       "引用文字完整出現在資料中。",
-       "敘述無歧義。",
-       "語句通順易懂。",
-       "題目針對常見誤解，具備教育價值。"
-      ],
-      "checks": {
-       "answer_correct": true,
-       "quote_found": true,
-       "unambiguous": true,
-       "readable": true,
-       "worthwhile": true
-      }
-     },
-     "review_ms": 1230,
-     "review_tokens": 2158
-    }
-   ],
-   "reviews": [
-    {
-     "verdict": "pass",
-     "reasons": [
-      "答案與資料一致，說法為錯誤。",
-      "引用文字完整出現在資料中。",
-      "敘述無歧義。",
-      "語句通順易懂。",
-      "題目針對常見誤解，具備教育價值。"
-     ]
-    }
-   ],
-   "source_excerpt": "常見的錯誤說法是「厚頭龍確定會用頭互相衝撞」；事實上，研究發現約 22% 的成熟圓頂有癒合的傷痕，平頭的個體沒有，研究者認為支持互撞；但也有學者認為牠們撞的是對方側腹，或圓頂主要用來展示，至今仍有爭議。",
-   "human_edit": "未修改"
-  },
-  "candidate_id": "c037"
- },
- {
   "id": "q029",
   "statement": "三角龍的重量可能只比大象重一點。",
   "answer": true,
@@ -2639,72 +2439,6 @@
    "human_edit": "敘述由「菊石從泥盆紀到白堊紀，同時代恐龍。」改為「菊石從泥盆紀到白堊紀都一直存在。」，解釋與標題依修改後的敘述重寫"
   },
   "candidate_id": "c046"
- },
- {
-  "id": "q036",
-  "statement": "鳥類祖先在白堊紀就失去牙齒了。",
-  "answer": true,
-  "category": "其他古生物",
-  "difficulty": "專家",
-  "explanation": "現代鳥類的共同祖先在約 1.16 億年前，也就是白堊紀，就失去了牙齒，改用角質喙和砂囊處理食物。",
-  "source_label": "Meredith 等人 (2014)",
-  "sources": [
-   {
-    "label": "Meredith 等人 (2014)",
-    "title": "Meredith, R. W., Zhang, G., Gilbert, M. T. P., Jarvis, E. D., & Springer, M. S. (2014). Evidence for a single loss of mineralized teeth in the common avian ancestor. Science, 346(6215), 1254390",
-    "url": "https://doi.org/10.1126/science.1254390"
-   }
-  ],
-  "generation_log": {
-   "source_doc_id": "doc_modern_bird",
-   "draft": {
-    "statement": "現代鳥類祖先在1.16億年前失去牙齒。",
-    "answer": true,
-    "explanation": "這是真的。資料指出現代鳥類的共同祖先在約1.16億年前已經失去了牙齒，改以角質喙和砂囊處理食物。這說明鳥類在很久以前就已經不再長牙。",
-    "quote": "現代鳥類的共同祖先在約 1.16 億年前就失去了牙齒，改用角質喙和砂囊處理食物。"
-   },
-   "attempts": [
-    {
-     "gen": {
-      "statement": "現代鳥類祖先在1.16億年前失去牙齒。",
-      "answer": true,
-      "explanation": "這是真的。資料指出現代鳥類的共同祖先在約1.16億年前已經失去了牙齒，改以角質喙和砂囊處理食物。這說明鳥類在很久以前就已經不再長牙。",
-      "quote": "現代鳥類的共同祖先在約 1.16 億年前就失去了牙齒，改用角質喙和砂囊處理食物。",
-      "source_doc_id": "doc_modern_bird",
-      "card_title": "鳥類祖先真的沒牙齒嗎？",
-      "difficulty": "入門"
-     },
-     "gen_ms": 10151,
-     "gen_tokens": 1860,
-     "review": {
-      "verdict": "pass",
-      "reasons": [
-       "答案與資料一致，引用文字完整且正確，敘述無歧義，語句通順且解釋符合答案，題目內容具備學習價值。"
-      ],
-      "checks": {
-       "answer_correct": true,
-       "quote_found": true,
-       "unambiguous": true,
-       "readable": true,
-       "worthwhile": true
-      }
-     },
-     "review_ms": 640,
-     "review_tokens": 1555
-    }
-   ],
-   "reviews": [
-    {
-     "verdict": "pass",
-     "reasons": [
-      "答案與資料一致，引用文字完整且正確，敘述無歧義，語句通順且解釋符合答案，題目內容具備學習價值。"
-     ]
-    }
-   ],
-   "source_excerpt": "現代鳥類的共同祖先在約 1.16 億年前就失去了牙齒，改用角質喙和砂囊處理食物。",
-   "human_edit": "敘述由「現代鳥類祖先在1.16億年前失去牙齒。」改為「鳥類祖先在白堊紀就失去牙齒了。」，解釋與標題依修改後的敘述重寫"
-  },
-  "candidate_id": "c047"
  },
  {
   "id": "q037",
@@ -3601,106 +3335,6 @@
   "candidate_id": "c061"
  },
  {
-  "id": "q048",
-  "statement": "蜻蜓的捕獲率高達95%",
-  "answer": true,
-  "category": "其他古生物",
-  "difficulty": "專家",
-  "explanation": "2013 年的研究顯示蜻蜓在飛行中能捕捉約 95% 的獵物，遠高於貓頭鷹、隼、鷹等猛禽的約 25% 捕獲率，令人驚訝。好棒。",
-  "source_label": "Smithsonian Magazine",
-  "sources": [
-   {
-    "label": "Smithsonian Magazine",
-    "title": "Smithsonian Magazine: 14 fun facts about dragonflies",
-    "url": "https://www.smithsonianmag.com/science-nature/14-fun-facts-about-dragonflies-96882693/"
-   }
-  ],
-  "generation_log": {
-   "source_doc_id": "doc_dragonfly",
-   "draft": {
-    "statement": "蜻蜓成蟲只活約一個月。",
-    "answer": true,
-    "explanation": "這句話屬實。資料指出蜻蜓成蟲的壽命大約只有一個月，雖然牠們的幼蟲期可以長達數月甚至數年。",
-    "quote": "蜻蜓成蟲只活大約一個月，但住在水裡的幼蟲期可以從幾個月到好幾年。"
-   },
-   "attempts": [
-    {
-     "gen": {
-      "statement": "蜻蜓成蟲只活約一個月。",
-      "answer": true,
-      "explanation": "這句話屬實。資料指出蜻蜓成蟲的壽命大約只有一個月，雖然牠們的幼蟲期可以長達數月甚至數年。",
-      "quote": "蜻蜓成蟲只活大約一個月，但住在水裡的幼蟲期可以從幾個月到好幾年。",
-      "source_doc_id": "doc_dragonfly",
-      "card_title": "蜻蜓成蟲真的只活一個月嗎？",
-      "difficulty": "入門"
-     },
-     "gen_ms": 11280,
-     "gen_tokens": 2152,
-     "review": {
-      "verdict": "fail",
-      "reasons": [
-       "此題僅測試一個平淡的數字事實（成蟲壽命約一個月），並無任何令人意外或具挑戰性的內容，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。其他檢查項目均通過。"
-      ],
-      "checks": {
-       "answer_correct": true,
-       "quote_found": true,
-       "unambiguous": true,
-       "readable": true,
-       "worthwhile": false
-      }
-     },
-     "review_ms": 1317,
-     "review_tokens": 1760
-    },
-    {
-     "gen": {
-      "statement": "蜻蜓的捕獲率高達95%",
-      "answer": true,
-      "explanation": "這句話屬實。2013 年的研究顯示蜻蜓在飛行中能捕捉約 95% 的獵物，遠高於貓頭鷹、隼、鷹等猛禽的約 25% 捕獲率，令人驚訝。",
-      "quote": "2013 年的研究中，蜻蜓捕到了約 95% 的獵物；貓頭鷹、隼、鷹這類猛禽只能抓到約 25%",
-      "source_doc_id": "doc_dragonfly",
-      "card_title": "蜻蜓真的能抓到95%的獵物嗎？",
-      "difficulty": "入門"
-     },
-     "gen_ms": 8806,
-     "gen_tokens": 2317,
-     "review": {
-      "verdict": "pass",
-      "reasons": [
-       "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋與答案相符，題目內容具備實質性且一般人可能不熟悉，符合題目價值標準。"
-      ],
-      "checks": {
-       "answer_correct": true,
-       "quote_found": true,
-       "unambiguous": true,
-       "readable": true,
-       "worthwhile": true
-      }
-     },
-     "review_ms": 631,
-     "review_tokens": 1570
-    }
-   ],
-   "reviews": [
-    {
-     "verdict": "fail",
-     "reasons": [
-      "此題僅測試一個平淡的數字事實（成蟲壽命約一個月），並無任何令人意外或具挑戰性的內容，符合「真題如果只是平淡的數字資料、沒有任何令人意外之處，也判為 false」的規則。其他檢查項目均通過。"
-     ]
-    },
-    {
-     "verdict": "pass",
-     "reasons": [
-      "答案與資料一致，引用正確且完整，敘述無歧義，語句通順且解釋與答案相符，題目內容具備實質性且一般人可能不熟悉，符合題目價值標準。"
-     ]
-    }
-   ],
-   "source_excerpt": "2013 年的研究中，蜻蜓捕到了約 95% 的獵物；貓頭鷹、隼、鷹這類猛禽只能抓到約 25%",
-   "human_edit": "未修改"
-  },
-  "candidate_id": "c062"
- },
- {
   "id": "q049",
   "statement": "蟑螂與恐龍同時代。",
   "answer": true,
@@ -4089,80 +3723,6 @@
    "human_edit": "未修改"
   },
   "candidate_id": "c072"
- },
- {
-  "id": "q056",
-  "statement": "太古宙的太陽亮度只有現在的 75–80%。",
-  "answer": true,
-  "category": "時代知識",
-  "difficulty": "專家",
-  "explanation": "太古宙時太陽的亮度只有現在的 75–80%；當時大氣幾乎沒有游離氧。",
-  "source_label": "Wikipedia",
-  "sources": [
-   {
-    "label": "Wikipedia",
-    "title": "Wikipedia: Archean",
-    "url": "https://en.wikipedia.org/wiki/Archean"
-   }
-  ],
-  "generation_log": {
-   "source_doc_id": "doc_archean",
-   "draft": {
-    "statement": "太古宙的太陽亮度只有現在的50%。",
-    "answer": false,
-    "explanation": "這句敘述是假的。資料顯示太古宙時太陽的亮度只有現在的75–80%，遠高於50%。因此說只有50%是不正確的。",
-    "quote": "氣候：當時太陽的亮度只有現在的 75–80%；大氣幾乎沒有游離氧，氧氣濃度不到現在的 0.001%。"
-   },
-   "attempts": [
-    {
-     "gen": {
-      "statement": "太古宙的太陽亮度只有現在的50%。",
-      "answer": false,
-      "explanation": "這句敘述是假的。資料顯示太古宙時太陽的亮度只有現在的75–80%，遠高於50%。因此說只有50%是不正確的。",
-      "quote": "氣候：當時太陽的亮度只有現在的 75–80%；大氣幾乎沒有游離氧，氧氣濃度不到現在的 0.001%。",
-      "source_doc_id": "doc_archean",
-      "card_title": "太古宙太陽亮度只有50%嗎？",
-      "difficulty": "入門"
-     },
-     "gen_ms": 10112,
-     "gen_tokens": 1874,
-     "review": {
-      "verdict": "pass",
-      "reasons": [
-       "answer_correct：資料明確指出太陽亮度為75–80%，與50%相違，答案為false正確。",
-       "quote_found：引用文字與資料完全一致。",
-       "unambiguous：敘述語意清晰，無歧義。",
-       "readable：語句通順，解釋與答案一致。",
-       "worthwhile：此數值誤差具實質性，易被誤信，題目具教育價值。"
-      ],
-      "checks": {
-       "answer_correct": true,
-       "quote_found": true,
-       "unambiguous": true,
-       "readable": true,
-       "worthwhile": true
-      }
-     },
-     "review_ms": 1215,
-     "review_tokens": 1446
-    }
-   ],
-   "reviews": [
-    {
-     "verdict": "pass",
-     "reasons": [
-      "answer_correct：資料明確指出太陽亮度為75–80%，與50%相違，答案為false正確。",
-      "quote_found：引用文字與資料完全一致。",
-      "unambiguous：敘述語意清晰，無歧義。",
-      "readable：語句通順，解釋與答案一致。",
-      "worthwhile：此數值誤差具實質性，易被誤信，題目具教育價值。"
-     ]
-    }
-   ],
-   "source_excerpt": "氣候：當時太陽的亮度只有現在的 75–80%；大氣幾乎沒有游離氧，氧氣濃度不到現在的 0.001%。",
-   "human_edit": "敘述由「太古宙的太陽亮度只有現在的50%。」改為「太古宙的太陽亮度只有現在的 75–80%。」，解釋與標題依修改後的敘述重寫"
-  },
-  "candidate_id": "c076"
  },
  {
   "id": "q057",
@@ -4571,80 +4131,6 @@
    "human_edit": "敘述由「寒武紀的氣候是冰河期，二氧化碳濃度極低。」改為「寒武紀的氣候是冰河期」，解釋與標題依修改後的敘述重寫"
   },
   "candidate_id": "c093"
- },
- {
-  "id": "q063",
-  "statement": "泥盆紀被稱為「魚類時代」。",
-  "answer": true,
-  "category": "時代知識",
-  "difficulty": "進階",
-  "explanation": "泥盆紀常被稱為「魚類時代」，因為那段時間海洋中魚類多樣化達到高峰。",
-  "source_label": "Encyclopaedia Britannica",
-  "sources": [
-   {
-    "label": "Encyclopaedia Britannica",
-    "title": "Encyclopaedia Britannica: Devonian Period",
-    "url": "https://www.britannica.com/science/Devonian-Period"
-   }
-  ],
-  "generation_log": {
-   "source_doc_id": "doc_devonian",
-   "draft": {
-    "statement": "泥盆紀被稱為「魚類時代」。",
-    "answer": true,
-    "explanation": "這個說法屬實。泥盆紀常被稱為「魚類時代」，因為那段時間海洋中魚類多樣化達到高峰。此稱呼反映了該紀的主要生物特徵。",
-    "quote": "泥盆紀有時被稱為「魚類時代」。"
-   },
-   "attempts": [
-    {
-     "gen": {
-      "statement": "泥盆紀被稱為「魚類時代」。",
-      "answer": true,
-      "explanation": "這個說法屬實。泥盆紀常被稱為「魚類時代」，因為那段時間海洋中魚類多樣化達到高峰。此稱呼反映了該紀的主要生物特徵。",
-      "quote": "泥盆紀有時被稱為「魚類時代」。",
-      "source_doc_id": "doc_devonian",
-      "card_title": "泥盆紀真的被稱為魚類時代嗎？",
-      "difficulty": "入門"
-     },
-     "gen_ms": 12338,
-     "gen_tokens": 1532,
-     "review": {
-      "verdict": "pass",
-      "reasons": [
-       "答案正確，資料中明確說明泥盆紀有時被稱為「魚類時代」",
-       "引用文字「泥盆紀有時被稱為「魚類時代」」完整出現在資料中",
-       "敘述「泥盆紀被稱為「魚類時代」」語意清晰，無歧義",
-       "敘述與解釋均為通順的繁體中文，易於理解",
-       "此題為真題且提供有意義的知識點，值得作為測驗"
-      ],
-      "checks": {
-       "answer_correct": true,
-       "quote_found": true,
-       "unambiguous": true,
-       "readable": true,
-       "worthwhile": true
-      }
-     },
-     "review_ms": 1735,
-     "review_tokens": 2311
-    }
-   ],
-   "reviews": [
-    {
-     "verdict": "pass",
-     "reasons": [
-      "答案正確，資料中明確說明泥盆紀有時被稱為「魚類時代」",
-      "引用文字「泥盆紀有時被稱為「魚類時代」」完整出現在資料中",
-      "敘述「泥盆紀被稱為「魚類時代」」語意清晰，無歧義",
-      "敘述與解釋均為通順的繁體中文，易於理解",
-      "此題為真題且提供有意義的知識點，值得作為測驗"
-     ]
-    }
-   ],
-   "source_excerpt": "泥盆紀有時被稱為「魚類時代」。",
-   "human_edit": "未修改"
-  },
-  "candidate_id": "c101"
  },
  {
   "id": "q064",
@@ -5817,11 +5303,11 @@
  },
  {
   "id": "q081",
-  "statement": "最古老的智人化石在非洲被發現。",
+  "statement": "最古老的智人化石只有大約31萬年歷史。",
   "answer": true,
   "category": "時代知識",
   "difficulty": "入門",
-  "explanation": "真的。已知最古老的智人化石出土於非洲摩洛哥的伊羅島山，約 31.5 萬年前。",
+  "explanation": "已知最古老的智人化石出土於非洲摩洛哥的伊羅島山，大約 31.5 萬年前。和存在了 1 億多年的恐龍比起來，人類還很年輕。",
   "source_label": "Richter 等人 (2017)、Hublin 等人 (2017)、Nature News",
   "sources": [
    {
@@ -6372,5 +5858,191 @@
    "human_edit": "人工新增"
   },
   "candidate_id": null
+ },
+ {
+  "id": "q095",
+  "statement": "暴龍跑得比汽車還快。",
+  "answer": false,
+  "category": "常見恐龍",
+  "difficulty": "入門",
+  "explanation": "成年暴龍最快每小時大約 16–22 公里，只比人跑得快一點。電影裡追著吉普車跑的暴龍，現實中應該追不上。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Debunking dinosaur myths and movie misconceptions",
+    "url": "https://nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Tyrannosaurus",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  }
+ },
+ {
+  "id": "q096",
+  "statement": "中龍的化石曾經被當成鍋蓋用。",
+  "answer": true,
+  "category": "其他古生物",
+  "difficulty": "專家",
+  "explanation": "南非有一件中龍的正模標本，曾經被人拿去蓋鍋子。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Mesosaurus",
+    "url": "https://en.wikipedia.org/wiki/Mesosaurus"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  }
+ },
+ {
+  "id": "q097",
+  "statement": "腕龍會把葉子嚼碎再吞下去。",
+  "answer": false,
+  "category": "常見恐龍",
+  "difficulty": "進階",
+  "explanation": "腕龍不會咀嚼，吃進嘴裡的葉子是整個吞下去的。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Brachiosaurus",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/brachiosaurus.html"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  }
+ },
+ {
+  "id": "q098",
+  "statement": "早期歐洲學者看到鴨嘴獸標本時，很多人以為是假造的。",
+  "answer": true,
+  "category": "其他古生物",
+  "difficulty": "入門",
+  "explanation": "鴨嘴巴、海狸尾巴、會下蛋又會餵奶，早期的歐洲博物學家看到標本時困惑到很多人以為是有人拼湊出來的假貨。",
+  "source_label": "Australian Museum",
+  "sources": [
+   {
+    "label": "Australian Museum",
+    "title": "Australian Museum: Platypus",
+    "url": "https://australian.museum/learn/animals/mammals/platypus/"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  }
+ },
+ {
+  "id": "q099",
+  "statement": "三角龍的化石第一次被發現時，被當成古代野牛。",
+  "answer": true,
+  "category": "常見恐龍",
+  "difficulty": "專家",
+  "explanation": "1887 年 Marsh 拿到一對角的化石，以為是古代野牛，取名「高角野牛」；兩年後才發現是恐龍，改名三角龍，意思是「三隻角的臉」。",
+  "source_label": "Natural History Museum、American Museum of Natural History",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Triceratops",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html"
+   },
+   {
+    "label": "American Museum of Natural History",
+    "title": "American Museum of Natural History, OLogy: Triceratops horridus",
+    "url": "https://www.amnh.org/explore/ology/ology-cards/010-triceratops-horridus"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  }
+ },
+ {
+  "id": "q100",
+  "statement": "暴龍每隻手有三根手指。",
+  "answer": false,
+  "category": "常見恐龍",
+  "difficulty": "進階",
+  "explanation": "暴龍每隻手只有兩根手指。",
+  "source_label": "Natural History Museum",
+  "sources": [
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum: Debunking dinosaur myths and movie misconceptions",
+    "url": "https://nhm.ac.uk/discover/debunking-dinosaur-myths-and-movie-misconceptions.html"
+   },
+   {
+    "label": "Natural History Museum",
+    "title": "Natural History Museum, Dino Directory: Tyrannosaurus",
+    "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  }
+ },
+ {
+  "id": "q101",
+  "statement": "早期的鯨魚有四條腿。",
+  "answer": true,
+  "category": "其他古生物",
+  "difficulty": "進階",
+  "explanation": "約 5000 萬年前的巴基鯨是早期的鯨魚，牠有四條功能完整的長腿，和後來所有的鯨都不一樣。",
+  "source_label": "Wikipedia",
+  "sources": [
+   {
+    "label": "Wikipedia",
+    "title": "Wikipedia: Pakicetus",
+    "url": "https://en.wikipedia.org/wiki/Pakicetus"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  }
+ },
+ {
+  "id": "q102",
+  "statement": "中世紀的人把鯊魚牙齒化石當成龍的舌頭。",
+  "answer": true,
+  "category": "其他古生物",
+  "difficulty": "入門",
+  "explanation": "中世紀的人看到三角形的鯊魚牙齒化石，以為那是石化的龍舌頭。",
+  "source_label": "Smithsonian Ocean",
+  "sources": [
+   {
+    "label": "Smithsonian Ocean",
+    "title": "Smithsonian Ocean: Sharks",
+    "url": "https://ocean.si.edu/ocean-life/sharks-rays/sharks"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  }
+ },
+ {
+  "id": "q103",
+  "statement": "人類養雞的歷史超過一萬年。",
+  "answer": false,
+  "category": "其他古生物",
+  "difficulty": "進階",
+  "explanation": "雞大約 3500 年前才在泰國中部被馴化，可能是被稻米和小米田吸引到人類身邊。",
+  "source_label": "Peters 等人 (2022)",
+  "sources": [
+   {
+    "label": "Peters 等人 (2022)",
+    "title": "Peters, J., et al. (2022). The biocultural origins and dispersal of domestic chickens. PNAS, 119(24), e2121978119",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9214543"
+   }
+  ],
+  "generation_log": {
+   "human_edit": "人工新增"
+  }
  }
 ]

@@ -5104,7 +5104,7 @@
   {
     "id": "doc_modern_bird",
     "title": "現代鳥類",
-    "content": "現代鳥類（Neornithes）\n生存年代：69 百萬年前至現在。\n體重：2–2.7 公斤。\n食性：雜食，以雞為例：祖先紅原雞是雜食性。\n棲地：幾乎遍布地球各地，從極地冰帽到熱帶森林。\n化石發現地：南極洲維加島。\n羽毛：羽毛是鳥類和其他動物最主要的區別。\n沒有牙齒的喙：用角質喙和砂囊取代牙齒處理食物。\n翅膀：前肢變成翅膀。\n「奇蹟雞」Asteriornis 生活在約 6670 萬年前，不到 100 萬年後小行星就撞上地球；牠的頭骨同時有雞和鴨的特徵。\n最古老的現代鳥類 Vegavis 約 6900 萬年前住在南極，會潛水抓魚。\n現代鳥類的共同祖先在約 1.16 億年前就失去了牙齒，改用角質喙和砂囊處理食物。\n現存鳥類超過 10,400 種。\n雞約 3500 年前才在泰國中部被馴化，可能是被稻米和小米田吸引到人類身邊。\n常見的錯誤說法是「雞是暴龍的後代」；事實上，2007 年從暴龍化石萃取的膠原蛋白片段，和雞的序列最接近，但這只表示兩者是親戚；後續研究把暴龍放在鱷魚和雞、鴕鳥之間，暴龍是鳥類的遠親，不是祖先。\n鳥類是由獸腳類恐龍演化而來的，今天的鳥就是活著的恐龍。",
+    "content": "現代鳥類（Neornithes）\n生存年代：69 百萬年前至現在。\n體長：約 30 公分。\n體重：約 394 公克。\n食性：雜食，以雞為例：祖先紅原雞是雜食性。\n棲地：幾乎遍布地球各地，從極地冰帽到熱帶森林。\n化石發現地：南極洲維加島。\n羽毛：羽毛是鳥類和其他動物最主要的區別。\n沒有牙齒的喙：用角質喙和砂囊取代牙齒處理食物。\n翅膀：前肢變成翅膀。\n「奇蹟雞」Asteriornis 生活在約 6670 萬年前，不到 100 萬年後小行星就撞上地球；牠的頭骨同時有雞和鴨的特徵。\n最古老的現代鳥類 Vegavis 約 6900 萬年前住在南極，會潛水抓魚。\n現代鳥類的共同祖先在約 1.16 億年前就失去了牙齒，改用角質喙和砂囊處理食物。\n現存鳥類超過 10,400 種。\n雞約 3500 年前才在泰國中部被馴化，可能是被稻米和小米田吸引到人類身邊。\n常見的錯誤說法是「雞是暴龍的後代」；事實上，2007 年從暴龍化石萃取的膠原蛋白片段，和雞的序列最接近，但這只表示兩者是親戚；後續研究把暴龍放在鱷魚和雞、鴕鳥之間，暴龍是鳥類的遠親，不是祖先。\n鳥類是由獸腳類恐龍演化而來的，今天的鳥就是活著的恐龍。",
     "lines": [
       {
         "text": "現代鳥類（Neornithes）",
@@ -5120,15 +5120,24 @@
         ]
       },
       {
-        "text": "體重：2–2.7 公斤。",
+        "text": "體長：約 30 公分。",
         "sources": [
           {
-            "title": "Oklahoma State University, Breeds of Livestock: Leghorn chickens（原文單位為磅：公雞 6 磅、母雞 4.5 磅）",
-            "url": "https://breeds.okstate.edu/poultry/chickens/leghorn-chickens.html"
+            "title": "NL Times (2020). Oldest known fossil of a modern bird found in Maastricht",
+            "url": "https://nltimes.nl/2020/03/19/oldest-known-fossil-modern-bird-found-maastricht"
+          }
+        ]
+      },
+      {
+        "text": "體重：約 394 公克。",
+        "sources": [
+          {
+            "title": "Wikipedia: Asteriornis（引用 Field, D. J., et al. (2020). Late Cretaceous neornithine from Europe illuminates the origins of crown birds. Nature, 579, 397–401）",
+            "url": "https://en.wikipedia.org/wiki/Asteriornis"
           },
           {
-            "title": "The Livestock Conservancy: Leghorn chicken（原文單位為磅：公雞 6 磅、母雞 4.5 磅）",
-            "url": "https://livestockconservancy.org/leghorn-chicken/"
+            "title": "CBC News (2020). 'Wonderchicken' is the oldest modern bird ever found（報導 Field, D. J., et al. (2020). Nature）",
+            "url": "https://www.cbc.ca/news/science/oldest-modern-bird-1.5502581"
           }
         ]
       },
@@ -5330,6 +5339,22 @@
       {
         "title": "Paleobiology Database 採集點 233507：Sandwich Bluff, Cape Lamb (SBM 8)",
         "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=233507"
+      },
+      {
+        "title": "Wikipedia: Asteriornis（引用 Field, D. J., et al. (2020). Late Cretaceous neornithine from Europe illuminates the origins of crown birds. Nature, 579, 397–401）",
+        "url": "https://en.wikipedia.org/wiki/Asteriornis"
+      },
+      {
+        "title": "CBC News (2020). 'Wonderchicken' is the oldest modern bird ever found（報導 Field, D. J., et al. (2020). Nature）",
+        "url": "https://www.cbc.ca/news/science/oldest-modern-bird-1.5502581"
+      },
+      {
+        "title": "NL Times (2020). Oldest known fossil of a modern bird found in Maastricht",
+        "url": "https://nltimes.nl/2020/03/19/oldest-known-fossil-modern-bird-found-maastricht"
+      },
+      {
+        "title": "Field, D. J., Benito, J., Chen, A., Jagt, J. W. M., & Ksepka, D. T. (2020). Late Cretaceous neornithine from Europe illuminates the origins of crown birds. Nature, 579, 397–401",
+        "url": "https://doi.org/10.1038/s41586-020-2096-0"
       }
     ]
   },

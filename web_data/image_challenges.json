@@ -1,0 +1,560 @@
+[
+  {
+    "id": "img001",
+    "species": "三葉蟲",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_trilobite_a.webp",
+        "is_correct": true,
+        "desc": "扁平的殼分成三條縱葉，腳藏在殼下",
+        "errors": [],
+        "explanation": "三葉蟲的名字就來自背上三條縱向的「葉」：中間隆起的軸葉，加上左右兩片肋葉。牠的身體很扁，從上面看，腳幾乎都藏在殼底下。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_trilobite_b.webp",
+        "is_correct": false,
+        "desc": "像蝦蟹的甲殼，頭從殼中伸出來",
+        "errors": [
+          "殼像蝦蟹那樣的甲殼，頭從殼中伸出來"
+        ],
+        "explanation": "三葉蟲的頭不是從殼裡伸出來的：頭部就是外骨骼前端一整塊半圓形的頭盾，複眼長在頭盾上，頭、胸、尾三段的殼連成一體。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_trilobite_c.webp",
+        "is_correct": false,
+        "desc": "身體高高隆起，像鼠婦",
+        "errors": [
+          "身體高高隆起，像鼠婦（潮蟲）",
+          "背上看不出三條縱葉"
+        ],
+        "explanation": "三葉蟲的身體扁得像一片葉子，背上清楚分成三條縱帶。鼠婦是現代的甲殼類，和三葉蟲雖然都是節肢動物，關係其實很遠。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "正確圖沿用恐龍歷史時間線的採用版本"
+  },
+  {
+    "id": "img002",
+    "species": "三角龍",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_triceratops_a.webp",
+        "is_correct": true,
+        "desc": "眼上兩隻長角、鼻上一隻角，頸盾邊緣一圈小棘",
+        "errors": [],
+        "explanation": "三角龍的名字就是「三隻角的臉」：眼睛上方兩隻長角、鼻子上一隻角；頭後方的頸盾邊緣有一圈小棘，嘴巴前端是像鸚鵡的喙。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_triceratops_b.webp",
+        "is_correct": false,
+        "desc": "頭上有四隻角",
+        "errors": [
+          "頭上多長了一隻角，共有四隻角"
+        ],
+        "explanation": "三角龍就只有三隻大角：眼睛上方兩隻、鼻子上一隻。多一隻就不是「三」角龍了！",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_triceratops_c.webp",
+        "is_correct": false,
+        "desc": "頸盾上緣伸出六根長刺",
+        "errors": [
+          "頸盾上緣伸出六根長刺"
+        ],
+        "explanation": "頸盾上長著一排長刺的是戟龍。三角龍的頸盾邊緣只有一圈小小的棘，看起來像花邊，不像皇冠。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "正確圖沿用恐龍歷史時間線的採用版本"
+  },
+  {
+    "id": "img003",
+    "species": "中華龍鳥",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_sinosauropteryx_a.webp",
+        "is_correct": true,
+        "desc": "全身細毛狀原始羽毛、浣熊面罩、尾巴環紋",
+        "errors": [],
+        "explanation": "中華龍鳥是第一種確定有羽毛的非鳥類恐龍，全身覆蓋細毛狀的原始羽毛。科學家從化石保存的色素，還原出眼睛周圍的深色面罩和尾巴深淺相間的環紋。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_sinosauropteryx_b.webp",
+        "is_correct": false,
+        "desc": "前肢長出鳥類翅膀，嘴變成鳥喙",
+        "errors": [
+          "前肢長出能飛的鳥類翅膀",
+          "嘴巴變成沒有牙齒的鳥喙"
+        ],
+        "explanation": "名字裡有「鳥」，但牠不是鳥！中華龍鳥的前肢很短，嘴裡有銳利的牙齒，身上的細毛也不是能飛的羽毛。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_sinosauropteryx_c.webp",
+        "is_correct": false,
+        "desc": "全身鱗片皮膚，沒有羽毛",
+        "errors": [
+          "全身是鱗片皮膚，沒有羽毛"
+        ],
+        "explanation": "中華龍鳥的化石上保存了一整層細毛狀的羽毛，讓科學家第一次確認：不是鳥的恐龍也會長羽毛。把牠畫成光溜溜的鱗片，等於拿掉牠最出名的特徵。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "正確圖沿用恐龍歷史時間線的採用版本"
+  },
+  {
+    "id": "img004",
+    "species": "劍龍",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_stegosaurus_a.webp",
+        "is_correct": true,
+        "desc": "劍龍和腕龍在同一片森林",
+        "errors": [],
+        "explanation": "劍龍和腕龍都生活在晚侏羅世的北美，牠們的化石都出自同一個地層（莫里遜組），真的可能在同一片森林裡碰面。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_stegosaurus_b.webp",
+        "is_correct": false,
+        "desc": "劍龍和三角龍同框，地上長滿草",
+        "errors": [
+          "劍龍和三角龍出現在同一個畫面",
+          "地上長滿草，侏羅紀還沒有草"
+        ],
+        "explanation": "劍龍生活在約 1.5 億年前的侏羅紀晚期，三角龍要到約 6800 萬年前才出現，兩者相差 8000 多萬年，比三角龍和我們之間的距離還久！",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_stegosaurus_c.webp",
+        "is_correct": false,
+        "desc": "劍龍和棘龍同框",
+        "errors": [
+          "劍龍和棘龍出現在同一個畫面"
+        ],
+        "explanation": "棘龍生活在約 1 億年前白堊紀的北非，比劍龍晚了約 5000 萬年，連住的大陸都不一樣，兩隻根本碰不到面。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "三張圖以相同構圖另外生成，正確圖與兩張錯誤圖只差在同框的動物"
+  },
+  {
+    "id": "img005",
+    "species": "始祖鳥",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_archaeopteryx_a.webp",
+        "is_correct": true,
+        "desc": "翅膀上有三根帶爪的手指、嘴裡有牙齒、長骨質尾巴",
+        "errors": [],
+        "explanation": "始祖鳥是有羽毛的恐龍：翅膀前緣伸出三根帶爪的手指，嘴裡有牙齒，還有一條長長的骨質尾巴，兩側長著羽毛。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_archaeopteryx_b.webp",
+        "is_correct": false,
+        "desc": "翅膀上沒有爪",
+        "errors": [
+          "翅膀上看不到帶爪的手指"
+        ],
+        "explanation": "始祖鳥的翅膀前緣有三根帶爪的手指，這是牠和現代鳥類最明顯的差別之一。把爪拿掉，牠就太像現代鳥了。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_archaeopteryx_c.webp",
+        "is_correct": false,
+        "desc": "在森林上空高高飛翔",
+        "errors": [
+          "在高空中長距離飛行"
+        ],
+        "explanation": "始祖鳥可能會拍翅飛行，但大概只能像雉雞一樣短距離飛一下，不太可能在高空中長距離翱翔。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "正確圖沿用恐龍歷史時間線的採用版本"
+  },
+  {
+    "id": "img006",
+    "species": "異齒龍",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_dimetrodon_a.webp",
+        "is_correct": true,
+        "desc": "背帆上緣高低不平，四肢半外張",
+        "errors": [],
+        "explanation": "異齒龍背帆的棘末端常常急轉彎，皮膜也沒有包到每根棘的頂端，所以帆的上緣高低不平。順帶一提，牠不是恐龍，而是和哺乳類比較近的合弓類。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_dimetrodon_b.webp",
+        "is_correct": false,
+        "desc": "背帆是光滑的半圓扇形",
+        "errors": [
+          "背帆是邊緣光滑的半圓扇形"
+        ],
+        "explanation": "光滑的半圓背帆是常見的老式畫法。化石中的帆棘末端常常彎曲，帆的輪廓其實很不規則。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_dimetrodon_c.webp",
+        "is_correct": false,
+        "desc": "腳邊有一隻迅猛龍，背帆是光滑的半圓扇形",
+        "errors": [
+          "腳邊有一隻迅猛龍",
+          "背帆是邊緣光滑的半圓扇形"
+        ],
+        "explanation": "異齒龍生活在約 2.9 億年前的二疊紀，迅猛龍要到約 7500 萬年前才出現，兩者相差超過 2 億年。異齒龍出現時，連第一隻恐龍都還沒誕生！",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "正確圖沿用恐龍歷史時間線的採用版本"
+  },
+  {
+    "id": "img007",
+    "species": "雙冠龍",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_dilophosaurus_a.webp",
+        "is_correct": true,
+        "desc": "頭頂一對從口鼻往後升高的冠，沒有褶傘",
+        "errors": [],
+        "explanation": "雙冠龍頭頂有一對薄薄的冠，從口鼻前端往後升高。牠沒有褶傘、也不會噴毒液，成年體長約 6 公尺，比電影裡大得多。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_dilophosaurus_b.webp",
+        "is_correct": false,
+        "desc": "脖子張開鮮豔顏色的褶傘",
+        "errors": [
+          "脖子周圍張開一圈色彩鮮豔的褶傘"
+        ],
+        "explanation": "褶傘是電影《侏羅紀公園》的創作，化石沒有任何證據；連鮮豔的顏色也是電影加上去的。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_dilophosaurus_c.webp",
+        "is_correct": false,
+        "desc": "脖子有一圈沒有顏色的褶傘",
+        "errors": [
+          "脖子周圍有一圈褶傘"
+        ],
+        "explanation": "就算把顏色拿掉，褶傘還是電影《侏羅紀公園》的創作，雙冠龍的頸部沒有任何褶傘的化石證據。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "正確圖沿用恐龍歷史時間線的採用版本"
+  },
+  {
+    "id": "img008",
+    "species": "棘龍",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_spinosaurus_a.webp",
+        "is_correct": true,
+        "desc": "站在河中，高背帆、像鰭的高尾巴",
+        "errors": [],
+        "explanation": "棘龍是很會利用水的恐龍：尾椎上有很長的棘，撐起像鰭一樣的高尾巴；牠生活在北非的大河和紅樹林一帶，常泡在水裡捕魚。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_spinosaurus_b.webp",
+        "is_correct": false,
+        "desc": "在沙漠陸地上行走，尾巴細長",
+        "errors": [
+          "在乾燥的沙漠陸地上行走",
+          "尾巴細長，沒有像鰭的高尾巴"
+        ],
+        "explanation": "2020 年發表的尾巴化石顯示，棘龍有一條像鰭的高尾巴，適合在水中划動。牠住在河流和紅樹林旁，不是乾燥的沙漠。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_spinosaurus_c.webp",
+        "is_correct": false,
+        "desc": "背帆變得很低",
+        "errors": [
+          "背帆變得很低"
+        ],
+        "explanation": "棘龍背上的帆約 1.5 公尺高，由脊椎上長長的棘撐起，是牠最醒目的招牌。帆一縮水，就認不出是棘龍了。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "正確圖沿用恐龍歷史時間線的採用版本"
+  },
+  {
+    "id": "img009",
+    "species": "滄龍",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_mosasaurus_a.webp",
+        "is_correct": true,
+        "desc": "像巨蜥的頭、修長身體、上下兩葉的尾鰭",
+        "errors": [],
+        "explanation": "滄龍是和巨蜥有親緣關係的海生爬行動物，不是恐龍。牠的身體像蛇一樣修長，尾巴末端向下彎，撐起像鯊魚一樣上下兩葉的尾鰭。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_mosasaurus_b.webp",
+        "is_correct": false,
+        "desc": "有明顯的脖子，頭抬起來",
+        "errors": [
+          "有一段明顯的脖子",
+          "頭抬起來，而不是和身體連成一線"
+        ],
+        "explanation": "滄龍的身體流線、像蛇一樣修長，脖子很短，頭和身體幾乎連成一體，游泳時頭朝前，不會像蛇頸龍那樣把脖子伸出來。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_mosasaurus_c.webp",
+        "is_correct": false,
+        "desc": "尾巴像鱷魚，上面有鋸齒鱗脊",
+        "errors": [
+          "尾巴像鱷魚一樣逐漸變細，沒有尾鰭",
+          "尾巴上有一排鋸齒狀的鱗脊"
+        ],
+        "explanation": "早期常把滄龍畫成鱷魚尾巴。後來保存完整的近親化石顯示，牠們的尾端向下彎，撐起像鯊魚的尾鰭。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "正確圖沿用恐龍歷史時間線的採用版本"
+  },
+  {
+    "id": "img010",
+    "species": "蛇頸龍",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_plesiosaurus_a.webp",
+        "is_correct": true,
+        "desc": "小頭、長脖子、兩對槳狀鰭，在水中游泳",
+        "errors": [],
+        "explanation": "蛇頸龍不是恐龍，是海生爬行動物。牠有小小的頭、非常長的脖子和兩對又長又窄的槳狀鰭。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_plesiosaurus_b.webp",
+        "is_correct": false,
+        "desc": "脖子像天鵝一樣豎出海面",
+        "errors": [
+          "脖子像天鵝一樣高高豎出水面"
+        ],
+        "explanation": "研究頸椎關節發現，蛇頸龍的脖子只能稍微彎曲，而且主要是往下彎，沒辦法像天鵝一樣高高抬出水面。尼斯湖水怪的經典造型，蛇頸龍本人做不到！",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_plesiosaurus_c.webp",
+        "is_correct": false,
+        "desc": "前肢長出帶爪的腳趾",
+        "errors": [
+          "前肢變成帶爪的腳，不是槳狀鰭"
+        ],
+        "explanation": "蛇頸龍的四肢都變成又長又窄的槳狀鰭，指骨藏在鰭裡面，外面沒有分開的腳趾和爪。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "正確圖沿用恐龍歷史時間線的採用版本"
+  },
+  {
+    "id": "img011",
+    "species": "迅猛龍",
+    "images": [
+      {
+        "key": "a",
+        "image": "assets/images/challenge_velociraptor_a.webp",
+        "is_correct": true,
+        "desc": "火雞大小、全身羽毛、手掌朝內",
+        "errors": [],
+        "explanation": "迅猛龍前肢骨頭上有羽毛附著的小突起，證明牠有羽毛；體型只有火雞大小，手掌像拍手一樣朝內。牠生活在白堊紀蒙古戈壁的沙丘之間。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "b",
+        "image": "assets/images/challenge_velociraptor_b.webp",
+        "is_correct": false,
+        "desc": "照電影畫的鱗片皮膚，沒有羽毛",
+        "errors": [
+          "身上沒有羽毛，是鱗片皮膚"
+        ],
+        "explanation": "這是電影《侏羅紀公園》裡的形象，電影版其實是照恐爪龍的大小和比例做的。真正的迅猛龍前肢骨頭上有羽毛附著的小突起，全身有羽毛。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      },
+      {
+        "key": "c",
+        "image": "assets/images/challenge_velociraptor_c.webp",
+        "is_correct": false,
+        "desc": "鱗片皮膚，住在熱帶雨林",
+        "errors": [
+          "身上沒有羽毛，是鱗片皮膚",
+          "生活在潮濕的熱帶雨林"
+        ],
+        "explanation": "迅猛龍住在蒙古戈壁的沙丘地，氣候至少是半乾旱，常有沙暴，不是潮濕的雨林。",
+        "ai_log": {
+          "model": "ChatGPT 生圖",
+          "prompt": "",
+          "clip_score": null
+        }
+      }
+    ],
+    "selection_note": "正確圖沿用恐龍歷史時間線的採用版本"
+  }
+]

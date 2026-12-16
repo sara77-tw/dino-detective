@@ -17,7 +17,7 @@
     "other_sizes": [],
     "diet": "肉食、濾食",
     "fossil_location": "加拿大、美國、玻利維亞、英國、葡萄牙、捷克、俄羅斯、比利時、中國、哈薩克、摩洛哥、澳洲",
-    "intro": "內容整理中",
+    "intro": "三葉蟲是只生活在海裡的節肢動物，從寒武紀一路活到二疊紀末，存在超過 2.5 億年，已描述的物種超過 2 萬種。小的只有 0.15 公分，大的超過 70 公分；牠們靠蛻皮長大，遇到危險還能像鼠婦一樣捲成一顆球。",
     "fun_fact": "三葉蟲的眼睛是由方解石構成的，這在動物界獨一無二",
     "image": "assets/images/species_trilobite.webp",
     "sources": [
@@ -64,82 +64,6 @@
       {
         "title": "維基百科：Elrathia（引用 Gunther, L. F. & Gunther, V. G. (1981). Brigham Young University Geology Studies, 28(1)）",
         "url": "https://en.wikipedia.org/wiki/Elrathia"
-      },
-      {
-        "title": "Paleobiology Database 採集點 84428：BA -210 [Great Phyllopod Bed, Walcott Quarry Mbr, Burgess Shale Fm]",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=84428"
-      },
-      {
-        "title": "Paleobiology Database 採集點 184641：AN12",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=184641"
-      },
-      {
-        "title": "Paleobiology Database 採集點 24941：Trilobites of the Arctinurus boltoni Assoc., Lewiston Mbr. of the Rochester Sh.",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24941"
-      },
-      {
-        "title": "Paleobiology Database 採集點 383：Fulton community, Fulton Shale, Cincinnati Arch, Cincinnati \"region\"",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=383"
-      },
-      {
-        "title": "Paleobiology Database 採集點 3103：Haragan Formation, R. Carroll's Lower Quarry, Oklahoma",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=3103"
-      },
-      {
-        "title": "Paleobiology Database 採集點 216：Elrathia kingii community, Wheeler Shale",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=216"
-      },
-      {
-        "title": "Paleobiology Database 採集點 219695：UCR loc. 10, Marble Mountains",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=219695"
-      },
-      {
-        "title": "Paleobiology Database 採集點 64752：Indian Wells Canyon, Alamogordo, Caballero Formation, Otero",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=64752"
-      },
-      {
-        "title": "Paleobiology Database 採集點 37055：Upper Belen Fmn., Phacopina aspera bed, La Paz Province, Bolivia",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=37055"
-      },
-      {
-        "title": "Paleobiology Database 採集點 79893：Wren's Nest",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=79893"
-      },
-      {
-        "title": "Paleobiology Database 採集點 20957：Valongo Fm., Valongo, Portugal",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=20957"
-      },
-      {
-        "title": "Paleobiology Database 採集點 73529：Pribram-Jince area, Eccaparadoxides pusillus zone",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=73529"
-      },
-      {
-        "title": "Paleobiology Database 採集點 235818：Volkhov river",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=235818"
-      },
-      {
-        "title": "Paleobiology Database 採集點 232892：Left bank of Lena River, below the mouth of the stream Biskaebit. Bed 5",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=232892"
-      },
-      {
-        "title": "Paleobiology Database 採集點 223279：Loc004, embankment south of the railway station, Jemelle",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=223279"
-      },
-      {
-        "title": "Paleobiology Database 採集點 86933：Chengjiang - live count [Maotianshan Shale Mbr, Yuanshan Fm]",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86933"
-      },
-      {
-        "title": "Paleobiology Database 採集點 118054：Kyrshabakty River, 1465-2",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=118054"
-      },
-      {
-        "title": "Paleobiology Database 採集點 208204：Hamar Laghdad \"Red Cliff\", latest Emsian Trilobites ",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=208204"
-      },
-      {
-        "title": "Paleobiology Database 採集點 233954：Big Gully",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=233954"
       }
     ],
     "in_comparator": true
@@ -169,10 +93,6 @@
       {
         "title": "Wikipedia: Anomalocaris（引用 Wu et al. 2021；Lerosey-Aubril & Pates 2018；Paterson et al. 2011；Daley & Edgecombe 2014）",
         "url": "https://en.wikipedia.org/wiki/Anomalocaris"
-      },
-      {
-        "title": "Paleobiology Database 採集點 121962：Walcott Quarry, Fossil Ridge, Greater Phyllopod Bed",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=121962"
       }
     ],
     "in_comparator": false,
@@ -211,10 +131,6 @@
       {
         "title": "Royal Ontario Museum: New Research from the Burgess Shale: Thorny worms that swarmed in the Cambrian seas",
         "url": "https://www.rom.on.ca/blogs/new-research-burgess-shale-thorny-worms-swarmed-cambrian-seas"
-      },
-      {
-        "title": "Paleobiology Database 採集點 86929：Shankou, Anning [Maotianshan Shale Mbr, Yuanshan Fm]",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86929"
       }
     ],
     "in_comparator": false,
@@ -249,10 +165,6 @@
       {
         "title": "Natural History Museum: Prehistoric fish timeline",
         "url": "https://www.nhm.ac.uk/discover/prehistoric-fish-timeline.html"
-      },
-      {
-        "title": "Paleobiology Database 採集點 68083：Haikou [Yuanshan Fm (formerly Qiongzhusi)]",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=68083"
       }
     ],
     "in_comparator": false,
@@ -323,8 +235,8 @@
     ],
     "diet": "肉食",
     "fossil_location": "英國、德國、摩洛哥、馬達加斯加",
-    "intro": "內容整理中",
-    "fun_fact": "最大的菊石 Parapuzosia seppenradensis 直徑 1.8 公尺，而且那件化石還不完整",
+    "intro": "菊石是和魷魚、章魚同屬頭足類的海生軟體動物，不是恐龍。牠們從泥盆紀一路活到白堊紀末，螺旋殼內分成許多氣室，用來調節浮力。菊石演化快、分布廣，是地質學家判斷岩層年代的好幫手。",
+    "fun_fact": "有少數幾種菊石活過了白堊紀末大滅絕，進入古近紀",
     "image": "assets/images/species_ammonite.webp",
     "sources": [
       {
@@ -358,22 +270,6 @@
       {
         "title": "Nature Asia (2025). How ammolite gemstones get their vivid colours（報導 Scientific Reports 研究）",
         "url": "https://www.natureasia.com/en/info/press-releases/detail/9136"
-      },
-      {
-        "title": "Paleobiology Database 採集點 147873：Foreshore between Whitby and Saltwick Nab, bed 55",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=147873"
-      },
-      {
-        "title": "Paleobiology Database 採集點 165369：Lüdinghausen-Seppenrade",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=165369"
-      },
-      {
-        "title": "Paleobiology Database 採集點 38776：Eifelian 'red cliff' at Hamar Laghdad, N. Tafilalt",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38776"
-      },
-      {
-        "title": "Paleobiology Database 採集點 86497：Ambarimaninga",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=86497"
       }
     ],
     "in_comparator": true
@@ -407,10 +303,6 @@
       {
         "title": "Cleveland Museum of Natural History（Google Arts & Culture）: Dunkleosteus terrelli",
         "url": "https://artsandculture.google.com/asset/dunkleosteus-terrelli/OAF4V4PVU9Qo6w"
-      },
-      {
-        "title": "Paleobiology Database 採集點 181412：Rye Beach Roac",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=181412"
       }
     ],
     "in_comparator": false,
@@ -463,10 +355,6 @@
       {
         "title": "Wikimedia Commons: Glossopteris fossil seed fern leaves (Illawarra Coal Measures, Upper Permian; Dunedoo area, New South Wales, Australia)",
         "url": "https://commons.wikimedia.org/wiki/File:Glossopteris_fossil_seed_fern_leaves_in_claystone_(Illawarra_Coal_Measures,_Upper_Permian;_Dunedoo_area,_New_South_Wales,_Australia)_(15448560516).jpg"
-      },
-      {
-        "title": "Paleobiology Database 採集點 30166：Raniganj",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=30166"
       }
     ],
     "in_comparator": false,
@@ -490,8 +378,8 @@
     "other_sizes": [],
     "diet": "肉食",
     "fossil_location": "美國、德國",
-    "intro": "內容整理中",
-    "fun_fact": "「異齒龍」名稱的意思是「兩種尺寸的牙齒」，由 Cope 在 1878 年命名",
+    "intro": "異齒龍背上有一面大帆，常被當成恐龍，但牠其實是合弓類，在第一批恐龍出現前很久就已經登場。牠是早二疊世陸地上的頂級掠食者，也是第一種長出鋸齒狀牙齒的陸生脊椎動物。那面背帆到底做什麼用，科學家還在爭論。",
+    "fun_fact": "異齒龍和哺乳類的親緣關係，比和任何現存爬行動物都近",
     "image": "assets/images/species_dimetrodon.webp",
     "sources": [
       {
@@ -557,14 +445,6 @@
       {
         "title": "Logghe, A., Buffa, V., & Marchetti, L. (2026). An exceptional Dimetropus pes imprint with scalation pattern from the lower Permian of Lodève. Acta Palaeontologica Polonica, 71(2), 363–382",
         "url": "https://www.app.pan.pl/archive/published/app71/app013382026.pdf"
-      },
-      {
-        "title": "Paleobiology Database 採集點 28267：Craddock Bonebed, Brush Creek, 38 (Arroyo Formation)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28267"
-      },
-      {
-        "title": "Paleobiology Database 採集點 80112：Bromacker Quarry (upper level of Tambach sandstone)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=80112"
       }
     ],
     "in_comparator": true
@@ -598,10 +478,6 @@
       {
         "title": "Geological Society: Fossil Evidence from the Southern Hemisphere",
         "url": "https://www.geolsoc.org.uk/Plate-Tectonics/Chap1-Pioneers-of-Plate-Tectonics/Alfred-Wegener/Fossil-Evidence-from-the-Southern-Hemisphere"
-      },
-      {
-        "title": "Paleobiology Database 採集點 90257：Kimberley",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=90257"
       }
     ],
     "in_comparator": false,
@@ -640,10 +516,6 @@
       {
         "title": "Whitney & Sidor (2020). Evidence of torpor in the tusks of Lystrosaurus from the Early Triassic of Antarctica. Communications Biology, 3, 471",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7453012"
-      },
-      {
-        "title": "Paleobiology Database 採集點 144320：Rhenosterberg (Lystrosaurus Assemblage Zone)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=144320"
       }
     ],
     "in_comparator": false,
@@ -681,8 +553,8 @@
     "other_sizes": [],
     "diet": "雜食",
     "fossil_location": "阿根廷",
-    "intro": "內容整理中",
-    "fun_fact": "「始盜龍」的學名意思是「黎明掠奪者」：eos 是希臘文的「黎明」，指牠是很原始的恐龍；raptor 是拉丁文的「掠奪者」。由 Paul Sereno 等人在 1993 年命名",
+    "intro": "始盜龍是很原始的恐龍，生活在三疊紀晚期的阿根廷，體長約 1.2 公尺、體重約 10 公斤，用兩條腿行走，所有長骨都是中空的。牠的身分一直搖擺不定，獸腳類和蜥腳形類都當過。",
+    "fun_fact": "名字裡有「掠奪者」，但現在認為始盜龍是雜食性的",
     "image": "assets/images/species_eoraptor.webp",
     "sources": [
       {
@@ -744,10 +616,6 @@
       {
         "title": "Sereno, P. C., Martínez, R. N., & Alcober, O. A. (2012). Osteology of Eoraptor lunensis (Dinosauria, Sauropodomorpha). Journal of Vertebrate Paleontology, 32(sup1), 83–179",
         "url": "https://doi.org/10.1080/02724634.2013.820113"
-      },
-      {
-        "title": "Paleobiology Database 採集點 24877：northeast edge, Cancha de Bochas",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24877"
       }
     ],
     "in_comparator": true
@@ -770,8 +638,8 @@
     "other_sizes": [],
     "diet": "植食",
     "fossil_location": "德國、瑞士、法國",
-    "intro": "內容整理中",
-    "fun_fact": "板龍的發育可塑性很強，成年個體的體長從 4.8 公尺到 10 公尺都有",
+    "intro": "板龍是三疊紀晚期歐洲的植食恐龍，化石出土於德國、瑞士和法國。牠的手上有大大的拇指爪，而且只能用兩條腿走路。最特別的是體型差很多：同樣是成年板龍，有的 4.8 公尺，有的長到 10 公尺。",
+    "fun_fact": "德國特羅辛根有大量板龍化石，研究認為是體重較大的個體陷進泥裡出不來",
     "image": "assets/images/species_plateosaurus.webp",
     "sources": [
       {
@@ -825,18 +693,6 @@
       {
         "title": "Schoch, R. (2023). Plateosaurus trossingensis and the Dino Mania in Württemberg. Staatliches Museum für Naturkunde Stuttgart",
         "url": "https://www.naturkundemuseum-bw.de/en/research/science-blog/plateosaurus-trossingensis-and-the-dino-mania-in-wuerttemberg"
-      },
-      {
-        "title": "Paleobiology Database 採集點 22683：Trossingen - Obere Mühle (lower)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22683"
-      },
-      {
-        "title": "Paleobiology Database 採集點 22680：\"Gruhalde\" clay quarry, Frick (Bed 65)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22680"
-      },
-      {
-        "title": "Paleobiology Database 採集點 25836：Bois de Cassagne, Poligny",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=25836"
       }
     ],
     "in_comparator": true
@@ -874,10 +730,6 @@
       {
         "title": "AMNH: Shelf Life 10: The Dinosaurs of Ghost Ranch",
         "url": "https://www.amnh.org/explore/videos/shelf-life/ghost-ranch-fossil-site"
-      },
-      {
-        "title": "Paleobiology Database 採集點 48422：Ghost Ranch Quarry",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48422"
       }
     ],
     "in_comparator": false,
@@ -901,7 +753,7 @@
     "other_sizes": [],
     "diet": "肉食、魚食",
     "fossil_location": "英國",
-    "intro": "內容整理中",
+    "intro": "蛇頸龍是侏羅紀早期的海生爬行動物，不是恐龍，體長約 2.9 到 3.5 公尺。牠的脖子長而靈活，像現在的海獅一樣拍動鰭肢游泳，可能以箭石和魚為食，甚至會在魚群中左右擺頭捕獵。",
     "fun_fact": "第一具完整、關節相連的蛇頸龍骨骼，是化石獵人 Mary Anning 在英國南部海岸發現的",
     "image": "assets/images/species_plesiosaurus.webp",
     "sources": [
@@ -952,10 +804,6 @@
       {
         "title": "IUGS International Commission on Geoheritage (2024). Jurassic Coast: Lyme Regis",
         "url": "https://iugs-geoheritage.org/?p=10337"
-      },
-      {
-        "title": "Paleobiology Database 採集點 139854：Lyme Regis (Higgins/Anning collection)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=139854"
       }
     ],
     "in_comparator": true
@@ -978,8 +826,8 @@
     "other_sizes": [],
     "diet": "肉食",
     "fossil_location": "美國",
-    "intro": "內容整理中",
-    "fun_fact": "學名的意思是「兩個冠的蜥蜴」，指牠頭上的一對頭冠",
+    "intro": "雙冠龍生活在侏羅紀早期的北美洲，學名意思是「兩個冠的蜥蜴」，頭上那對骨質頭冠裡還有氣室，用途至今不明。電影裡噴毒液、張開褶傘的樣子都沒有證據，真正的雙冠龍約 6 公尺長，比電影版大得多。",
+    "fun_fact": "雙冠龍是當時北美洲最大的陸生動物",
     "image": "assets/images/species_dilophosaurus.webp",
     "sources": [
       {
@@ -1013,10 +861,6 @@
       {
         "title": "National Park Service, Zion National Park: Kayenta Formation",
         "url": "https://www.nps.gov/zion/learn/nature/kayenta.htm"
-      },
-      {
-        "title": "Paleobiology Database 採集點 137287：UCMP V6899, Moenkopi Point, Pumpkin Patch",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=137287"
       }
     ],
     "in_comparator": true
@@ -1053,8 +897,8 @@
     "other_sizes": [],
     "diet": "肉食",
     "fossil_location": "美國、葡萄牙",
-    "intro": "內容整理中",
-    "fun_fact": "克利夫蘭-洛伊德採石場挖出超過 12,000 塊骨頭，其中 67% 是異特龍，很多是幼年和青少年個體；科學家推測這裡可能是「掠食者陷阱」，也可能是乾旱等天災造成的集體死亡",
+    "intro": "異特龍是侏羅紀晚期最常見的掠食者，體長 7 到 10 公尺，牙齒像匕首，三指的手上有約 15 公分長的爪子。牠主要吃植食恐龍，連劍龍也在菜單上。異特龍大約 18 到 20 歲成年，壽命只有約 25 歲。",
+    "fun_fact": "有些化石上有同類的咬痕，顯示異特龍之間有時會打鬥",
     "image": "assets/images/species_allosaurus.webp",
     "sources": [
       {
@@ -1108,30 +952,6 @@
       {
         "title": "Britannica School (Students): Allosaurus（原文同時列出英尺與公尺：身高約 15 英尺（4.5 公尺））",
         "url": "https://kids.britannica.com/students/article/Allosaurus/309780"
-      },
-      {
-        "title": "Paleobiology Database 採集點 28366：Felch Quarry 1, Garden Park",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28366"
-      },
-      {
-        "title": "Paleobiology Database 採集點 46439：Cleveland-Lloyd Dinosaur Quarry",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46439"
-      },
-      {
-        "title": "Paleobiology Database 採集點 49338：Stovall's Pit 1, Kenton (OMNH V92)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=49338"
-      },
-      {
-        "title": "Paleobiology Database 採集點 46460：Howe Quarry",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46460"
-      },
-      {
-        "title": "Paleobiology Database 採集點 24563：Guimarota",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24563"
-      },
-      {
-        "title": "Paleobiology Database 採集點 38680：Andrès (MNHN-UL)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38680"
       }
     ],
     "in_comparator": true
@@ -1154,7 +974,7 @@
     "other_sizes": [],
     "diet": "植食",
     "fossil_location": "美國、葡萄牙",
-    "intro": "內容整理中",
+    "intro": "劍龍是侏羅紀晚期的植食恐龍，背上 17 塊骨板沿脊椎交錯排列，而且骨板長在皮膚裡，沒有接在骨骼上。尾巴末端的尖刺長約 46 公分，是對付異特龍的武器。牠前腳短，可能只吃離地約 0.9 公尺以下的植物。",
     "fun_fact": "劍龍的腦只有核桃到李子大小",
     "image": "assets/images/species_stegosaurus.webp",
     "sources": [
@@ -1229,22 +1049,6 @@
       {
         "title": "Galton, P. M. (2020). Dermal armor of plated ornithischian dinosaur Stegosaurus from Morrison Formation (Upper Jurassic) of Colorado and Wyoming. Revue de Paléobiologie, 39(2), 311–370",
         "url": "https://zenodo.org/records/4460690/files/311-370_Galton.pdf"
-      },
-      {
-        "title": "Paleobiology Database 採集點 62561：Red Canyon Ranch Quarry",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=62561"
-      },
-      {
-        "title": "Paleobiology Database 採集點 28366：Felch Quarry 1, Garden Park",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=28366"
-      },
-      {
-        "title": "Paleobiology Database 採集點 46439：Cleveland-Lloyd Dinosaur Quarry",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46439"
-      },
-      {
-        "title": "Paleobiology Database 採集點 73610：Casal Novo, Batalha",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=73610"
       }
     ],
     "in_comparator": true
@@ -1272,8 +1076,8 @@
     ],
     "diet": "植食",
     "fossil_location": "美國",
-    "intro": "內容整理中",
-    "fun_fact": "腕龍是莫里遜組最稀有的恐龍之一",
+    "intro": "腕龍是侏羅紀晚期的巨型植食恐龍，長約 22 公尺、高約 12 公尺。牠的前腳比後腳長，身體前高後低，方便吃高處的葉子；而且不會咀嚼，葉子都是整片吞下去。腕龍也是莫里遜組最稀有的恐龍之一。",
+    "fun_fact": "光是上臂骨（肱骨）就長 2 公尺",
     "image": "assets/images/species_brachiosaurus.webp",
     "sources": [
       {
@@ -1343,10 +1147,6 @@
       {
         "title": "Taylor, M. P. (2015). The Felch Quarry brachiosaur skull, SV-POW!（轉述 Carpenter, K. & Tidwell, V. (1998)）",
         "url": "https://svpow.com/2015/05/23/the-felch-quarry-brachiosaur-skull/"
-      },
-      {
-        "title": "Paleobiology Database 採集點 56683：Riggs Quarry 13, Fruita (FMNH)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=56683"
       }
     ],
     "in_comparator": true
@@ -1369,8 +1169,8 @@
     "other_sizes": [],
     "diet": "肉食",
     "fossil_location": "德國",
-    "intro": "內容整理中",
-    "fun_fact": "第 14 件始祖鳥化石「芝加哥標本」是目前最小的一件，約鴿子大小；2022 年由菲爾德自然史博物館取得，2025 年發表",
+    "intro": "始祖鳥生活在侏羅紀晚期的德國，體長約 50 公分。牠有飛羽和叉骨，看起來像鳥，嘴裡卻有銳利的牙齒，翅膀上還有三根帶爪的手指，後面拖著長長的骨質尾巴。牠能飛，但可能只能飛一小段距離。",
+    "fun_fact": "2026 年的研究推測，始祖鳥起飛時要用後腿連跳兩到三下並拍翅，現代鳥類只要跳一下",
     "image": "assets/images/species_archaeopteryx.webp",
     "sources": [
       {
@@ -1428,14 +1228,6 @@
       {
         "title": "UCMP Berkeley: Localities of the Jurassic: Solnhofen",
         "url": "https://ucmp.berkeley.edu/mesozoic/jurassic/solnhofen.html"
-      },
-      {
-        "title": "Paleobiology Database 採集點 53036：Langenaltheim quarry",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=53036"
-      },
-      {
-        "title": "Paleobiology Database 採集點 53034：Blumenberg quarry, Eichstätt",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=53034"
       }
     ],
     "in_comparator": true
@@ -1486,8 +1278,8 @@
     "other_sizes": [],
     "diet": "肉食",
     "fossil_location": "中國",
-    "intro": "內容整理中",
-    "fun_fact": "1996 年 8 月由農民李蔭民發現，是人類發現的第一種有羽毛的非鳥類恐龍",
+    "intro": "中華龍鳥是 1996 年在遼寧發現的小型肉食恐龍，也是人類發現的第一種有羽毛的非鳥類恐龍；名字裡有「鳥」，是因為當年被誤歸為鳥類。牠全身覆蓋細毛狀的原始羽毛，尾巴比身體還長。",
+    "fun_fact": "臉上有一條像浣熊的「強盜面罩」深色條紋，尾巴有深淺相間的環紋，背部深色、腹部淺色",
     "image": "assets/images/species_sinosauropteryx.webp",
     "sources": [
       {
@@ -1537,14 +1329,6 @@
       {
         "title": "Ji, Q. & Ji, S. (1996). On the discovery of the earliest fossil bird in China (Sinosauropteryx gen. nov.) and the origin of birds. Chinese Geology, 233, 30–33（Smithsonian 英譯本）",
         "url": "https://www.naturalhistory.si.edu/sites/default/files/media/translated_publications/Ji%26amp%3BJi_96.pdf"
-      },
-      {
-        "title": "Paleobiology Database 採集點 50469：Sihetun, Yixian bed 6 (28)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=50469"
-      },
-      {
-        "title": "Paleobiology Database 採集點 278643：Dawangzhangzi",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=278643"
       }
     ],
     "in_comparator": true
@@ -1567,8 +1351,8 @@
     "other_sizes": [],
     "diet": "肉食、魚食",
     "fossil_location": "埃及、摩洛哥、尼日",
-    "intro": "內容整理中",
-    "fun_fact": "1911 年在埃及拜哈里耶綠洲出土，是埃及第一次挖到恐龍骨頭",
+    "intro": "棘龍是白堊紀晚期北非的大型肉食恐龍，體長 14 到 15 公尺，背上的帆約 1.5 公尺高。牠的口鼻窄長、牙齒呈圓錐形，主要吃魚，常在水中或水邊活動。至於牠到底會不會游泳，科學家到現在還在爭論。",
+    "fun_fact": "最早的棘龍化石存放在德國慕尼黑，1944 年 4 月 25 日在空襲中全部被毀",
     "image": "assets/images/species_spinosaurus.webp",
     "sources": [
       {
@@ -1614,18 +1398,6 @@
       {
         "title": "Western Australian Museum, Dinosaur Discovery: Spinosaurus",
         "url": "https://museum.wa.gov.au/explore/dinosaur-discovery/spinosaurus"
-      },
-      {
-        "title": "Paleobiology Database 採集點 25127：Gebel el Dist (7p)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=25127"
-      },
-      {
-        "title": "Paleobiology Database 採集點 205828：Zrigat",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=205828"
-      },
-      {
-        "title": "Paleobiology Database 採集點 278624：Sirig Taghat",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=278624"
       }
     ],
     "in_comparator": true
@@ -1653,8 +1425,8 @@
     ],
     "diet": "魚食",
     "fossil_location": "美國",
-    "intro": "內容整理中",
-    "fun_fact": "無齒翼龍是美國發現的第一種翼龍",
+    "intro": "無齒翼龍是白堊紀晚期的翼龍，不是恐龍，而是恐龍的近親。翼展 3 到 6 公尺，翅膀是由第四指撐起的皮膜；嘴裡沒有牙齒，頭後方還有骨冠。牠在北美洲的內陸海道上空滑翔，胃裡的化石保存了魚骨。",
+    "fun_fact": "有一節無齒翼龍的頸椎卡著白堊刃齒鯊的牙齒；無法判斷是被獵殺，還是死後被吃",
     "image": "assets/images/species_pteranodon.webp",
     "sources": [
       {
@@ -1700,14 +1472,6 @@
       {
         "title": "Science News (2018). Pterosaurs may have been covered in fur and primitive feathers（報導 Yang, Z., et al. (2018). Pterosaur integumentary structures with complex feather-like branching. Nature Ecology & Evolution）",
         "url": "https://www.sciencenews.org/article/ancient-reptile-pterosaur-fossils-fur-primitive-feathers"
-      },
-      {
-        "title": "Paleobiology Database 採集點 93217：north side, Smoky Hill River, 5 mi W Russell Springs",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=93217"
-      },
-      {
-        "title": "Paleobiology Database 採集點 94635：Brown Ranch, SDSM V614",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=94635"
       }
     ],
     "in_comparator": true
@@ -1730,8 +1494,8 @@
     "other_sizes": [],
     "diet": "肉食、魚食",
     "fossil_location": "荷蘭、比利時、美國、義大利、摩洛哥、南極洲",
-    "intro": "內容整理中",
-    "fun_fact": "學名的意思是「默茲河的蜥蜴」，因為化石在默茲河附近出土；1822 年由 Conybeare 命名",
+    "intro": "滄龍是白堊紀晚期的海中霸主，體長 10 到 17 公尺，是和巨蜥有親緣關係的有鱗類，不是恐龍。牠的下顎能前後擺動，上顎還多一排「翼骨齒」，從魚、鯊魚、海龜到鳥都吃，最後和恐龍在同一次大滅絕中消失。",
+    "fun_fact": "滄龍很可能是直接生下小滄龍，而不是產卵",
     "image": "assets/images/species_mosasaurus.webp",
     "sources": [
       {
@@ -1785,34 +1549,6 @@
       {
         "title": "University of Southampton (2014). Fossil pigments reveal the colours of ancient sea monsters（報導 Lindgren, J., et al. (2014). Skin pigmentation provides evidence of convergent melanism in extinct marine reptiles. Nature）",
         "url": "https://www.southampton.ac.uk/oes/news/2014/1/fossil_pigments_reveal_the_colours_of_ancient_sea_monsters.page"
-      },
-      {
-        "title": "Paleobiology Database 採集點 138726：ENCI-Maastricht B.V. quarry (Nekum)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=138726"
-      },
-      {
-        "title": "Paleobiology Database 採集點 82892：Craie de Ciply, Mons Basin",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=82892"
-      },
-      {
-        "title": "Paleobiology Database 採集點 207338：ASu-14",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=207338"
-      },
-      {
-        "title": "Paleobiology Database 採集點 26818：Inversand Company pit / Edelman Fossil Park, Sewell (Navesink)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=26818"
-      },
-      {
-        "title": "Paleobiology Database 採集點 155565：Monte Ceti Quarry",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=155565"
-      },
-      {
-        "title": "Paleobiology Database 採集點 123268：Oulad Abdoun Basin (Couche III, general)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=123268"
-      },
-      {
-        "title": "Paleobiology Database 採集點 215568：Mosasaurs of the Lopez de Bertodano Formation",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=215568"
       }
     ],
     "in_comparator": true
@@ -1835,7 +1571,7 @@
     "other_sizes": [],
     "diet": "肉食",
     "fossil_location": "蒙古、中國",
-    "intro": "內容整理中",
+    "intro": "迅猛龍是白堊紀晚期蒙古的小型肉食恐龍，只有火雞大小，臀高約 0.5 公尺，和電影裡跟人一樣高的形象差很多。牠每隻腳上有一根能收起來的大爪，和鳥類一樣有叉骨，以體型來說腦也相對較大。",
     "fun_fact": "1971 年蒙古與波蘭的考察隊發現「搏鬥恐龍」化石：一隻迅猛龍的腳爪插進原角龍的脖子，原角龍咬住迅猛龍的右臂，兩隻可能是被崩塌的沙子同時活埋",
     "image": "assets/images/species_velociraptor.webp",
     "sources": [
@@ -1898,14 +1634,6 @@
       {
         "title": "Osborn, H. F. (1924). Three new Theropoda, Protoceratops zone, central Mongolia. American Museum Novitates, 144",
         "url": "https://core.ac.uk/download/18225666.pdf"
-      },
-      {
-        "title": "Paleobiology Database 採集點 46152：Shabarakh Usu (AMNH loc. 12049)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=46152"
-      },
-      {
-        "title": "Paleobiology Database 採集點 83719：SBDE Quarry 99BM-III",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=83719"
       }
     ],
     "in_comparator": true
@@ -1928,7 +1656,7 @@
     "other_sizes": [],
     "diet": "植食",
     "fossil_location": "美國、加拿大",
-    "intro": "內容整理中",
+    "intro": "厚頭龍是白堊紀晚期北美洲的植食恐龍，頭頂有一大塊緻密的骨質圓頂，周圍長滿瘤狀小角。牠們會不會用頭互撞仍有爭議：約 22% 的成熟圓頂有癒合的傷痕，但也有學者認為牠們撞的是對方側腹。",
     "fun_fact": "冥河龍和龍王龍現在被認為是未成年的厚頭龍，不是獨立的恐龍",
     "image": "assets/images/species_pachycephalosaurus.webp",
     "sources": [
@@ -1967,22 +1695,6 @@
       {
         "title": "North Dakota Geological Survey: Hell Creek Formation",
         "url": "https://www.dmr.nd.gov/ndfossil/Poster/hellcreek/pdf/Hell_Creek.pdf"
-      },
-      {
-        "title": "Paleobiology Database 採集點 48845：Jennifer's Domehead, UCMP V-83049",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48845"
-      },
-      {
-        "title": "Paleobiology Database 採集點 58813：Dracorex type site",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=58813"
-      },
-      {
-        "title": "Paleobiology Database 採集點 64644：Seven Mile Creek (USNM)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=64644"
-      },
-      {
-        "title": "Paleobiology Database 採集點 168404：Theropod Knob",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=168404"
       }
     ],
     "in_comparator": true
@@ -1998,14 +1710,14 @@
     "end_mya": 0,
     "start_approx": true,
     "end_approx": false,
-    "length": null,
+    "length": "約 30 公分",
     "hip_height": null,
     "height": null,
-    "weight": "2–2.7 公斤",
+    "weight": "約 394 公克",
     "other_sizes": [],
     "diet": "雜食",
-    "fossil_location": "南極洲",
-    "intro": "內容整理中",
+    "fossil_location": "比利時",
+    "intro": "圖中是現代鳥類的早期成員「奇蹟雞」Asteriornis，表格裡的資料就是牠的。鳥類由獸腳類恐龍演化而來，所以今天的鳥就是活著的恐龍；牠們用角質喙和砂囊取代牙齒，現存超過 10,400 種，從極地到熱帶森林都有。",
     "fun_fact": "「奇蹟雞」Asteriornis 生活在約 6670 萬年前，不到 100 萬年後小行星就撞上地球；牠的頭骨同時有雞和鴨的特徵",
     "image": "assets/images/species_modern_bird.webp",
     "sources": [
@@ -2074,11 +1786,27 @@
         "url": "https://ohioline.osu.edu/factsheet/vme-20"
       },
       {
-        "title": "Paleobiology Database 採集點 233507：Sandwich Bluff, Cape Lamb (SBM 8)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=233507"
+        "title": "Wikipedia: Asteriornis（引用 Field, D. J., et al. (2020). Late Cretaceous neornithine from Europe illuminates the origins of crown birds. Nature, 579, 397–401）",
+        "url": "https://en.wikipedia.org/wiki/Asteriornis"
+      },
+      {
+        "title": "CBC News (2020). 'Wonderchicken' is the oldest modern bird ever found（報導 Field, D. J., et al. (2020). Nature）",
+        "url": "https://www.cbc.ca/news/science/oldest-modern-bird-1.5502581"
+      },
+      {
+        "title": "NL Times (2020). Oldest known fossil of a modern bird found in Maastricht",
+        "url": "https://nltimes.nl/2020/03/19/oldest-known-fossil-modern-bird-found-maastricht"
+      },
+      {
+        "title": "Field, D. J., Benito, J., Chen, A., Jagt, J. W. M., & Ksepka, D. T. (2020). Late Cretaceous neornithine from Europe illuminates the origins of crown birds. Nature, 579, 397–401",
+        "url": "https://doi.org/10.1038/s41586-020-2096-0"
       }
     ],
-    "in_comparator": false
+    "in_comparator": false,
+    "shown_range": {
+      "start_mya": 66.8,
+      "end_mya": 66.7
+    }
   },
   {
     "id": "triceratops",
@@ -2098,8 +1826,8 @@
     "other_sizes": [],
     "diet": "植食",
     "fossil_location": "美國、加拿大",
-    "intro": "內容整理中",
-    "fun_fact": "1887 年 Marsh 拿到一對角的化石，以為是古代野牛，取名「高角野牛」；兩年後才發現是三角恐龍，改名為三角龍，意思是「三隻角的臉」",
+    "intro": "三角龍是白堊紀最末期北美洲的植食恐龍，體長 6 到 9 公尺，成年後比現今最大的大象還重。眼睛上方和鼻子上共有三隻角，頭後的頸盾寬將近 1 公尺；上百顆牙齒排成「齒系」，像剪刀一樣切碎植物。",
+    "fun_fact": "有些三角龍的頸盾上有暴龍咬穿的痕跡；1997 年的一件化石，有一隻角被咬斷後又癒合，表示牠活了下來",
     "image": "assets/images/species_triceratops.webp",
     "sources": [
       {
@@ -2149,26 +1877,6 @@
       {
         "title": "Office of the Governor of North Carolina (2025). Governor Josh Stein, North Carolina Museum of Natural Sciences, and NC State University announce groundbreaking dinosaur discovery",
         "url": "https://governor.nc.gov/news/press-releases/2025/10/30/governor-josh-stein-north-carolina-museum-natural-sciences-and-nc-state-university-announce"
-      },
-      {
-        "title": "Paleobiology Database 採集點 38544：LACM 7245, Engdahl Ranch",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=38544"
-      },
-      {
-        "title": "Paleobiology Database 採集點 24851：Pretty Butte, Cannonball Creek",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=24851"
-      },
-      {
-        "title": "Paleobiology Database 採集點 224486：Triceratops Quarry, Licking Ranch",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=224486"
-      },
-      {
-        "title": "Paleobiology Database 採集點 52684：Lance Creek, southwest of Warren",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=52684"
-      },
-      {
-        "title": "Paleobiology Database 採集點 47127：T. albertensis type, Knudsen's Coulee (NMC)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=47127"
       }
     ],
     "in_comparator": true
@@ -2191,8 +1899,8 @@
     "other_sizes": [],
     "diet": "肉食",
     "fossil_location": "美國、加拿大",
-    "intro": "內容整理中",
-    "fun_fact": "劍龍和暴龍相隔的時間，比暴龍和我們相隔的時間還久",
+    "intro": "暴龍生活在白堊紀最末期的北美洲，體長 12 到 13 公尺，是大型肉食恐龍。牠的頭骨可超過 1.5 公尺長，嘴裡約 60 顆帶鋸齒的尖牙能咬碎骨頭；前肢卻短得出奇，每隻手只有兩根手指。學名的意思是「暴君蜥蜴」。",
+    "fun_fact": "暴龍可能不會像電影裡那樣張大嘴吼叫，而是像鴕鳥、鱷魚一樣閉著嘴，從喉嚨發出低沉的聲音",
     "image": "assets/images/species_tyrannosaurus.webp",
     "sources": [
       {
@@ -2250,26 +1958,6 @@
       {
         "title": "PBS NewsHour / Associated Press (2026). T. rex had a body temperature similar to our own, study finds",
         "url": "https://pbs.org/newshour/science/t-rex-had-a-body-temperature-similar-to-our-own-study-finds"
-      },
-      {
-        "title": "Paleobiology Database 採集點 48848：Big Dry Quarry",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=48848"
-      },
-      {
-        "title": "Paleobiology Database 採集點 157189：\"Sue\" site (PROXY)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=157189"
-      },
-      {
-        "title": "Paleobiology Database 採集點 14610：PTRM V92067",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=14610"
-      },
-      {
-        "title": "Paleobiology Database 採集點 45878：Seven Mile Creek (AMNH)",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=45878"
-      },
-      {
-        "title": "Paleobiology Database 採集點 54105：Eastend \"Scotty\" site, RSM loc. 72F07-0022",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=54105"
       }
     ],
     "in_comparator": true
@@ -2303,10 +1991,6 @@
       {
         "title": "Bajpai & Gingerich (1998). A new Eocene archaeocete (Mammalia, Cetacea) from India and the time of origin of whales. PNAS 95",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC28065"
-      },
-      {
-        "title": "Paleobiology Database 採集點 45586：H-GSP 62",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=45586"
       }
     ],
     "in_comparator": false,
@@ -2345,10 +2029,6 @@
       {
         "title": "Franzen et al. (2009). Complete Primate Skeleton from the Middle Eocene of Messel in Germany. PLoS ONE 4(5): e5723",
         "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0005723"
-      },
-      {
-        "title": "Paleobiology Database 採集點 22701：Messel",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=22701"
       }
     ],
     "in_comparator": false,
@@ -2383,10 +2063,6 @@
       {
         "title": "Voss et al. (2019). Stomach contents of the archaeocete Basilosaurus isis. PLoS ONE",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6326415"
-      },
-      {
-        "title": "Paleobiology Database 採集點 13103：Wadi Hitan ZV-54NW",
-        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=13103"
       }
     ],
     "in_comparator": false,

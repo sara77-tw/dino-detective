@@ -344,6 +344,14 @@
     ]
   },
   {
+    "name": "CBC News (2020). 'Wonderchicken' is the oldest modern bird ever found（報導 Field, D. J., et al. (2020). Nature）",
+    "url": "https://www.cbc.ca/news/science/oldest-modern-bird-1.5502581",
+    "license": "版權所有",
+    "used_by": [
+      "現代鳥類"
+    ]
+  },
+  {
     "name": "CBC News: Mammal ancestor hibernation",
     "url": "https://www.cbc.ca/news/technology/mammal-ancestor-hibernation-1.5703316",
     "license": "版權所有",
@@ -800,6 +808,14 @@
     "license": "版權所有",
     "used_by": [
       "暴龍"
+    ]
+  },
+  {
+    "name": "Field, D. J., Benito, J., Chen, A., Jagt, J. W. M., & Ksepka, D. T. (2020). Late Cretaceous neornithine from Europe illuminates the origins of crown birds. Nature, 579, 397–401",
+    "url": "https://doi.org/10.1038/s41586-020-2096-0",
+    "license": "版權所有",
+    "used_by": [
+      "現代鳥類"
     ]
   },
   {
@@ -1721,6 +1737,14 @@
     "license": "版權所有",
     "used_by": [
       "銀杏"
+    ]
+  },
+  {
+    "name": "NL Times (2020). Oldest known fossil of a modern bird found in Maastricht",
+    "url": "https://nltimes.nl/2020/03/19/oldest-known-fossil-modern-bird-found-maastricht",
+    "license": "版權所有",
+    "used_by": [
+      "現代鳥類"
     ]
   },
   {
@@ -3235,6 +3259,14 @@
     "license": "CC BY-SA 4.0",
     "used_by": [
       "太古宙"
+    ]
+  },
+  {
+    "name": "Wikipedia: Asteriornis（引用 Field, D. J., et al. (2020). Late Cretaceous neornithine from Europe illuminates the origins of crown birds. Nature, 579, 397–401）",
+    "url": "https://en.wikipedia.org/wiki/Asteriornis",
+    "license": "CC BY-SA 4.0",
+    "used_by": [
+      "現代鳥類"
     ]
   },
   {
