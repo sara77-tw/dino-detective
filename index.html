@@ -357,17 +357,18 @@ select{font-family:inherit;font-size:16px;padding:10px 12px;border-radius:12px;b
 
 /* ---------- about ---------- */
 .about-grid{display:flex;flex-direction:column;gap:20px;margin:16px auto 0;max-width:900px}
-.arch{display:flex;flex-direction:column;gap:10px;align-items:center}
-.arch-row{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
-.arch-box{background:var(--bg-deep);border:2px solid var(--beige);border-radius:10px;padding:6px 12px;font-size:14px;font-weight:700}
+.arch{display:flex;flex-direction:column;gap:10px;align-items:center;container-type:inline-size;width:100%}
+.arch-row{display:flex;align-items:center;justify-content:center;gap:.55em;white-space:nowrap;font-size:14px;font-size:min(14px,1.9cqw)}
+.arch-box{background:var(--bg-deep);border:max(1px,.14em) solid var(--beige);border-radius:.7em;padding:.43em .85em;font-weight:700}
 .arch-box.ai{border-color:var(--orange);color:var(--orange)}
 .arch-arrow{color:var(--beige)}
 table.tbl{width:100%;border-collapse:collapse;font-size:15px}
 .tbl th,.tbl td{border-bottom:1px solid var(--border);padding:10px 8px;text-align:center;vertical-align:top}
 .tbl th{color:var(--text-muted);font-weight:500}
-.eval{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.stat{border:1px solid var(--border);border-radius:0;padding:14px;background:var(--bg-deep)}
-.stat .v{font-size:25px;font-weight:700}
+.eval{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:660px;margin:0 auto}
+.stat{border:1px solid var(--border);border-radius:0;padding:10px;background:var(--bg-deep);display:flex;flex-direction:column;justify-content:space-between;gap:4px}
+.stat .small{font-size:12px;line-height:1.5}
+.stat .v{font-size:20px;font-weight:700;line-height:1.3}
 .stat .v.pending{font-size:18px;color:var(--text-muted)}
 .bars-cmp{margin-top:14px}
 .bar-row{display:grid;grid-template-columns:120px 1fr 90px;gap:10px;align-items:center;font-size:14px;margin-bottom:8px}
@@ -523,6 +524,14 @@ body.judge-on .jp{display:block}
   h1{font-size:28px} h2{font-size:22px}
   .wrap{padding:0 16px}
   .card{padding:18px}
+  .card>.arch{width:auto;margin:0 -12px}
+  .arch{gap:8px}
+  .arch-row{gap:.25em;font-size:min(14px,2.2cqw)}
+  .arch-box{padding:.4em .45em;border-radius:.5em}
+  .eval{gap:6px}
+  .stat{padding:8px 5px}
+  .stat .small{font-size:11px}
+  .stat .v{font-size:17px}
   .nav{gap:7px;padding:0 8px}
   .brand{font-size:18px}
   .brand .ic{width:24px;height:24px}
