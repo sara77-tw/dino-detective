@@ -321,6 +321,9 @@ body.judge-on main{padding-top:calc(var(--nav-h) + 56px)}
 .era-neon .node details{border:1.5px solid color-mix(in srgb,var(--era-c) 70%,transparent);box-shadow:0 0 10px color-mix(in srgb,var(--era-c) 35%,transparent)}
 .era-dark .node details{background:#1A1A1A;filter:saturate(.55) brightness(.82);transition:filter .2s}
 .era-dark .node details:hover,.era-dark .node details[open]{filter:none}
+/* 新生代（大滅絕之後）的卡片改用灰白色，不用黃色 */
+.node.cenozoic{--glow-c:#E9E9E9;--orange:#E9E9E9;--ink-y:#E9E9E9}
+.node.cenozoic .tip{background:rgba(233,233,233,.08)}
 .node summary{list-style:none;display:flex;flex-direction:column;align-items:center;gap:6px;padding:16px;cursor:pointer;position:relative}
 .node summary::-webkit-details-marker{display:none}
 .node summary:hover{background:rgba(255,255,255,.04)}
@@ -514,6 +517,8 @@ body.judge-on .jp{display:block}
   .cmp-bar{background:rgba(0,0,0,.06)}
   .node summary:hover{background:rgba(0,0,0,.03)}
   .era-dark .node details{background:#FFFFFF}
+  .node.cenozoic{--glow-c:#6A6A6A;--orange:#4A4A4A;--ink-y:#4A4A4A}
+  .node.cenozoic .tip{background:rgba(0,0,0,.05)}
   a,.nav-link:hover,.back:hover,.toggle-txt,.mark.miss,.arch-box.ai,.jp .jp-head b,.day-fact .hl,.dino-era-banner{color:var(--ink-y)}
   .meso-tag,.ev.neon{color:var(--ink-acid)}
   .trivia-col.true h3{color:var(--ink-acid)!important} .trivia-col.false h3{color:var(--ink-emerald)!important}
@@ -1478,7 +1483,7 @@ const ERAS = [
   { key: "三疊紀", cls: "era-neon era-tri", title: "三疊紀", range: "約 2.52 億至 2.01 億年前", intro: "大滅絕後的世界，第一批恐龍登場。" },
   { key: "侏羅紀", cls: "era-neon era-jur", title: "侏羅紀", range: "約 2.01 億至 1.43 億年前", intro: "巨型蜥腳類稱霸陸地，鳥類的祖先出現。" },
   { key: "白堊紀", cls: "era-neon era-cre", title: "白堊紀", range: "約 1.43 億至 0.66 億年前", intro: "開花植物出現，恐龍種類達到高峰。" },
-  { key: "大滅絕之後", cls: "era-dark", title: "大滅絕之後", range: "0.66 億年前至今", intro: "非鳥類恐龍消失，哺乳類與鳥類繁盛。" },
+  { key: "大滅絕之後", cls: "era-dark", title: "大滅絕之後", range: "0.66 億年前至今", intro: "非鳥類恐龍消失，哺乳類與鳥類繁盛。", nodeCls: "cenozoic" },
 ];
 const FOSSILS = {"allosaurus": "0 0 687 374", "ammonite": "0 0 447 488", "archaeopteryx": "0 0 200 292", "brachiosaurus": "0 0 1273 884", "cockroach": "0 0 291 416", "coelacanth": "0 0 416 136", "jebel_irhoud": "0 0 467 512", "dilophosaurus": "0 0 844 278", "dimetrodon": "33 37 668 385", "dragonfly": "0 0 416 282", "eoraptor": "0 0 554 293", "fern": "0 0 300 912", "ginkgo": "0 0 206 416", "horseshoe_crab": "0 0 264 413", "modern_bird": "0 0 454 594", "mosasaurus": "0 0 1346 226", "mosquito": "0 0 423 257", "nautilus": "0 0 418 321", "pachycephalosaurus": "0 0 768 408", "plateosaurus": "0 0 998 552", "platypus": "0 0 417 134", "plesiosaurus": "0 0 569 248", "pteranodon": "0 0 198 334", "shark": "0 0 417 152", "sinosauropteryx": "0 0 285 698", "stegosaurus": "0 0 1356 791", "triceratops": "0 0 1050 366", "trilobite": "0 0 857 1167", "tyrannosaurus": "0 0 898 547", "velociraptor": "0 0 811 360"};
 const FOSSIL_ALIAS = { trilobite: "ic-trilobite", ammonite: "ic-ammonite" };
