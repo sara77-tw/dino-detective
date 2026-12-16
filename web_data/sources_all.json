@@ -1260,6 +1260,14 @@
     ]
   },
   {
+    "name": "Max Planck Institute for Evolutionary Anthropology (2017). The first of our kind: scientists discover the oldest Homo sapiens fossils at Jebel Irhoud, Morocco",
+    "url": "https://www.eva.mpg.de/press/news/2017/2017-06-07-the-first-of-our-kind/",
+    "license": "版權所有",
+    "used_by": [
+      "早期智人（傑貝爾依羅）"
+    ]
+  },
+  {
     "name": "Max Planck Society: Oldest Homo sapiens fossils at Jebel Irhoud, Morocco",
     "url": "https://www.mpg.de/11322481/oldest-homo-sapiens-fossils-at-jebel-irhoud-morocco",
     "license": "版權所有",
@@ -1297,6 +1305,14 @@
     "license": "版權所有",
     "used_by": [
       "鸚鵡螺"
+    ]
+  },
+  {
+    "name": "Moraes, C., et al. (2026). Digital Facial Approximation of Jebel Irhoud Composite Skull (~315,000 BP). Heritage, 9(9), 369",
+    "url": "https://www.mdpi.com/2571-9408/9/9/369",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "早期智人（傑貝爾依羅）"
     ]
   },
   {
