@@ -1657,7 +1657,7 @@ function renderAbout() {
     <div class="card"><h3>資料來源與授權</h3><table class="tbl" id="srcTbl"><tr><th>來源</th><th>授權</th></tr>${a.sources.slice(0, 3).map(srcRow).join("")}</table>
       ${a.sources.length > 3 ? `<button class="btn" id="srcMore" style="margin-top:12px">顯示全部（${a.sources.length} 筆）</button>` : ""}</div>
     <div class="card"><h3>AI 協助說明</h3><p style="margin:0">${esc(a.ai_assistance)}</p></div>
-    <div class="card"><h3>技術棧</h3><div class="chips">${["GitHub Pages", "GitHub Actions", "Render（FastAPI）", "Python", "AISuite", "Groq", "Google Colab", "ChatGPT 生圖", "globe.gl", "Paleobiology Database", "GPlates Web Service", "PaleoDEMs", "Web3Forms"].map(t => `<span class="chip">${t}</span>`).join("")}</div></div>
+    <div class="card"><h3>技術棧</h3><div class="chips">${["GitHub Pages", "GitHub Actions", "Render（FastAPI）", "Python", "AISuite", "Groq", "Google Colab", "globe.gl", "Paleobiology Database", "GPlates Web Service", "PaleoDEMs", "Web3Forms"].map(t => `<span class="chip">${t}</span>`).join("")}</div></div>
     <div class="card"><details class="fold"><summary><h3>聯絡作者</h3><span class="toggle-txt"></span></summary><div class="fold-body"><p class="small muted" style="margin:0 0 14px">對網站有任何意見或發現錯誤，歡迎告訴我。</p>
       <form class="contact-form" id="contactForm">
         <label>你的 email（選填）<input type="text" name="email" maxlength="120" autocomplete="email"></label>
