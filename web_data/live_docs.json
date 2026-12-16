@@ -7176,7 +7176,7 @@
   {
     "id": "doc_jebel_irhoud",
     "title": "早期智人（傑貝爾依羅）",
-    "content": "早期智人（傑貝爾依羅）（Homo sapiens）\n早期智人是人類的祖先類群，屬於哺乳類，不是恐龍。\n生存年代：0.315 百萬年前至現在。\n食性：雜食，推測為雜食；遺址動物骨骼上的切痕與敲裂痕顯示曾取食羚羊等獵物，也可能取食鴕鳥蛋；這些證據主要支持動物性食物，不能完整代表日常飲食。\n棲地：摩洛哥 Jebel Irhoud 遺址；同遺址出土羚羊等陸生動物的骨骼。\n化石發現地：摩洛哥Jebel Irhoud 遺址（Safi 東南約 55 公里）。\n新舊特徵並存：臉部、下顎與牙齒接近現代智人，但腦殼較長、較低，眉脊也較突出；2017 年的研究把這批化石解讀為早期智人。\n常吃羚羊：遺址的動物骨骼以羚羊為多，也有斑馬、野牛等；骨頭上的切痕和敲裂痕，顯示他們會取肉，還可能敲開骨頭吃骨髓。\n已會製作精巧石器：他們使用中石器時代的勒瓦婁哇石核技術，石器大多用外地運來的高品質燧石製成。\n複合頭骨：2026 年的數位臉部復原，用的是 Irhoud 1、10、11 等多個個體的化石拼成的複合頭骨。\n約 31.5 萬年前這個年代，是用遺址裡的燧石測出來的，不是直接測化石本身。\n遺址的動物骨骼上有切痕和敲裂痕，顯示當時的人吃羚羊，也可能吃鴕鳥蛋。\n早期智人生活在約 31.5 萬年前，是恐龍滅絕之後才出現的。",
+    "content": "早期智人（傑貝爾依羅）（Homo sapiens）\n早期智人是人類的祖先類群，屬於哺乳類，不是恐龍。\n生存年代：0.315 百萬年前至現在。\n食性：雜食，推測為雜食；遺址動物骨骼上的切痕與敲裂痕顯示曾取食羚羊等獵物，也可能取食鴕鳥蛋；這些證據主要支持動物性食物，不能完整代表日常飲食。\n棲地：摩洛哥 Jebel Irhoud 遺址；同遺址出土羚羊等陸生動物的骨骼。\n化石發現地：摩洛哥Jebel Irhoud 遺址（Safi 東南約 55 公里）。\n新舊特徵並存：臉部、下顎與牙齒接近現代智人，但腦殼較長、較低，眉脊也較突出；2017 年的研究把這批化石解讀為早期智人。\n常吃羚羊：遺址的動物骨骼以羚羊為多，也有斑馬、野牛等；骨頭上的切痕和敲裂痕，顯示他們會取肉，還可能敲開骨頭吃骨髓。\n已會製作精巧石器：他們使用中石器時代的勒瓦婁哇石核技術，石器大多用外地運來的高品質燧石製成。\n複合頭骨：2026 年的數位臉部復原，用的是 Irhoud 1、10、11 等多個個體的化石拼成的複合頭骨。\n約 31.5 萬年前這個年代，是用遺址裡的燧石測出來的，不是直接測化石本身。\n遺址的動物骨骼上有切痕和敲裂痕，顯示當時的人吃羚羊，也可能吃鴕鳥蛋。\n遺址找到的動物骨骼顯示他們常吃羚羊，骨頭上的切痕和敲裂痕顯示他們會取肉，還可能敲開骨頭吃骨髓，並且已會製作精巧石器。\n早期智人生活在約 31.5 萬年前，是恐龍滅絕之後才出現的。",
     "lines": [
       {
         "text": "早期智人（傑貝爾依羅）（Homo sapiens）",
@@ -7293,6 +7293,23 @@
           {
             "title": "UC Davis: Moroccan fossils show human ancestors' diet of game",
             "url": "https://www.ucdavis.edu/news/moroccan-fossils-show-human-ancestors-diet-game"
+          }
+        ]
+      },
+      {
+        "text": "遺址找到的動物骨骼顯示他們常吃羚羊，骨頭上的切痕和敲裂痕顯示他們會取肉，還可能敲開骨頭吃骨髓，並且已會製作精巧石器。",
+        "sources": [
+          {
+            "title": "UC Davis: Moroccan fossils show human ancestors' diet of game",
+            "url": "https://www.ucdavis.edu/news/moroccan-fossils-show-human-ancestors-diet-game"
+          },
+          {
+            "title": "Max Planck Society: Oldest Homo sapiens fossils at Jebel Irhoud, Morocco",
+            "url": "https://www.mpg.de/11322481/oldest-homo-sapiens-fossils-at-jebel-irhoud-morocco"
+          },
+          {
+            "title": "Max Planck Institute for Evolutionary Anthropology (2017). The first of our kind: scientists discover the oldest Homo sapiens fossils at Jebel Irhoud, Morocco",
+            "url": "https://www.eva.mpg.de/press/news/2017/2017-06-07-the-first-of-our-kind/"
           }
         ]
       },
