@@ -899,7 +899,7 @@ function quizModeHTML() {
   const out = q.livePlaysLeft <= 0, quota = q.quotaExceeded;
   const down = !quota && q.liveState === "down", checking = q.liveState === "checking";
   const liveDisabled = out || quota || down || checking;
-  let liveDesc = "由 AI 當場根據恐龍資料出題，每一題都是新的。每位玩家限 5 題，每題約需 10 秒。";
+  let liveDesc = "由 AI 當場根據恐龍資料出題，每一題都是新的。每位玩家限 5 題，每題約需 3-5 秒。";
   if (quota) liveDesc = "AI 即時出題今天的額度已經用完，請先挑戰一般模式。";
   else if (down) liveDesc = "AI 即時出題暫時無法使用，請先挑戰一般模式。";
   return `
