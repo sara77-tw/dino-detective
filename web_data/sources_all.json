@@ -2022,6 +2022,14 @@
     ]
   },
   {
+    "name": "Paleobiology Database 採集點 196693：Jebel Irhoud",
+    "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=196693",
+    "license": "CC BY 4.0",
+    "used_by": [
+      "早期智人（傑貝爾依羅）"
+    ]
+  },
+  {
     "name": "Paleobiology Database 採集點 205828：Zrigat",
     "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=205828",
     "license": "CC BY 4.0",

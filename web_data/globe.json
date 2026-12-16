@@ -4250,6 +4250,52 @@
         "title": "Paleobiology Database 採集點 13103：Wadi Hitan ZV-54NW",
         "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=13103"
       }
+    },
+    {
+      "species": "jebel_irhoud",
+      "location": "摩洛哥 Jebel Irhoud 遺址（Safi 東南約 55 公里）",
+      "site_name": "Jebel Irhoud",
+      "interval": "Middle Pleistocene",
+      "age_mya": {
+        "min": 0.129,
+        "max": 0.774
+      },
+      "type_locality": false,
+      "own_map": "present",
+      "paleo": {
+        "cambrian": [
+          -63.9312,
+          108.7727
+        ],
+        "paleozoic": [
+          -7.8721,
+          -1.0393
+        ],
+        "triassic": [
+          17.7878,
+          -10.3176
+        ],
+        "jurassic": [
+          27.8288,
+          -4.5383
+        ],
+        "cretaceous": [
+          24.0246,
+          -9.1551
+        ],
+        "cenozoic": [
+          26.6552,
+          -10.5885
+        ],
+        "present": [
+          31.8692,
+          -8.8744
+        ]
+      },
+      "source": {
+        "title": "Paleobiology Database 採集點 196693：Jebel Irhoud",
+        "url": "https://paleobiodb.org/classic/basicCollectionSearch?collection_no=196693"
+      }
     }
   ]
 }
