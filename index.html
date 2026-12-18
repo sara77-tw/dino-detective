@@ -907,7 +907,8 @@ document.addEventListener("click", e => {
 $("#judgeToggle").addEventListener("change", e => {
   S.judge = e.target.checked;
   document.body.classList.toggle("judge-on", S.judge);
-  renderQuiz(); renderImg(); renderTimeline(); renderCompareResult();
+  if (S.quiz.screen !== "play") renderQuiz();   // 答題中重畫會讓已翻面的卡片退回題目，答題鎖定後無法繼續；評審檢視區由 CSS 控制顯示
+  renderImg(); renderTimeline(); renderCompareResult();
 });
 
 /* ---------- judge helpers ---------- */
