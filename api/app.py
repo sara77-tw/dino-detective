@@ -31,6 +31,31 @@ _data = {"docs": [], "bank": [], "loaded_at": 0.0, "error": None}
 _usage = {"day": None, "total": 0, "players": {}}
 
 
+LOG_WEBHOOK_URL = os.environ.get("LOG_WEBHOOK_URL", "")   # Google Apps Script 網頁應用程式網址（在 Render 環境變數設定）
+LOG_SECRET = os.environ.get("LOG_SECRET", "")
+
+
+def _log_question(q):
+    """把通過審題的 AI 題目送到試算表。在背景執行緒跑，不影響回應速度；失敗就略過。"""
+    if not LOG_WEBHOOK_URL:
+        return
+    try:
+        g = q.get("generation_log", {})
+        body = json.dumps({
+            "secret": LOG_SECRET,
+            "time": datetime.now(TW).strftime("%Y-%m-%d %H:%M:%S"),
+            "statement": q.get("statement"), "answer": "真的" if q.get("answer") else "假的",
+            "explanation": q.get("explanation"), "quote": q.get("quote"),
+            "source_doc_id": g.get("source_doc_id"), "source_title": g.get("source_title"),
+            "sources": "；".join(f"{x.get('title', '')} {x.get('url', '')}".strip() for x in q.get("sources", [])),
+            "attempts": len(g.get("attempts", [])), "total_ms": g.get("total_ms"),
+        }, ensure_ascii=False).encode("utf-8")
+        req = urllib.request.Request(LOG_WEBHOOK_URL, data=body, headers={"Content-Type": "text/plain;charset=utf-8"})
+        urllib.request.urlopen(req, timeout=20).read()
+    except Exception:
+        pass
+
+
 def _fetch(name):
     with urllib.request.urlopen(f"{RAW_BASE}/{name}", timeout=20) as r:
         return json.loads(r.read().decode("utf-8"))
@@ -108,4 +133,6 @@ def question(req: QuestionRequest):
     q = live_quiz.live_question(_data["docs"], _data["bank"], rng=random.SystemRandom(),
                                 exclude_bank_ids=req.seen_bank_ids)
     q["player_left"] = left
+    if q.get("mode") == "live":
+        threading.Thread(target=_log_question, args=(q,), daemon=True).start()
     return q
